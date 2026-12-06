@@ -504,7 +504,7 @@
                 
                 <div class="post-date info-break-policy">
                     <i class="far fa-calendar-check fa-fw"></i>更新日期:&nbsp;&nbsp;
-                    2024-04-06
+                    2024-07-22
                 </div>
                 
 
@@ -527,9 +527,6 @@
         </div>
         <hr class="clearfix">
 
-        
-        <!-- 是否加载使用自带的 prismjs. -->
-        <link rel="stylesheet" href="/libs/prism/prism.css">
         
 
         
@@ -569,9 +566,8 @@ kali	192.168.0.55		(测试机[能访问baidu即可])<br>
 linux 192.168.0.208		(clint[内网机器])<br>
 Win7  192.168.0.213		(clint[内网机器])<br>
 vps   your-vps-ip			(server[公网机器])</p>
-<pre><code>这里做实验做了两个内网机器供大家学习。两种方法。
-	如果需要访问内网的网页服务，可以购买的域名。
-</code></pre>
+<p>这里做实验做了两个内网机器供大家学习。两种方法。<br>
+如果需要访问内网的网页服务，可以购买的域名。</p>
 <h3 id="vps"><a class="markdownIt-Anchor" href="#vps"></a> vps</h3>
 <p>如果是第一次买，推荐需要的朋友选择这两款其中一款(笔者买的是第二款相对多了1核)<br>
 这是新人专区的特惠(如果直接从阿里云产品里购买里比较贵)</p>
@@ -602,7 +598,7 @@ cd frp<br>
 查看一下文件<br>
 ls -a<br>
 我们只需要关注如下几个文件</p>
-<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">frps</span><br><span class="line">frps.ini</span><br><span class="line">frpc</span><br><span class="line">frpc.ini</span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">frps</span><br><span class="line">frps.ini</span><br><span class="line">frpc</span><br><span class="line">frpc.ini</span><br></pre></td></tr></tbody></table></figure>
 <p>前两个文件（s结尾代表server）分别是服务端程序和服务端配置文件，后两个文件（c结尾代表client）分别是客户端程序和客户端配置文件。<br>
 因为我们正在配置服务端，可以删除客户端的两个文件<br>
 rm frpc<br>
@@ -643,7 +639,7 @@ vhost_https_port = 10443<br>
 <p>[1]+  Running                 nohup ./frps -c frps.ini &amp;<br>
 此时访问 x.x.x.x:7500 依然可以打开仪表板界面，至此，服务端即设置完成。<br>
 这里有个坑，这里设置了后台运行。如果更改了配置需要重新运行这个程序 需要先结束这个进程</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">ps -aux | grep <span class="string">"frps"</span> </span><br><span class="line">$ ps a</span><br><span class="line"><span class="comment"># 显示所有程序</span></span><br><span class="line">$ ps u</span><br><span class="line"><span class="comment"># 显示所有程序，不以终端机来区分。</span></span><br><span class="line">$ ps x</span><br><span class="line"><span class="comment"># 较长，较详细的显示该PID的信息</span></span><br><span class="line"><span class="built_in">kill</span> -9 <span class="comment"># id号</span></span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">ps -aux | grep <span class="string">"frps"</span> </span><br><span class="line">$ ps a</span><br><span class="line"><span class="comment"># 显示所有程序</span></span><br><span class="line">$ ps u</span><br><span class="line"><span class="comment"># 显示所有程序，不以终端机来区分。</span></span><br><span class="line">$ ps x</span><br><span class="line"><span class="comment"># 较长，较详细的显示该PID的信息</span></span><br><span class="line"><span class="built_in">kill</span> -9 <span class="comment"># id号</span></span><br></pre></td></tr></tbody></table></figure>
 <p>1.3客户端设置<br>
 这里我运用的linux主机设备，和windows都进行了测试</p>
 <p>frp的客户端就是我们想要真正进行访问的那台设备，<br>
@@ -1535,7 +1531,7 @@ new Valine({
         <div class="col s12 m8 l8 copy-right">
             Copyright&nbsp;&copy;
             
-                <span id="year">2023-2024</span>
+                <span id="year">2023-2026</span>
             
             <span id="year">2023</span>
             <a href="/about" target="_blank">努力搬砖的眼镜狗</a>
@@ -1544,7 +1540,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">49.4k</span>&nbsp;字
+                class="white-color">50.6k</span>&nbsp;字
             <br>
             
             

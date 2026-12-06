@@ -1,0 +1,1658 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN">
+
+
+<head>
+    <meta name="referrer" content="no-referrer" />
+    <meta charset="utf-8">
+    <meta name="keywords" content="jgy 计算机网络 强化学习 数据中心">
+    <!-- <meta name="referrer" content="no-referrer-when-downgrade"> -->
+    <meta name="description" content="记录工作与生活">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="renderer" content="webkit|ie-stand|ie-comp">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+
+
+    <title>努力搬砖的眼镜狗</title>
+    <link rel="stylesheet" type="text/css" href="/css/loading.css">
+
+    <link rel="icon" type="image/png" href="/meng.png">
+
+    <link rel="stylesheet" type="text/css" href="/libs/awesome/css/all.css">
+    <link rel="stylesheet" type="text/css" href="/libs/materialize/materialize.min.css">
+    <link rel="stylesheet" type="text/css" href="/libs/aos/aos.css">
+    <link rel="stylesheet" type="text/css" href="/libs/animate/animate.min.css">
+    <link rel="stylesheet" type="text/css" href="/libs/lightGallery/css/lightgallery.min.css">
+    <link rel="stylesheet" type="text/css" href="/css/matery.css">
+    <link rel="stylesheet" type="text/css" href="/css/my.css">
+    <link href="https://cdn.bootcdn.net/ajax/libs/font-awesome/5.13.1/css/all.min.css" rel="stylesheet">
+    <script src="/libs/jquery/jquery.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.11.1/katex.min.css">
+<!-- hexo injector head_end start -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1">
+<style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
+<link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
+</head>
+
+
+
+<!-- 样式一（鼠标点击更换样式） -->
+<script src="https://g.joyinshare.com/hc/ribbon.min.js" type="text/javascript"></script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css" integrity="sha384-AfEj0r4/OFrOo5t7NnNe46zW/tFgW6x/bCJG8FqQCEo3+Aro6EYUG4+cU+KJWu/X" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.js" integrity="sha384-g7c+Jr9ZivxKLnZTDUhnkOnsh30B4H0rpLUpJ4jAIKs4fnJI+sEnkvrMWph2EDg4" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/contrib/auto-render.min.js" integrity="sha384-mll67QQFJfxn0IYznZYonOWZ644AWYC+Pt2cHqMaRhXVrursRwvLnLaebdGIlYNa" crossorigin="anonymous"
+    onload="renderMathInElement(document.body);"></script>
+
+
+<body>
+
+    
+    <div id="loading-box">
+      <div class="loading-left-bg"></div>
+      <div class="loading-right-bg"></div>
+      <div class="spinner-box">
+        <div class="configure-border-1">
+          <div class="configure-core"></div>
+        </div>
+        <div class="configure-border-2">
+          <div class="configure-core"></div>
+        </div>
+        <div class="loading-word">加载中...</div>
+      </div>
+    </div>
+    <!-- 页面加载动画 -->
+    <script>
+      $(document).ready(function () {
+        document.body.style.overflow = 'auto';
+        document.getElementById('loading-box').classList.add("loaded")
+      })
+    </script>
+  
+  
+
+    <header class="navbar-fixed">
+    <nav id="headNav" class="bg-color nav-transparent">
+        <div id="navContainer" class="nav-wrapper container">
+            <div class="brand-logo">
+                <a href="/" class="waves-effect waves-light">
+                    
+                    <img src="/medias/meng.png" class="logo-img" alt="LOGO">
+                    
+                    <span class="logo-span">努力搬砖的眼镜狗</span>
+                </a>
+            </div>
+            
+
+<a href="#" data-target="mobile-nav" class="sidenav-trigger button-collapse"><i class="fas fa-bars"></i></a>
+<ul class="right nav-menu">
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/" class="waves-effect waves-light">
+      
+      <i class="fas fa-home" style="zoom: 0.6;"></i>
+      
+      <span>首页</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/archives" class="waves-effect waves-light">
+
+      
+      <i class="fas fa-archive" style="zoom: 0.6;"></i>
+      
+      <span>归档</span>
+      <i class="fas fa-chevron-down" aria-hidden="true" style="zoom: 0.6;"></i>
+    </a>
+    <ul class="sub-nav menus_item_child ">
+      
+      <li>
+        <a href="/tags">
+          
+          <i class="fas fa-tags" style="margin-top: -20px; zoom: 0.6;"></i>
+          
+          <span>标签</span>
+        </a>
+      </li>
+      
+      <li>
+        <a href="/categories">
+          
+          <i class="fas fa-bookmark" style="margin-top: -20px; zoom: 0.6;"></i>
+          
+          <span>分类</span>
+        </a>
+      </li>
+      
+    </ul>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/about" class="waves-effect waves-light">
+      
+      <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
+      
+      <span>关于</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/contact" class="waves-effect waves-light">
+      
+      <i class="fas fa-comments" style="zoom: 0.6;"></i>
+      
+      <span>留言板</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
+    <a href="/friends" class="waves-effect waves-light">
+      
+      <i class="fas fa-address-book" style="zoom: 0.6;"></i>
+      
+      <span>友情链接</span>
+    </a>
+    
+  </li>
+  
+  <li>
+    <a href="#searchModal" class="modal-trigger waves-effect waves-light">
+      <i id="searchIcon" class="fas fa-search" title="搜索" style="zoom: 0.85;"></i>
+    </a>
+  </li>
+</ul>
+
+
+<div id="mobile-nav" class="side-nav sidenav">
+
+    <div class="mobile-head bg-color">
+        
+        <img src="/medias/meng.png" class="logo-img circle responsive-img">
+        
+        <div class="logo-name">努力搬砖的眼镜狗</div>
+        <div class="logo-desc">
+            
+            记录工作与生活
+            
+        </div>
+    </div>
+
+    
+
+    <ul class="menu-list mobile-menu-list">
+        
+        <li class="m-nav-item">
+	  
+		<a href="/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-home"></i>
+			
+			首页
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="javascript:;">
+			
+				<i class="fa-fw fas fa-archive"></i>
+			
+			归档
+			<span class="m-icon"><i class="fas fa-chevron-right"></i></span>
+		</a>
+            <ul  style="background:  ;" >
+              
+                <li>
+
+                  <a href="/tags " style="margin-left:75px">
+				  
+				   <i class="fa fas fa-tags" style="position: absolute;left:50px" ></i>
+			      
+		          <span>标签</span>
+                  </a>
+                </li>
+              
+                <li>
+
+                  <a href="/categories " style="margin-left:75px">
+				  
+				   <i class="fa fas fa-bookmark" style="position: absolute;left:50px" ></i>
+			      
+		          <span>分类</span>
+                  </a>
+                </li>
+              
+            </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/about" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-user-circle"></i>
+			
+			关于
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/contact" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-comments"></i>
+			
+			留言板
+		</a>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/friends" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-address-book"></i>
+			
+			友情链接
+		</a>
+          
+        </li>
+        
+        
+        <li><div class="divider"></div></li>
+        <li>
+            <a href="https://github.com/jiang-gy/" class="waves-effect waves-light" target="_blank">
+                <i class="fab fa-github-square fa-fw"></i>Fork Me
+            </a>
+        </li>
+        
+    </ul>
+</div>
+
+
+        </div>
+
+        
+            <style>
+    .nav-transparent .github-corner {
+        display: none !important;
+    }
+
+    .github-corner {
+        position: absolute;
+        z-index: 10;
+        top: 0;
+        right: 0;
+        border: 0;
+        transform: scale(1.1);
+    }
+
+    .github-corner svg {
+        color: #925EB0;
+        fill: #fff;
+        height: 64px;
+        width: 64px;
+    }
+
+    .github-corner:hover .octo-arm {
+        animation: a 0.56s ease-in-out;
+    }
+
+    .github-corner .octo-arm {
+        animation: none;
+    }
+
+    @keyframes a {
+        0%,
+        to {
+            transform: rotate(0);
+        }
+        20%,
+        60% {
+            transform: rotate(-25deg);
+        }
+        40%,
+        80% {
+            transform: rotate(10deg);
+        }
+    }
+</style>
+
+<a href="https://github.com/jiang-gy/" class="github-corner tooltipped hide-on-med-and-down" target="_blank"
+   data-tooltip="Fork Me" data-position="left" data-delay="50">
+    <svg viewBox="0 0 250 250" aria-hidden="true">
+        <path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path>
+        <path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2"
+              fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path>
+        <path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z"
+              fill="currentColor" class="octo-body"></path>
+    </svg>
+</a>
+        
+    </nav>
+
+</header>
+
+    
+
+
+
+<div class="bg-cover pd-header post-cover" style="background-image: url('/medias/featureimages/0.jpg')">
+    <div class="container" style="right: 0px;left: 0px;">
+        <div class="row">
+            <div class="col s12 m12 l12">
+                <div class="brand">
+                    <h1 class="description center-align post-title"></h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+<main class="post-container content">
+
+    
+    <link rel="stylesheet" href="/libs/tocbot/tocbot.css">
+<style>
+    #articleContent h1::before,
+    #articleContent h2::before,
+    #articleContent h3::before,
+    #articleContent h4::before,
+    #articleContent h5::before,
+    #articleContent h6::before {
+        display: block;
+        content: " ";
+        height: 100px;
+        margin-top: -100px;
+        visibility: hidden;
+    }
+
+    #articleContent :focus {
+        outline: none;
+    }
+
+    .toc-fixed {
+        position: fixed;
+        top: 64px;
+    }
+
+    .toc-widget {
+        width: 345px;
+        padding-left: 20px;
+        background-color: rgb(255, 255, 255,0.7);
+        border-radius: 10px;
+        box-shadow: 0 10px 35px 2px rgba(0, 0, 0, .15), 0 5px 15px rgba(0, 0, 0, .07), 0 2px 5px -5px rgba(0, 0, 0, .1) !important;
+    }
+
+    .toc-widget .toc-title {
+        padding: 35px 0 15px 17px;
+        font-size: 1.5rem;
+        font-weight: bold;
+        line-height: 1.5rem;
+    }
+
+    .toc-widget ol {
+        padding: 0;
+        list-style: none;
+    }
+
+    #toc-content {
+        padding-bottom: 30px;
+        overflow: auto;
+    }
+
+    #toc-content ol {
+        padding-left: 10px;
+    }
+
+    #toc-content ol li {
+        padding-left: 10px;
+    }
+
+    #toc-content .toc-link:hover {
+        color: #42b983;
+        font-weight: 700;
+        text-decoration: underline;
+    }
+
+    #toc-content .toc-link::before {
+        background-color: transparent;
+        max-height: 25px;
+
+        position: absolute;
+        right: 23.5vw;
+        display: block;
+    }
+
+    #toc-content .is-active-link {
+        color: #42b983;
+    }
+
+    #floating-toc-btn {
+        position: fixed;
+        right: 15px;
+        bottom: 76px;
+        padding-top: 15px;
+        margin-bottom: 0;
+        z-index: 998;
+    }
+
+    #floating-toc-btn .btn-floating {
+        width: 48px;
+        height: 48px;
+    }
+
+    #floating-toc-btn .btn-floating i {
+        line-height: 48px;
+        font-size: 1.4rem;
+    }
+</style>
+<div class="row">
+    <div id="main-content" class="col s12 m12 l9">
+        <!-- 文章内容详情 -->
+<div id="artDetail">
+    <div class="card">
+        <div class="card-content article-info">
+            <div class="row tag-cate">
+                <div class="col s7">
+                    
+                          <div class="article-tag">
+                            <span class="chip bg-color">无标签</span>
+                          </div>
+                    
+                </div>
+                <div class="col s5 right-align">
+                    
+                </div>
+            </div>
+
+            <div class="post-info">
+                
+                <div class="post-date info-break-policy">
+                    <i class="far fa-calendar-minus fa-fw"></i>发布日期:&nbsp;&nbsp;
+                    2024-09-04
+                </div>
+                
+
+                
+                <div class="post-date info-break-policy">
+                    <i class="far fa-calendar-check fa-fw"></i>更新日期:&nbsp;&nbsp;
+                    2024-05-30
+                </div>
+                
+
+                
+                <div class="info-break-policy">
+                    <i class="far fa-file-word fa-fw"></i>文章字数:&nbsp;&nbsp;
+                    6
+                </div>
+                
+
+                
+                <div class="info-break-policy">
+                    <i class="far fa-clock fa-fw"></i>阅读时长:&nbsp;&nbsp;
+                    1 分
+                </div>
+                
+
+                
+            </div>
+        </div>
+        <hr class="clearfix">
+
+        
+
+        
+
+        <div class="card-content article-card-content">
+            <div id="articleContent">
+                <div class="hbe hbe-container" id="hexo-blog-encrypt" data-wpm="Oh, this is an invalid password. Check and try again, please." data-whm="OOPS, these decrypted content may changed, but you can still have a look.">
+  <script id="hbeData" type="hbeData" data-hmacdigest="d0997e5099c2f045e515aba4fbd2ec170c65f3dba0d184f3d337af1e627752d7">3ff77c54aa7a66ade165d2786cc07e2ff3032ba1609f2314e3a8bc472b7589933a5f5c1250c829474917890efad73f59e17c1500764311b17982ecc3f953991b79ed737a520fdb0e67e2d6549b05fe4b4ff07e050577f343fdf78bc244d76392f6b86840e672c6117d42eb446fbb3941d99c940007f069285dd9ae1b8246508dbf95eec8438b76a65b973594539aedd75054f7a8f9f6470985aa0d6d235d16ca0138fd26c31745ea3b894020ec03a2cf8e7885c1c4c6c0713b20bf6f65ebba38979e681ed130bee4c271f7866570ce0302a62d1fb6e7791e24c89a4da433bf4a3e723753aaa5e533f8bd8a4a188146367fea87775c7c754ab4a6a1fd4ea684efdc50199345033063b91a630241c977eee3ac6f2151bef8782ff9fa514ee52ca78554166729439fc15e626e8529530d9d3b1e3642613e8e14eeaad47607055c9f7f2ff5b376e06f792badaa4e4491e0d6a7f6a4c120b7161b4bc0eea97e97d93bb34640df81186c282f3fa4b175fca82b60ca4b9e1efdca6924d70ab08bba0c6e8861bf95e3834c04a51720f0f5e8879d583da5bd4d361fb7f8849e51e8837052a0e87a303ae6d1547add08b6fe56b5c7fba9003e6d9af60cf4c7b23bb1a7c63640abe7bc5a971c9dbd393940e6cbcf3447086889001b9f8b406a8880763e316cf45f224350375c4f31c2e753e5d712a02f16b3a1e3d68c185c887f601fb584f418fad3ab58db985fcf7b448568a7e51861dd803eda62b8de975462842eaacb0f83a58a78aa8600aab7bbecc45fd0489fe03360f36d3a68f4debd8fb3c68135959bbbce047ee7e3511d96a5a0ba93b367de3da239c11484401e7064b3faecef5cc184da4c08b2718bb8a20a2dd795f8db6f06bf54da845f73ec10b978c2a927cc96aea60d29433fb76d84d53bc20eb192a2ae1b551bf8f9e2f714c7136c8938433231ee067bc4714e27089c2d6fd3a76fcd0585e5ab7484d69d060ab14bb68914443f111299d4ee650044bc7953f99f2b8d33f9f1b0206f49074dc665bdab9265d07ea180be8b29e08bbea79ae4b7c3d35850e6301c14f9020f9667d84ddaaaf870aaed4af34920bc0e8be35d58a0a39bdad260c33efbecc822d4805677b3f98f9d7896d72b8da05acc359d1476bf1ee0183388adc0c40a1237b3593ea7aa4a0cff5c39d1bab5afc94e0e0508778e9a7b63ec65035632077471b3f4b4990c0917fb3e826850514dd3d3dda6baee919f78af9a26cefd067a9d7efd6854d1257206e296b3038fb1b57e350d30e98fc21ff381444956d9569bb5436e630a1c0233c56acb2227188c0cc6cc80ac37bf75608a9e2b8d0f3100326e42257fe308bda4bb54bde272c5dbc2140117332a9dcc76a46ed9e8f8a0a25a9b0e1f3471b4b66e1bde46a84c6978c2e72da0b953f6b178f52b3d918fca205d7a2c65699be5f5af8c1d7b59d44babb7b7471fa2595bc6498b04ee531fb00c1a04d70d7555300b9b96dbb8a3e75fde448130938824f471d1d1870efd74dc274b399c6b4f631338326670781947e92d44d638bba8c87b01d5071e15d300a5b90a9d7dcac952ff7132127ee6c7565cd83e0e428b2d7f00ba4b047d0305af447592cbec2379f52661f399818ece279734ac7f2ca62fcaabb30b108243816d54c5c4fbb12113ff28ce83f0c6bcea8775be449fd13ca698c087cad2faabac29e891e95edf3e0e158dd90fc2dd66fc7d394047633bb014f945ccdf5abc1189aed727085181617dc6942d3b1fccb214770bacbd17a9c43ee289c0082a20e4689ad5726bc3e624385ce3134f0ba4a1a4c27f4a938c8065febcaa4e75c08a68a2a13e1d11d407e136eceb59eec3252ee540319e48a735778e20a531a151c01099aab8d9988d2272090420307974cf8e914e3f2b21ae65e3bf759a734e47363e14d15ea239035b076732f96e0d3206d1046d7d53485de230fc668ed6728c0c6bc9fabb8c2ee9dc06de9f9992a34ad2ca6d066c2d9a9f4e3f775687c049f77055d8dda81584d595c944dda55983e0852611f5e4a8f5fcbb1399eacc3361d2c566e3b18fa28fbec7b28e9ff27f50fa1a67d4be325982a49c05ee4f86250bd64c6152addd8dd382c5f96fa1cbef5451504af46a908ce06e5ae1c31fd3063888bfe84ee432e1b9a6be2b9e52aa26a1fd77709a1b0750954d62b48f7391a7ef1e617f98ff9761fac0c1317d359b885f02d072c11a588698edc18f7058aaaf885fe39831f4b5c43d997d241e5b991769ed4c2936e69d311f2279ade64387efb6b0fb94d45f5c4f66fe8b9ac9d9657003ac8113168f0b563a39c1ed5d177803d401752f74e429fcb52b79e56a7b2d8b50b980159f8ebe0d650da4853b8df22b4665a3ca7f6cf31f571d7b6fc89a9c8a5c9e13c5ae5d3de45e1ab32944f355d7670c4308661d7b42437decebeff44ed60b6a79a91a8ebe27cb47383101818a9dcda37bbaf96165c1f20ffb477268e755c63d3d9b4ef4db7e0d32c139e3b00cc70c716834a8f346de1c12bf565effbdb1aad9ca40f484a808fa668641c26330b32a92fe84cff79df591f623edee66abe3b2ad9720e62df8c97da4891a328452ab9105b3b79a0472a29752242eca0cd7c7dd35ac80a33fed116b28bd6c6bd1643d63bce0b0476075c90b3f126a2f1ec8841bed1804265e1cb3cd806a55b777ccf11b18c740f1cc5d04402373631954e92aa7b80f00acca3471de85fcc05df87f48de9522fba92cae79efabdeac2aefe2944b233349165f3f1ca40e1df383b6a17e581c19256342ecb6ad1a47616b1033ed1f3fce8d7fa103d6d4128304ac4df243d1da05bf71f1eb6a8da4eaee918c5ca7c05a741051936b0470747579ebb927375d33035164c34b17d5a67b12e5ab218b3eb4e5a7c4f75bcdf39596efd59227cc2d0d2243c96d0a2a7c0fe623d1d46d7b4e02b96cfa3d5bdc411804bc7093fb6267ad5d96329c164973f1c4e845ede14cbc702658a8d15b2653452e8f01f29ba6f4ca0a9f05a6efd00b65366f10b032a78d01b67f72c00b5746ee84f4d72ea215a1c6bf6686a70bee3acf99d71a935bcafa02b35e4fc9ad82cf5f5e83300e6279ae5c211911ee8be9162089ccd7b8f61b6002127026bcaa0f6c33f65365558022bdb778ad8510d455b30d28f906c045cefdf5339686a9085f3789543b9ee721fdba6b8faa0e8835104507fbb3a827155e7e43bdc0e8fecc1518fef8243fc81b0fb8505b71a2b8a5d613590fdf324af9bffb790b5305fa42383cdcdbeacbb0f0b9b868f4f276be071a639346f7e868ab3ca1b8142420535ab0ab789900cea94ba1582402f95d0a66203c170edfd4301a5d3cde7f53be35e0b5f1a86d64066539bd014e2172e09bde0343690f6c246713c2b13e46f2ccff76c81a666ffbd68c1222bb6160c69d604c5b7b07e9c1f3707897fd0711a95652fe5324a697fbe5ee2dd0222df6466dcdd7901c598564595a08e9ded109cbde014727850534db3eb454754b17c17d8bc547af8264845cc9bb1f6bc549950300304517d3f126b3023218618363499aa46a14b3669d91e6d6152f2c7cf821250133ebdbd262fbe189a2ded6059ae1ca820c72805ccfd3ac2abde763913f1524fbdcf0191078c8c24aa7acae11a91364019f1dfe994e938478934461c60d9c940924e0aa585a25cbda3ba281bd7a07794ecb1f2c4cf06a7f9e4976a63ef2f5a15e3ee1721ac70d5c1d398f950fc7099f80a89e9ac4e30e88b6d9585fd4d4ed5b936408a079e5206ff6a6aa79a49fa18ee35b21b88fd98a6c2eef5eb0cd83596231e78fd284c3495d195ecaf21c9e6f74e056a68b0434440afd21e1ed44629545b38d3d5aa20cea440f776e8da54251573fcc2af5b13f075c1f92454e10ae8fd7d160fbccab1d214afe1a7d71836b442a374ddf538d8d95d3d89007d4f34a375204eea973e6f98f6ccaa6a4e1cc80d40e68f81dace60be30d5eb19b6133b6c7375062718cbbaf46d87aee68d51c02b1aac6765e6e888429630a606bd1ce2bff9b679a7de7fd372eaf0c096b655fd590c0f73406a091303dcdeed5b345d859d21f0af0f39e2b2b1b24be14a3e00ca4a1dbbd9d2b5cb4d454d37e70d158138d766b7e30e5a9c5d24d9ed75e1e742572bfec227c3f12bb0e88717c9045256ba4bacc559baebabb788dfb16ef2b25b98523f5ebd9399bbdfc94b7059ddeb0babaf4c44dd169563343bf719dffbe91cc2b82cdec597f60dd403120e5fd431473c76b208232f22285c94e0cf15459f31ac57323fa34274c159cd78ba44f2c5f6cf8bea38ca0d50bba90428bbcaefa41c07b3fd3fd57dcab798575ef75fbaa6bca00554426285f8526733d396e1b6e87d77acb031344473aecfeea66bd76307e1538efe918c78b23c7a40d008fdf5f5fe09a7ca423d92c1700c06760928cbc0d0bdcadb6bbe7775349412d5c683ebc5163e85a32de2d16812300f687d20866d94c7d43fb5bc48408c8f68e29313cd17bc6cb049a6dbd00edae78a3eb1bf60f449ac00f2615a40fed880a025db4f34d1074c0f835b0524330f351518ada8f3f101d074b558f3ef5a5c25b00979b0f918a5fc94ee1b58e83f900b18f6d6d195622eda730287e791d4d2dc0d0139b27d351563a1532eb917d4511027c5116b35304a7c8dbac5d54e276f93be2d8bf56b992b15c824105df70220e4497a4a4c3cf9e1ed74f0383c06482fd8696c29e6524422a5e7d17359a181732703a6a88258a8372ec7ab3212ec0fcc166ffd2666cdc4616d0da662fb1a0f0a31b9dd9a4e298694a32ab458dfcb954b48e97f9a631780837971475e6301799ec21d8ce7ebfb2fe0ec48655117692f24e347516088a7d091b2d617d496676a634eec464b898994655aeea0f32b265dffb01f514d244d1e11f8035444d0c78ee8df258777028a818eaf2a7df7d3bbc0a0241aa86fb823d9ee3333ae39b95222561c580add1de378ad7d6b872bf8c2ef337de92271c7cfdad975753e2db9ccd55ad4002744c96dda34a593be4d8ade8b9991632941ecd551e4c6c0de7ce4c5f19c437d1cd3bd9e6a26835090c6de8d5223968f3890a2c7c517153c4c7b376f8dc4e633dfa1bc7cc0aa9522d66859b23d081c3ee92bcc55fd0e6064077c37369294863ea0d9d06c0d9f95fac2b03f6988b9681b1547182bcfd57c8de94a99abcfd003d738b51d459ff1b3a6c918d27dd218d51b548989dba2c159843ae630e47654b073cf740509fa4e7d36e567e00ce8e897e25beb40d008bcdb5060da965dd5dd004381ee46b80523270f24b97f31e496c4c040a1cf519dd001b03537deb6cbdc575a36ac19e6ab49a42f9766975d956dd265fee222b83192ea8e8a7b5b7ab48e986abdae2651992d5bc9fcdc32ee1ef0c9c15268da221b911dba733ff07cc5d5c18497c430db1f3eb9098616351153f9bfc584e85e8d7484abe842c80ac0e7f939724dc057f9a5c54c3b82e1cb0432a78f82fddb1a73f751ec50f3cb3ecf9c45f453fb2e287034f32375e8e39276974b4d3bb0b155a53720ca10979fe61ee6619d5dc0bc28bb632f5ca6dddce53af13ef671b69ab8b07c4dde4ea91a7aa111ec10218ff0409b1df9c222b4da1d20694218734304ea9edd77572995eeedab8154c06ed4f164790eee94204215157d5fa366c7fd2c58448e27c2d7e5f6efaff7eb07c38e71eec5db63cc16ba5384941e309d059d301f6c9a49c99ddf408c1e601d8d27b96f4e0574afa9fcef6ca15169f10c1eeb33bd42a1c639c45f18516131a1202a20e2d04c25ff3109178f6a6889c59f7369e40f2c65b9b914c532e03fadf2a82120aacf87e32ade39247b8a94892981add5eaf279e65c6b61f2982cebb0ce25f53560ff215a49b16d5d9c62933320ad088d553953c3328b3db6a7a06e892ff3ac4caf20dbe8d388b5eb8ce14b6c1d8ab459fb89ec1e50480abdd29e39a4670db11ce1b75302be78f328bf631edadcca7b7a72d08da15a3415c9fdd474824fc854eb8a47c6288b0708eb9acffa4fc7baec25e7521fcfbf587992115e16a0a4fd6b2b9790f850c9c230b419cece67ea6c2ece683086150b9a4847c67889a4b5338694ebb3414ea0a55dfe18ebf34bbd0fa166fad7a4f2b79ca9142905ef52b599b26409340a90e2d9213a18e311815a4e7e3995bc57b88ce1ac48a2f1eac3a10c756332f4027cb9afde4d955c6dd79fad6ac525dd6246cae82df416aa61e20f091bcd20e7997adbd7c4241e6a2338229d432f9e130652ed71cf3b28d73f788ec7e278a8aff8740ae1e6dd4858b02a47eece71b0751ef4f78c91983e0d28e36c860949e4d856aced31986104c371ebe42a3538e785460ae341929120e96a0b0688fd8be10e0891128f500660014c2885f23743b4d8b87afb87bd219472807bbe7d0a18bfb574e4819bd15a9a6385ed629218e70431053b1a182eff4450179b8b1f309f955ca3fb37707ad3e177cc19e61ae1cd228deea2a209588e1452e9c4782ae8f633b24a1f72aa2a707166b3a1b26979bb41a81b27afa7032564493354f1d9db9f54e9f51bf3fb93dcc2d88d991a3497e04b43f392269c0516f28b08da0666ac9310a2f5e971bb39b1acc7aa1ec5c931706f202e114e3c3567c10ae43a5dfc05469338065a50802e937efe3c9cb87e11929dd5662dc7be3d00c50d6c00fa82df946b01106b7964313c294557de498a7eb1c95958ccc30275b7d6485f9e4f24bacf3e0c14f62c9884e3913a1453928ffac5a1ffb596f674412d2ab7eee149c707c04fbc2224f2dc15180e1549f5be5569bcb748622fc1dc9e61eeb171781b914bc51c3c5bb91846f23bc7564367ecf6ccf2871114c06472222b758cced6b49cc38fb679cce347e363b405739830d81f92335afe5a11c93b91caf7df1ea4e62edd17b8ca350da8e322952a215544932c82725f27a3c8cee491ba175849a92bca7f26397abe88c5052c86bfcc88fefb9b1c726fb89b062d94f4cd3c990b1602a06e101d56ed229036fbd00ec9139ff88b874ac9c44291f109c5fb44e24b5efc4090539d2e05bd94332f75bbeb3b732787aafd1719742062811fd4fc3a08692cb83502fc0c52067d55d38d31c50e2c0ba20518ea13705cc8a0096d1935b2160360beb085f484d3aba84bd5c28a2970df587bf5f6048718a1d7e7c024efd1701775fcf9cc84a69fefabe2f8bbad44e2fe92e6205881de16c1e1bdb124ed4c107e76016b937b6f5350fa290a10122486c02c4668524392a040ee274f007bed2ec7a255422fab4b2d95cd184da69f4b1e4cdfb0474e49e35df20f5096ff0db8ca092f21aa33ff5abc44bc6677f4a580a7513c9315379dde48d5cfefd1389d8f4bd7be5c5b0be8c97df2d488d4e2e7421232747f318ec6e23b8143270ef37b5d3493b34f1d4acc3b34916d368551087a3986c28a3970168ba29c1f491022944c029c9c8f22c2e0b87f6617f6d59ea1b39320f9131f11bc6a5e6a1082f39e237fc7377cea0073934b9c6d6b68053f8d8f1a1f3da1a7c8a0a23a72d5f3e5e158563d9ce474d79e65e3e1d9001ee593a3bcab6a8bae28b6554d08e33f918a50ff2c1f10e854d39d5aafcaecee695a34589da42cc485ca1e8e05a9a33d0a9d36a672d4a492172d104f95fc4a5140f01f0d33a056ef919c11068c716a754c5b058de7db925a5a8167232d1ddd8884342991efce8d92617bcf7e2e8edbf90a2457eb2942908440dbc28774a648d6258e394f5a7124d7d686feb591d1fde610ad2aca3b5970f5fbd44815db9c9a7278544a4bd345169faa61c0a47212b26b678f6e5d87a05e2492d5d6d5550508f2da0af09b8f04bb2807dbd7541a3dd1f26c1b080a696566945001135ff80ea5c906b57d79918b52524947e302adb9b95b57f4f0324b3603d6488b3d03343f7c36739e9d841941e88269654439c3a031cb0d1f119e4105193db61f833ec69576997c9860374c992d1fa18c82dbd252397fda861872420b931860faefdf6da7aae0d5f1e9a47c815f72c3b65d50c51df1591e6d91ee27ab42a487def666e7a5d07385183c603e0c75dbf02ef16ac95532b789dd23aa7e9d985d427857a6c8dd93f107ddfc4d8a9689ea42cf9ac827e874d0432d5a0c5a3a1e6107709de671c0cedfcb7c916eaecbd9743df0855deb9aa69a93f2a440309fb7687c19f3fddc98d8c396c9f49c59f88dac6e7cbb23e9fb78c5b12f8046f4cd56c06d3de53ef80c107e4f3965c0d3dc39f85eccba8aa611de0c3857d9c1f70d6ff2e0bfd4f1c3b25d074313e8f0e32271fae62a3bd29fd60cf40e69e27f73eb1e5a30c0db6e99e5226a2c01e5d4bd842f89dbe55175ffdd3129ec096e8e15d97b0a2b90304afb72b375299827488d07ed61a4168429e6ca56553847bc0af06f71ae0157ce05d25405ccb3fde2b3a298090d4dd199f3bb396d10d2352a1b9715525b89ede527527ebeb8726353e26670ab3296cc23e07115c92bb3297f07cdcdae0046d4bde89cbbdb781dab10489ab1e04b69df05b00577adda1ca3a8d1ebee5242bbdf983b9489c0a7c5694df88cd3f88af883916e4a792ed7b7959c256954c06a55c1c4e4b1d097bb9a9a8b52fefad20237c9da28b9da0ea4bae53d543f18d5afc5a5c885631c8131d061924720924a414e246c22de560751fe88692651f57d728f7381e1bcba054ac740ef32431052613742097811510c830d8be290b22e7e02f79b4e916ff72e5a424733e5f1c16f984d24b8d72b1245ae470cc9baadc3e04051b39181806d72ee22a9c452e7b411a5eda4b9c4f6d5bd835d1bb96c02a63f3585c49a8f5e2ba2f739b7e9d0dac401edbf8f064288a391d55ed0da0ea71e5cb00db33a5eff064488be1b46a36cb60055331e5dc5ed51ea3e3602b8bc4b0463874e5a5e1318a64d3a5af899f47bda35f2b7dc436054c9b316ecb926f10e9aa9398483db86101a90e08d4591854c96383329f98ba6ef2fbcd1ff22d3954c3d1639bcf16038636e1dcef25076c3c53f0aed7ae2cf7a00882314c4a4568fd9db519986db6f134c171dbae054c04ba6afa0f7f75e3c1cb39faa5aa1377fcd2e06adf9a8be09f53c83c461b4e441cd8e0183323a26bac0d6360f1b6709c27da445b0c62d8779d60b852b428858ce3f6759fc024d90e7cf9d3618c49ef7c9ca0b4fee91320bca5e8b1362e1271ba8c118dd96e16b0d4e69453d13c5e2a692763c3c1862bfe7b8568bd7350a5de3ed659ab28ead6cf3c9f840f2c97fd1a1b075fa39fbaf72d3d6b5f1a991649fef60424059d832498f6ac3ba721a18daf48ec5c1e81707828977085217e2b665c8d88a5c1cbe553aa082466f89081fbdb99fb752a8eab1efa82ad787452e45e641e2f1d6352f2230b461b2fa94e5dc6945bb261780aa38449413949e531b3568a7d3269ccba4f6d4e77af672e5a3630a1da7645113e2b777428aa97fbbcc5782bd2f8d2d09289d722a9ba1af0467239db64bf917c95a5075341e93a10c53635c91b96db19c4839cff838f16bf01a818944c310b4c66106aae800b581bf54f76773c4bbe66239e765a25db34e8b02907fd997da821e0996494095879fa8747e9389e42acf0fcdeafff64102b97793a5e76aa8e3bba08f0e11a192d2afc0da0af5743cd22d93d21b90b1fe4c9c4e8b9124190a327b8b9d08b2062b27cb99c703ef845305a720801d51042a721580b9f33675d6295473a2e32b18eb13701e4f1087eda5c060d26f5d10e35c9d3df1cf9570554171e55368fbc89f80dcddde7fb74b3e461233d10bb0b3679fcd70b0fedaf56d22f413c6e5157cf92a621eaee432f70c5b69c9c52f01909c82b685441660a9df21165e8ba975b9cc7fe958a9c18eda3be170fcca156cc1aed50fccefe59675d5d9284832971dc9f8e26c9f6749d7cd48ecbaabf9e04682d3fe9285572301f8798ba42a8c8cd6f97fff80e93e41d9ebfe5ef3431f6569b1767335ba5605d71ceb4658f33c4056e82de2cd3dc0ce205c1f0c634ed2c54adc8d28d50b25bd602f750303919ba9a88704864bbea08ec53dba9c4cd180382d212f2dd8246681c27caf1eae644460883dc915375852bfb39a24a464deed8c7c53cfeb3b9a5dd060e84bd73ca4a1ed51b3c7118ee93fbca9cb9bf0ef05cbcbfc06093062375e3bd9ffa9cc9c37f60fac6292fd9c0ccd693f7251f7674eb81e049d2235fdf0929bc02708a67e116c5b007462ffb7f92524111af6a27db6f9be967a09b11ec61e56c38474b49998b024478fb126e609e52264f0a3e4e92c14dda11516b1dc4fdeb4586f58cc6bae5948957e5f19430ed823ec5d1e7615a945b668b9345bc4fb6f1d4850c1ec9bb6dca2593092949eae4dad893a795d7a49047b82c4fbdbf16e4868f18af7d826127ac229e827fb8e09a6a53882dd4b1ec525b1fd2ee58e1c7ed9610021bf2f59cd19dca9c6818046a5c6eb35b282ec504fc23d72493acbca2a701c11001ea82ad43fdb3bfe891bcd862c5186c288435b65d11488ec568e1b34e01132d0feab6bc6252b7d63a30216e1ef0929d62e528dd97192e247b0156def461d4364b22efd85da86652321991defc90511e101fa62b2a862ae117b23cc295857708eca41c6c0b6ed067b8f8d881fec0e5bb2fef60211c8430eb990647a5ebdfc6cb7a8ca466bb3fd4a337bb3542bb2b48e418bc8a0a30abebd464facb9abc0f870bfa9ec0dd2285a2f6ca5db3859561f82f2a861c28ed53cdd4995790df16f695c5eacccbb1e6f655fea0f4d00daeb71923abcef03788de05ea9f1fc6cbf9dec78e74c9692995735d68a502781fa6a857cbd42df2e7172a68e8225417e452e18406d74e0046b5efddf88f06c39012764383d33db942f45137e48cf075f78825f6a93b539ce3598c29d42f0128f2a8298e1feaf293e07267906de173844cfe1535cf0012c1b10c74442c01edc43c920ab4fb831b1f7d8e971db0ed6a9569033f2d181bcdc2d6d280d47ca98cf24e7e160475d6be762f6ee069e3c2268461b3be4b4ce493562951827b1447e84d538a91270c48d77c9044165be5cb2d26db5e963ba2885d7061d692e9e8f3657d586c43e5bf2ffac785b14a7d164e24bf05de03ac76880e9d7e20da627fac0e76455f38fdf4880478929f3d3acd97a62131dfbc74b8e12cf71efcc60acb9a1d88e74ed7be398e54c00902bf1896f5c5cd650c1a1a940e1a833d8ed1fa3d09f81d6c131029235097ed1d26f3ac5ea758ba4ea472942ee40d14bc2fe529ea3f71b49b02057fa1f0e47497834addf490cfdda34d84b88a5eb6ca411830dfd3b78b2b8cf0b0b32c610b4d18eaa7a2eb32bdf17500af34036d2585dac01e01e9d432b852dfabb43468088224eb37e8e0a85fe1e99a9f215222788780cd999f3a9cacf2089e5a1ee0b51a65d43aca3039c6b24672cfb67e932080ad087dd5c6f856120b4bea112ce9823af4f84f8d73929bc0479121d16476f84b689f5dc6cfac0723fc7f0caea2d57c296dd5e9aee2c530ed2b2005fba783acaf951a37cc6a2c704ae9328bbc5e40a1f0b53c555230601f07d5d5ab31f2402867acf51a1ef2cd8fe3fe7fb9213b91553c7acea8883b431b2220b28183fd50078b3044211d4ab00785591d4295b45df09f678422de2c2487c223be4d44f1788b0f7326a919587c2681b55f21889b18075625026a64219d3ee039f786ce7f95</script>
+  <div class="hbe hbe-content">
+    <div class="hbe hbe-input hbe-input-default">
+      <input class="hbe hbe-input-field hbe-input-field-default" type="password" id="hbePass">
+      <label class="hbe hbe-input-label hbe-input-label-default" for="hbePass">
+        <span class="hbe hbe-input-label-content hbe-input-label-content-default">Hey, password is required here.</span>
+      </label>
+    </div>
+  </div>
+</div>
+<script data-pjax src="/lib/hbe.js"></script><link href="/css/hbe.style.css" rel="stylesheet" type="text/css">
+                
+            </div>
+            <hr/>
+
+            
+
+    <div class="reprint" id="reprint-statement">
+        
+            <div class="reprint__author">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-user">
+                        文章作者:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="/about" rel="external nofollow noreferrer">努力搬砖的眼镜狗</a>
+                </span>
+            </div>
+            <div class="reprint__type">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-link">
+                        文章链接:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    <a href="https://jiang-gy.github.io/2024/09/04/sheng-huo/du-ni-xiang-huo-chu-zen-yang-de-ren-sheng-you-gan/">https://jiang-gy.github.io/2024/09/04/sheng-huo/du-ni-xiang-huo-chu-zen-yang-de-ren-sheng-you-gan/</a>
+                </span>
+            </div>
+            <div class="reprint__notice">
+                <span class="reprint-meta" style="font-weight: bold;">
+                    <i class="fas fa-copyright">
+                        版权声明:
+                    </i>
+                </span>
+                <span class="reprint-info">
+                    本博客所有文章除特別声明外，均采用
+                    <a href="https://creativecommons.org/licenses/by/4.0/deed.zh" rel="external nofollow noreferrer" target="_blank">CC BY 4.0</a>
+                    许可协议。转载请注明来源
+                    <a href="/about" target="_blank">努力搬砖的眼镜狗</a>
+                    !
+                </span>
+            </div>
+        
+    </div>
+
+    <script async defer>
+      document.addEventListener("copy", function (e) {
+        let toastHTML = '<span>复制成功，请遵循本文的转载规则</span><button class="btn-flat toast-action" onclick="navToReprintStatement()" style="font-size: smaller">查看</a>';
+        M.toast({html: toastHTML})
+      });
+
+      function navToReprintStatement() {
+        $("html, body").animate({scrollTop: $("#reprint-statement").offset().top - 80}, 800);
+      }
+    </script>
+
+
+
+            <div class="tag_share" style="display: block;">
+                <div class="post-meta__tag-list" style="display: inline-block;">
+                    
+                        <div class="article-tag">
+                            <span class="chip bg-color">无标签</span>
+                        </div>
+                    
+                </div>
+                <div class="post_share" style="zoom: 80%; width: fit-content; display: inline-block; float: right; margin: -0.15rem 0;">
+                    <link rel="stylesheet" type="text/css" href="/libs/share/css/share.min.css">
+<div id="article-share">
+
+    
+    <div class="social-share" data-sites="twitter,facebook,google,qq,qzone,wechat,weibo,douban,linkedin" data-wechat-qrcode-helper="<p>微信扫一扫即可分享！</p>"></div>
+    <script src="/libs/share/js/social-share.min.js"></script>
+    
+
+    
+
+</div>
+
+                </div>
+            </div>
+            
+                <style>
+    #reward {
+        margin: 40px 0;
+        text-align: center;
+    }
+
+    #reward .reward-link {
+        font-size: 1.4rem;
+        line-height: 38px;
+    }
+
+    #reward .btn-floating:hover {
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2), 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    #rewardModal {
+        width: 320px;
+        height: 350px;
+    }
+
+    #rewardModal .reward-title {
+        margin: 15px auto;
+        padding-bottom: 5px;
+    }
+
+    #rewardModal .modal-content {
+        padding: 10px;
+    }
+
+    #rewardModal .close {
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        color: rgba(0, 0, 0, 0.5);
+        font-size: 1.3rem;
+        line-height: 20px;
+        cursor: pointer;
+    }
+
+    #rewardModal .close:hover {
+        color: #ef5350;
+        transform: scale(1.3);
+        -moz-transform:scale(1.3);
+        -webkit-transform:scale(1.3);
+        -o-transform:scale(1.3);
+    }
+
+    #rewardModal .reward-tabs {
+        margin: 0 auto;
+        width: 210px;
+    }
+
+    .reward-tabs .tabs {
+        height: 38px;
+        margin: 10px auto;
+        padding-left: 0;
+    }
+
+    .reward-content ul {
+        padding-left: 0 !important;
+    }
+
+    .reward-tabs .tabs .tab {
+        height: 38px;
+        line-height: 38px;
+    }
+
+    .reward-tabs .tab a {
+        color: #fff;
+        background-color: #ccc;
+    }
+
+    .reward-tabs .tab a:hover {
+        background-color: #ccc;
+        color: #fff;
+    }
+
+    .reward-tabs .wechat-tab .active {
+        color: #fff !important;
+        background-color: #22AB38 !important;
+    }
+
+    .reward-tabs .alipay-tab .active {
+        color: #fff !important;
+        background-color: #019FE8 !important;
+    }
+
+    .reward-tabs .reward-img {
+        width: 210px;
+        height: 210px;
+    }
+</style>
+
+<div id="reward">
+    <a href="#rewardModal" class="reward-link modal-trigger btn-floating btn-medium waves-effect waves-light red">赏</a>
+
+    <!-- Modal Structure -->
+    <div id="rewardModal" class="modal">
+        <div class="modal-content">
+            <a class="close modal-close"><i class="fas fa-times"></i></a>
+            <h4 class="reward-title">你的赏识是我前进的动力</h4>
+            <div class="reward-content">
+                <div class="reward-tabs">
+                    <ul class="tabs row">
+                        <li class="tab col s6 alipay-tab waves-effect waves-light"><a href="#alipay">支付宝</a></li>
+                        <li class="tab col s6 wechat-tab waves-effect waves-light"><a href="#wechat">微 信</a></li>
+                    </ul>
+                    <div id="alipay">
+                        <img src="/medias/reward/alipay.jpg" class="reward-img" alt="支付宝打赏二维码">
+                    </div>
+                    <div id="wechat">
+                        <img src="/medias/reward/wechat.jpg" class="reward-img" alt="微信打赏二维码">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    $(function () {
+        $('.tabs').tabs();
+    });
+</script>
+
+            
+        </div>
+    </div>
+
+    
+
+    
+
+    
+
+    
+
+    
+        <style>
+    .valine-card {
+        margin: 1.5rem auto;
+    }
+
+    .valine-card .card-content {
+        padding: 20px 20px 5px 20px;
+    }
+
+    #vcomments textarea {
+        box-sizing: border-box;
+        background: url("/medias/comment_bg.png") 100% 100% no-repeat;
+    }
+
+    #vcomments p {
+        margin: 2px 2px 10px;
+        font-size: 1.05rem;
+        line-height: 1.78rem;
+    }
+
+    #vcomments blockquote p {
+        text-indent: 0.2rem;
+    }
+
+    #vcomments a {
+        padding: 0 2px;
+        color: #4cbf30;
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+    #vcomments img {
+        max-width: 100%;
+        height: auto;
+        cursor: pointer;
+    }
+
+    #vcomments ol li {
+        list-style-type: decimal;
+    }
+
+    #vcomments ol,
+    ul {
+        display: block;
+        padding-left: 2em;
+        word-spacing: 0.05rem;
+    }
+
+    #vcomments ul li,
+    ol li {
+        display: list-item;
+        line-height: 1.8rem;
+        font-size: 1rem;
+    }
+
+    #vcomments ul li {
+        list-style-type: disc;
+    }
+
+    #vcomments ul ul li {
+        list-style-type: circle;
+    }
+
+    #vcomments table, th, td {
+        padding: 12px 13px;
+        border: 1px solid #dfe2e5;
+    }
+
+    #vcomments table, th, td {
+        border: 0;
+    }
+
+    table tr:nth-child(2n), thead {
+        background-color: #fafafa;
+    }
+
+    #vcomments table th {
+        background-color: #f2f2f2;
+        min-width: 80px;
+    }
+
+    #vcomments table td {
+        min-width: 80px;
+    }
+
+    #vcomments h1 {
+        font-size: 1.85rem;
+        font-weight: bold;
+        line-height: 2.2rem;
+    }
+
+    #vcomments h2 {
+        font-size: 1.65rem;
+        font-weight: bold;
+        line-height: 1.9rem;
+    }
+
+    #vcomments h3 {
+        font-size: 1.45rem;
+        font-weight: bold;
+        line-height: 1.7rem;
+    }
+
+    #vcomments h4 {
+        font-size: 1.25rem;
+        font-weight: bold;
+        line-height: 1.5rem;
+    }
+
+    #vcomments h5 {
+        font-size: 1.1rem;
+        font-weight: bold;
+        line-height: 1.4rem;
+    }
+
+    #vcomments h6 {
+        font-size: 1rem;
+        line-height: 1.3rem;
+    }
+
+    #vcomments p {
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+
+    #vcomments hr {
+        margin: 12px 0;
+        border: 0;
+        border-top: 1px solid #ccc;
+    }
+
+    #vcomments blockquote {
+        margin: 15px 0;
+        border-left: 5px solid #42b983;
+        padding: 1rem 0.8rem 0.3rem 0.8rem;
+        color: #666;
+        background-color: rgba(66, 185, 131, .1);
+    }
+
+    #vcomments pre {
+        font-family: monospace, monospace;
+        padding: 1.2em;
+        margin: .5em 0;
+        background: #272822;
+        overflow: auto;
+        border-radius: 0.3em;
+        tab-size: 4;
+    }
+
+    #vcomments code {
+        font-family: monospace, monospace;
+        padding: 1px 3px;
+        font-size: 0.92rem;
+        color: #e96900;
+        background-color: #f8f8f8;
+        border-radius: 2px;
+    }
+
+    #vcomments pre code {
+        font-family: monospace, monospace;
+        padding: 0;
+        color: #e8eaf6;
+        background-color: #272822;
+    }
+
+    #vcomments pre[class*="language-"] {
+        padding: 1.2em;
+        margin: .5em 0;
+    }
+
+    #vcomments code[class*="language-"],
+    pre[class*="language-"] {
+        color: #e8eaf6;
+    }
+
+    #vcomments [type="checkbox"]:not(:checked), [type="checkbox"]:checked {
+        position: inherit;
+        margin-left: -1.3rem;
+        margin-right: 0.4rem;
+        margin-top: -1px;
+        vertical-align: middle;
+        left: unset;
+        visibility: visible;
+    }
+
+    #vcomments b,
+    strong {
+        font-weight: bold;
+    }
+
+    #vcomments dfn {
+        font-style: italic;
+    }
+
+    #vcomments small {
+        font-size: 85%;
+    }
+
+    #vcomments cite {
+        font-style: normal;
+    }
+
+    #vcomments mark {
+        background-color: #fcf8e3;
+        padding: .2em;
+    }
+
+    #vcomments table, th, td {
+        padding: 12px 13px;
+        border: 1px solid #dfe2e5;
+    }
+
+    table tr:nth-child(2n), thead {
+        background-color: #fafafa;
+    }
+
+    #vcomments table th {
+        background-color: #f2f2f2;
+        min-width: 80px;
+    }
+
+    #vcomments table td {
+        min-width: 80px;
+    }
+
+    #vcomments [type="checkbox"]:not(:checked), [type="checkbox"]:checked {
+        position: inherit;
+        margin-left: -1.3rem;
+        margin-right: 0.4rem;
+        margin-top: -1px;
+        vertical-align: middle;
+        left: unset;
+        visibility: visible;
+    }
+</style>
+
+<div class="card valine-card" data-aos="fade-up">
+    <div class="comment_headling" style="font-size: 20px; font-weight: 700; position: relative; padding-left: 20px; top: 15px; padding-bottom: 5px;">
+        <i class="fas fa-comments fa-fw" aria-hidden="true"></i>
+        <span>评论</span>
+    </div>
+    <div id="vcomments" class="card-content" style="display: grid">
+    </div>
+</div>
+
+<script src="/libs/valine/av-min.js"></script>
+<script src="/libs/valine/Valine.min.js"></script>
+<script>
+new Valine({
+        el: '#vcomments',
+        appId: 'gSYScb3OEj17x5gSEdBc7Ac2-gzGzoHsz',
+        appKey: 'f3ThXZGooFJSWYKhmy1RM6iE',
+        notify: 'false' === 'true',
+        verify: 'false' === 'true',
+        visitor: 'true' === 'true',
+        avatar: 'monsterid',
+        pageSize: '10',
+        lang: 'zh-cn',
+        placeholder: '留下你的足迹..',
+        enableQQ: 'true',
+        meta: ["nick", "mail"],
+        requiredFields: ["36adc97d78119a362a76bf31fdeaf94f"],
+    });
+    document.body.addEventListener('click', function(e) {
+        if (e.target.classList.contains('vsubmit')) {
+            const email = document.querySelector('input[type=email]');
+            const nick = document.querySelector('input[name=nick]');
+            const reg = /^[A-Za-z0-9_-\u4e00-\u9fa5]+@[a-zA-Z0-9_-]+(\.[a-zA-Z0-9_-]+)+$/;
+            if (!email.value || !nick.value || !reg.test(email.value)) {
+                const str = `<div class="valert txt-center"><div class="vtext">请填写正确的昵称和邮箱！</div></div>`;
+                const vmark = document.querySelector('.vmark');
+                vmark.innerHTML = str;
+                vmark.style.display = 'block';
+
+                e.stopPropagation();
+
+                setTimeout(function() {
+                    vmark.style.display = 'none';
+                    vmark.innerHTML = '';
+                }, 2500);
+            }
+        }
+        }, true);
+</script>
+
+    
+
+    
+
+    
+
+    
+
+<article id="prenext-posts" class="prev-next articles">
+    <div class="row article-row">
+        
+        <div class="article col s12 m6" data-aos="fade-up">
+            <div class="article-badge left-badge text-color">
+                <i class="fas fa-chevron-left"></i>&nbsp;上一篇</div>
+            <div class="card">
+                <a href="/2024/09/04/ren-zhi-cheng-chang/jing-zheng-yu-jia-xiang-di/">
+                    <div class="card-image">
+                        
+                        
+                        <img src="/medias/featureimages/5.jpg" class="responsive-img" alt="设立假想敌">
+                        
+                        <span class="card-title">设立假想敌</span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            
+                        
+                    </div>
+                    <div class="publish-info">
+                        <span class="publish-date">
+                            <i class="far fa-clock fa-fw icon-date"></i>2024-09-04
+                        </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-user fa-fw"></i>
+                            努力搬砖的眼镜狗
+                            
+                        </span>
+                    </div>
+                </div>
+                
+                <div class="card-action article-tags">
+                    
+                    <a href="/tags/%E8%AE%A4%E7%9F%A5/">
+                        <span class="chip bg-color">认知</span>
+                    </a>
+                    
+                </div>
+                
+            </div>
+        </div>
+        
+        
+        <div class="article col s12 m6" data-aos="fade-up">
+            <div class="article-badge right-badge text-color">
+                下一篇&nbsp;<i class="fas fa-chevron-right"></i>
+            </div>
+            <div class="card">
+                <a href="/2024/09/04/sheng-huo/du-xing-fu-zhi-lu-you-gan/">
+                    <div class="card-image">
+                        
+                        
+                        <img src="/medias/featureimages/0.jpg" class="responsive-img" alt="">
+                        
+                        <span class="card-title"></span>
+                    </div>
+                </a>
+                <div class="card-content article-content">
+                    <div class="summary block-with-text">
+                        
+                            Here's something encrypted, password is required to continue reading.
+                        
+                    </div>
+                    <div class="publish-info">
+                            <span class="publish-date">
+                                <i class="far fa-clock fa-fw icon-date"></i>2024-09-04
+                            </span>
+                        <span class="publish-author">
+                            
+                            <i class="fas fa-user fa-fw"></i>
+                            努力搬砖的眼镜狗
+                            
+                        </span>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        
+    </div>
+</article>
+
+</div>
+
+
+
+<!-- 代码块功能依赖 -->
+<script type="text/javascript" src="/libs/codeBlock/codeBlockFuction.js"></script>
+
+<!-- 代码语言 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeLang.js"></script>
+
+
+<!-- 代码块复制 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeCopy.js"></script>
+
+
+<!-- 代码块收缩 -->
+
+<script type="text/javascript" src="/libs/codeBlock/codeShrink.js"></script>
+
+
+    </div>
+    <div id="toc-aside" class="expanded col l3 hide-on-med-and-down">
+        <div class="toc-widget card" style="background-color: white;">
+            <div class="toc-title"><i class="far fa-list-alt"></i>&nbsp;&nbsp;目录</div>
+            <div id="toc-content"></div>
+        </div>
+    </div>
+</div>
+
+<!-- TOC 悬浮按钮. -->
+
+<div id="floating-toc-btn" class="hide-on-med-and-down">
+    <a class="btn-floating btn-large bg-color">
+        <i class="fas fa-list-ul"></i>
+    </a>
+</div>
+
+
+<script src="/libs/tocbot/tocbot.min.js"></script>
+<script>
+    $(function () {
+        tocbot.init({
+            tocSelector: '#toc-content',
+            contentSelector: '#articleContent',
+            headingsOffset: -($(window).height() * 0.4 - 45),
+            collapseDepth: Number('0'),
+            headingSelector: 'h2, h3, h4'
+        });
+
+        // modify the toc link href to support Chinese.
+        let i = 0;
+        let tocHeading = 'toc-heading-';
+        $('#toc-content a').each(function () {
+            $(this).attr('href', '#' + tocHeading + (++i));
+        });
+
+        // modify the heading title id to support Chinese.
+        i = 0;
+        $('#articleContent').children('h2, h3, h4').each(function () {
+            $(this).attr('id', tocHeading + (++i));
+        });
+
+        // Set scroll toc fixed.
+        let tocHeight = parseInt($(window).height() * 0.4 - 64);
+        let $tocWidget = $('.toc-widget');
+        $(window).scroll(function () {
+            let scroll = $(window).scrollTop();
+            /* add post toc fixed. */
+            if (scroll > tocHeight) {
+                $tocWidget.addClass('toc-fixed');
+            } else {
+                $tocWidget.removeClass('toc-fixed');
+            }
+        });
+
+        
+        /* 修复文章卡片 div 的宽度. */
+        let fixPostCardWidth = function (srcId, targetId) {
+            let srcDiv = $('#' + srcId);
+            if (srcDiv.length === 0) {
+                return;
+            }
+
+            let w = srcDiv.width();
+            if (w >= 450) {
+                w = w + 21;
+            } else if (w >= 350 && w < 450) {
+                w = w + 18;
+            } else if (w >= 300 && w < 350) {
+                w = w + 16;
+            } else {
+                w = w + 14;
+            }
+            $('#' + targetId).width(w);
+        };
+
+        // 切换TOC目录展开收缩的相关操作.
+        const expandedClass = 'expanded';
+        let $tocAside = $('#toc-aside');
+        let $mainContent = $('#main-content');
+        $('#floating-toc-btn .btn-floating').click(function () {
+            if ($tocAside.hasClass(expandedClass)) {
+                $tocAside.removeClass(expandedClass).hide();
+                $mainContent.removeClass('l9');
+            } else {
+                $tocAside.addClass(expandedClass).show();
+                $mainContent.addClass('l9');
+            }
+            fixPostCardWidth('artDetail', 'prenext-posts');
+        });
+        
+    });
+</script>
+
+    
+
+</main>
+
+
+
+
+    <footer class="page-footer bg-color">
+    
+        <link rel="stylesheet" href="/libs/aplayer/APlayer.min.css">
+<style>
+    .aplayer .aplayer-lrc p {
+        
+        display: none;
+        
+        font-size: 12px;
+        font-weight: 700;
+        line-height: 16px !important;
+    }
+
+    .aplayer .aplayer-lrc p.aplayer-lrc-current {
+        
+        display: none;
+        
+        font-size: 15px;
+        color: #42b983;
+    }
+
+    
+    .aplayer.aplayer-fixed.aplayer-narrow .aplayer-body {
+        left: -66px !important;
+    }
+
+    .aplayer.aplayer-fixed.aplayer-narrow .aplayer-body:hover {
+        left: 0px !important;
+    }
+
+    
+</style>
+<div class="">
+    
+    <div class="row">
+        <meting-js class="col l8 offset-l2 m10 offset-m1 s12"
+                   server="netease"
+                   type="playlist"
+                   id="500923365"
+                   fixed='true'
+                   autoplay='false'
+                   theme='#42b983'
+                   loop='all'
+                   order='random'
+                   preload='auto'
+                   volume='0.7'
+                   list-folded='true'
+        >
+        </meting-js>
+    </div>
+</div>
+
+<script src="/libs/aplayer/APlayer.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/meting@2/dist/Meting.min.js"></script>
+
+    
+    <div class="container row center-align" style="margin-bottom: 15px !important;">
+        <div class="col s12 m8 l8 copy-right">
+            Copyright&nbsp;&copy;
+            
+                <span id="year">2023-2026</span>
+            
+            <span id="year">2023</span>
+            <a href="/about" target="_blank">努力搬砖的眼镜狗</a>
+            |&nbsp;Powered by&nbsp;<a href="https://hexo.io/" target="_blank">Hexo</a>
+            |&nbsp;Theme&nbsp;<a href="https://github.com/blinkfox/hexo-theme-matery" target="_blank">Matery</a>
+            <br>
+            
+            &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
+                class="white-color">50.6k</span>&nbsp;字
+            <br>
+            
+            
+            
+            
+            
+             
+                <span id="busuanzi_container_site_pv" style='display:none'></span> 
+                <i class="fa fa-heart-o"></i> 
+                本站总访问量 <span id="busuanzi_value_site_pv" class="white-color"></span>
+               
+             
+                <span id="busuanzi_container_site_uv" style='display:none'></span> 
+                人次,&nbsp;访客数 <span id="busuanzi_value_site_uv" class="white-color"></span> 人. 
+              
+            <br>
+            
+            <span id="sitetime">载入运行时间...</span>
+            <script>
+                function siteTime() {
+                    var seconds = 1000;
+                    var minutes = seconds * 60;
+                    var hours = minutes * 60;
+                    var days = hours * 24;
+                    var years = days * 365;
+                    var today = new Date();
+                    var startYear = "2023";
+                    var startMonth = "6";
+                    var startDate = "28";
+                    var startHour = "0";
+                    var startMinute = "0";
+                    var startSecond = "0";
+                    var todayYear = today.getFullYear();
+                    var todayMonth = today.getMonth() + 1;
+                    var todayDate = today.getDate();
+                    var todayHour = today.getHours();
+                    var todayMinute = today.getMinutes();
+                    var todaySecond = today.getSeconds();
+                    var t1 = Date.UTC(startYear, startMonth, startDate, startHour, startMinute, startSecond);
+                    var t2 = Date.UTC(todayYear, todayMonth, todayDate, todayHour, todayMinute, todaySecond);
+                    var diff = t2 - t1;
+                    var diffYears = Math.floor(diff / years);
+                    var diffDays = Math.floor((diff / days) - diffYears * 365);
+                    var diffHours = Math.floor((diff - (diffYears * 365 + diffDays) * days) / hours);
+                    var diffMinutes = Math.floor((diff - (diffYears * 365 + diffDays) * days - diffHours * hours) /
+                        minutes);
+                    var diffSeconds = Math.floor((diff - (diffYears * 365 + diffDays) * days - diffHours * hours -
+                        diffMinutes * minutes) / seconds);
+                    if (startYear == todayYear) {
+                        document.getElementById("year").innerHTML = todayYear;
+                        document.getElementById("sitetime").innerHTML = "本站已安全运行 " + diffDays + " 天 " + diffHours +
+                            " 小时 " + diffMinutes + " 分钟 " + diffSeconds + " 秒";
+                    } else {
+                        document.getElementById("year").innerHTML = startYear + " - " + todayYear;
+                        document.getElementById("sitetime").innerHTML = "本站已安全运行 " + diffYears + " 年 " + diffDays +
+                            " 天 " + diffHours + " 小时 " + diffMinutes + " 分钟 " + diffSeconds + " 秒";
+                    }
+                }
+                setInterval(siteTime, 1000);
+            </script>
+            
+            <br>
+            
+        </div>
+        <div class="col s12 m4 l4 social-link social-statis">
+    <a href="https://github.com/jiang-gy" class="tooltipped" target="_blank" data-tooltip="访问我的GitHub" data-position="top" data-delay="50">
+        <i class="fab fa-github"></i>
+    </a>
+
+
+
+    <a href="mailto:2438586915@qq.com" class="tooltipped" target="_blank" data-tooltip="邮件联系我" data-position="top" data-delay="50">
+        <i class="fas fa-envelope-open"></i>
+    </a>
+
+
+
+
+
+
+
+    <a href="tencent://AddContact/?fromId=50&fromSubId=1&subcmd=all&uin=2438586915" class="tooltipped" target="_blank" data-tooltip="QQ联系我: 2438586915" data-position="top" data-delay="50">
+        <i class="fab fa-qq"></i>
+    </a>
+
+
+
+
+
+
+
+    <a href="/atom.xml" class="tooltipped" target="_blank" data-tooltip="RSS 订阅" data-position="top" data-delay="50">
+        <i class="fas fa-rss"></i>
+    </a>
+
+
+ 
+	<a href="https://blog.csdn.net/m0_49448331?type=blog" class="tooltipped" target="_blank" data-tooltip="关注我的CSDN: https://blog.csdn.net/m0_49448331?type=blog" data-position="top" data-delay="50"> 
+	<i class="fab fa-csdn">C</i>
+    </a> 
+ </div>
+    </div>
+    <!-- add by jgy:添加统计
+     -->
+    <script>
+        $(document).ready(function () {
+    
+            var int = setInterval(fixCount, 50);  // 50ms周期检测函数
+            var pvcountOffset = 80000;  // 初始化首次数据
+            var uvcountOffset = 20000;
+    
+            function fixCount() {
+                if (document.getElementById("busuanzi_container_site_pv").style.display != "none") {
+                    $("#busuanzi_value_site_pv").html(parseInt($("#busuanzi_value_site_pv").html()) + pvcountOffset);
+                    clearInterval(int);
+                }
+                if ($("#busuanzi_container_site_pv").css("display") != "none") {
+                    $("#busuanzi_value_site_uv").html(parseInt($("#busuanzi_value_site_uv").html()) + uvcountOffset); // 加上初始数据 
+                    clearInterval(int); // 停止检测
+                }
+            }
+        });
+    </script>
+    <!--  -->
+</footer>
+
+<div class="progress-bar"></div>
+<head><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/HCLonely/images@master/others/heartbeat.min.css"></head>
+
+    <!-- 搜索遮罩框 -->
+<div id="searchModal" class="modal">
+    <div class="modal-content">
+        <div class="search-header">
+            <span class="title"><i class="fas fa-search"></i>&nbsp;&nbsp;搜索</span>
+            <input type="search" id="searchInput" name="s" placeholder="请输入搜索的关键字"
+                   class="search-input">
+        </div>
+        <div id="searchResult"></div>
+    </div>
+</div>
+
+<script type="text/javascript">
+$(function () {
+    var searchFunc = function (path, search_id, content_id) {
+        'use strict';
+        $.ajax({
+            url: path,
+            dataType: "xml",
+            success: function (xmlResponse) {
+                // get the contents from search data
+                var datas = $("entry", xmlResponse).map(function () {
+                    return {
+                        title: $("title", this).text(),
+                        content: $("content", this).text(),
+                        url: $("url", this).text()
+                    };
+                }).get();
+                var $input = document.getElementById(search_id);
+                var $resultContent = document.getElementById(content_id);
+                $input.addEventListener('input', function () {
+                    var str = '<ul class=\"search-result-list\">';
+                    var keywords = this.value.trim().toLowerCase().split(/[\s\-]+/);
+                    $resultContent.innerHTML = "";
+                    if (this.value.trim().length <= 0) {
+                        return;
+                    }
+                    // perform local searching
+                    datas.forEach(function (data) {
+                        var isMatch = true;
+                        var data_title = data.title.trim().toLowerCase();
+                        var data_content = data.content.trim().replace(/<[^>]+>/g, "").toLowerCase();
+                        var data_url = data.url;
+                        data_url = data_url.indexOf('/') === 0 ? data.url : '/' + data_url;
+                        var index_title = -1;
+                        var index_content = -1;
+                        var first_occur = -1;
+                        // only match artiles with not empty titles and contents
+                        if (data_title !== '' && data_content !== '') {
+                            keywords.forEach(function (keyword, i) {
+                                index_title = data_title.indexOf(keyword);
+                                index_content = data_content.indexOf(keyword);
+                                if (index_title < 0 && index_content < 0) {
+                                    isMatch = false;
+                                } else {
+                                    if (index_content < 0) {
+                                        index_content = 0;
+                                    }
+                                    if (i === 0) {
+                                        first_occur = index_content;
+                                    }
+                                }
+                            });
+                        }
+                        // show search results
+                        if (isMatch) {
+                            str += "<li><a href='" + data_url + "' class='search-result-title'>" + data_title + "</a>";
+                            var content = data.content.trim().replace(/<[^>]+>/g, "");
+                            if (first_occur >= 0) {
+                                // cut out 100 characters
+                                var start = first_occur - 20;
+                                var end = first_occur + 80;
+                                if (start < 0) {
+                                    start = 0;
+                                }
+                                if (start === 0) {
+                                    end = 100;
+                                }
+                                if (end > content.length) {
+                                    end = content.length;
+                                }
+                                var match_content = content.substr(start, end);
+                                // highlight all keywords
+                                keywords.forEach(function (keyword) {
+                                    var regS = new RegExp(keyword, "gi");
+                                    match_content = match_content.replace(regS, "<em class=\"search-keyword\">" + keyword + "</em>");
+                                });
+
+                                str += "<p class=\"search-result\">" + match_content + "...</p>"
+                            }
+                            str += "</li>";
+                        }
+                    });
+                    str += "</ul>";
+                    $resultContent.innerHTML = str;
+                });
+            }
+        });
+    };
+
+    searchFunc('/search.xml', 'searchInput', 'searchResult');
+});
+</script>
+
+    <!-- 回到顶部按钮 -->
+<div id="backTop" class="top-scroll">
+    <a class="btn-floating btn-large waves-effect waves-light" href="#!">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+</div>
+
+    
+    <!-- 样式二（飘动的彩带） -->
+    <script src="https://cdn.jsdelivr.net/gh/wallleap/cdn@latest/js/piao.js" type="text/javascript"></script>
+
+    <script src="/libs/materialize/materialize.min.js"></script>
+    <script src="/libs/masonry/masonry.pkgd.min.js"></script>
+    <script src="/libs/aos/aos.js"></script>
+    <script src="/libs/scrollprogress/scrollProgress.min.js"></script>
+    <script src="/libs/lightGallery/js/lightgallery-all.min.js"></script>
+    <script src="/js/matery.js"></script>
+
+    <!-- Baidu Analytics -->
+
+    <!-- Baidu Push -->
+
+<script>
+    (function () {
+        var bp = document.createElement('script');
+        var curProtocol = window.location.protocol.split(':')[0];
+        if (curProtocol === 'https') {
+            bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+        } else {
+            bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+        }
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(bp, s);
+    })();
+</script>
+
+    
+    <script src="/libs/others/clicklove.js" async="async"></script>
+    
+    
+    <script async src="/libs/others/busuanzi.pure.mini.js"></script>
+    
+    <!-- 冒泡 -->
+    
+        <script type="text/javascript">
+            // 只在桌面版网页启用特效
+            var windowWidth = $(window).width();
+            document.write(
+                '<script type="text/javascript" src="/libs/others/buble.js"><\/script>'
+            );
+        </script>
+    
+
+    
+
+    
+
+	
+    
+
+    
+
+    
+
+    
+    <script src="/libs/instantpage/instantpage.js" type="module"></script>
+    
+
+
+    <script type="text/javascript"> var OriginTitile = document.title, st; 
+    document.addEventListener("visibilitychange", function () 
+    { document.hidden ? (document.title = "快回来呀~快回来呀~", clearTimeout(st)) :
+    (document.title = "(๑•̀ㅂ•́) ✧嘿嘿 被发现了～", st = setTimeout(function () { document.title = OriginTitile }, 3e3)) }) 
+    </script>
+    <!-- 背景雪花飘落特效洪卫 shw2018 add 2019.09.10 -->
+    
+
+    
+    <script type="text/javascript">
+        WIDGET = {FID: '1tFpFZ5Mtj'}
+    </script>
+    <script type="text/javascript" src="https://apip.weatherdt.com/float/static/js/r.js?v=1111"></script>
+    <!--动态线条背景-->
+    <!-- <script type="text/javascript"
+    color="122 103 238" opacity='0.7' zIndex="-2" count="200" src="//cdn.bootcss.com/canvas-nest.js/1.0.0/canvas-nest.min.js">
+    </script> -->
+
+<script src="/live2dw/lib/L2Dwidget.min.js?094cbace49a39548bed64abff5988b05"></script><script>L2Dwidget.init({"pluginRootPath":"live2dw/","pluginJsPath":"lib/","pluginModelPath":"assets/","tagMode":false,"log":false,"model":{"jsonPath":"/live2dw/assets/shizuku.model.json"},"display":{"position":"right","width":150,"height":300},"mobile":{"show":true},"react":{"opacity":0.7}});</script></body>
+
+</html>

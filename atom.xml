@@ -6,7 +6,7 @@
   <link href="https://jiang-gy.github.io/atom.xml" rel="self"/>
   
   <link href="https://jiang-gy.github.io/"/>
-  <updated>2024-05-26T03:29:30.240Z</updated>
+  <updated>2024-06-10T03:09:36.366Z</updated>
   <id>https://jiang-gy.github.io/</id>
   
   <author>
@@ -17,47 +17,58 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
-    <title>Excel中引用的使用</title>
-    <link href="https://jiang-gy.github.io/2024/05/26/latexpptword/excel-zhong-yin-yong-de-shi-yong/"/>
-    <id>https://jiang-gy.github.io/2024/05/26/latexpptword/excel-zhong-yin-yong-de-shi-yong/</id>
-    <published>2024-05-26T03:23:44.551Z</published>
-    <updated>2024-05-26T03:29:30.240Z</updated>
+    <title>Understand使用介绍</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/ruan-jian/understand/understand-shi-yong-jie-shao/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/ruan-jian/understand/understand-shi-yong-jie-shao/</id>
+    <published>2024-09-04T02:13:38.396Z</published>
+    <updated>2024-06-10T03:09:36.366Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;h3 id=&quot;1-公式加文字混用&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-公式加文字混用&quot;&gt;&lt;/a&gt; 1 公式加文字混用&lt;/h3&gt;
-&lt;p&gt;&lt;a</summary>
+    <summary type="html">&lt;ol&gt;
+&lt;li&gt;C++ java python分析工具&lt;/li&gt;
+&lt;li&gt;安装方式：&lt;a</summary>
         
       
     
     
     
+    
+    <category term="understand" scheme="https://jiang-gy.github.io/tags/understand/"/>
     
   </entry>
   
   <entry>
-    <title></title>
-    <link href="https://jiang-gy.github.io/2024/05/21/sheng-huo/du-xing-fu-zhi-lu-you-gan/"/>
-    <id>https://jiang-gy.github.io/2024/05/21/sheng-huo/du-xing-fu-zhi-lu-you-gan/</id>
-    <published>2024-05-21T13:06:25.519Z</published>
-    <updated>2024-05-27T08:02:37.618Z</updated>
+    <title>论文投递过程记录</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/lun-wen/lun-wen-tou-di-guo-cheng-ji-lu/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/lun-wen/lun-wen-tou-di-guo-cheng-ji-lu/</id>
+    <published>2024-09-04T02:13:38.390Z</published>
+    <updated>2024-05-28T07:39:04.702Z</updated>
     
     
-    <summary type="html">Here&#39;s something encrypted, password is required to continue reading.</summary>
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;第一次投递论文，主要参考链接&lt;a href=&quot;https://www.zhihu.com/search?type=content&amp;amp;q=Tcom%E6%8A%95%E7%A8%BF%E6%B5%81%E7%A8%8B&quot;&gt;IEEE Transactions on</summary>
+        
+      
     
     
     
+    
+    <category term="科研" scheme="https://jiang-gy.github.io/tags/%E7%A7%91%E7%A0%94/"/>
     
   </entry>
   
   <entry>
     <title>知乎文章打印</title>
-    <link href="https://jiang-gy.github.io/2024/05/21/zhi-hu-wen-zhang-da-yin/"/>
-    <id>https://jiang-gy.github.io/2024/05/21/zhi-hu-wen-zhang-da-yin/</id>
-    <published>2024-05-21T02:59:28.997Z</published>
+    <link href="https://jiang-gy.github.io/2024/09/04/zhi-hu-wen-zhang-da-yin/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/zhi-hu-wen-zhang-da-yin/</id>
+    <published>2024-09-04T02:13:38.376Z</published>
     <updated>2024-05-21T03:06:04.833Z</updated>
     
     
@@ -82,9 +93,9 @@
   
   <entry>
     <title>设立假想敌</title>
-    <link href="https://jiang-gy.github.io/2024/05/21/ren-zhi-cheng-chang/jing-zheng-yu-jia-xiang-di/"/>
-    <id>https://jiang-gy.github.io/2024/05/21/ren-zhi-cheng-chang/jing-zheng-yu-jia-xiang-di/</id>
-    <published>2024-05-21T01:21:08.647Z</published>
+    <link href="https://jiang-gy.github.io/2024/09/04/ren-zhi-cheng-chang/jing-zheng-yu-jia-xiang-di/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/ren-zhi-cheng-chang/jing-zheng-yu-jia-xiang-di/</id>
+    <published>2024-09-04T02:13:38.376Z</published>
     <updated>2024-05-21T01:22:19.372Z</updated>
     
     
@@ -107,11 +118,41 @@
   </entry>
   
   <entry>
+    <title></title>
+    <link href="https://jiang-gy.github.io/2024/09/04/sheng-huo/du-ni-xiang-huo-chu-zen-yang-de-ren-sheng-you-gan/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/sheng-huo/du-ni-xiang-huo-chu-zen-yang-de-ren-sheng-you-gan/</id>
+    <published>2024-09-04T02:13:38.364Z</published>
+    <updated>2024-05-30T10:52:46.336Z</updated>
+    
+    
+    <summary type="html">Here&#39;s something encrypted, password is required to continue reading.</summary>
+    
+    
+    
+    
+  </entry>
+  
+  <entry>
+    <title></title>
+    <link href="https://jiang-gy.github.io/2024/09/04/sheng-huo/du-xing-fu-zhi-lu-you-gan/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/sheng-huo/du-xing-fu-zhi-lu-you-gan/</id>
+    <published>2024-09-04T02:13:38.364Z</published>
+    <updated>2024-05-30T10:36:59.673Z</updated>
+    
+    
+    <summary type="html">Here&#39;s something encrypted, password is required to continue reading.</summary>
+    
+    
+    
+    
+  </entry>
+  
+  <entry>
     <title>显示器参数</title>
-    <link href="https://jiang-gy.github.io/2024/05/19/shu-ma-xiang-guan/01-xian-shi-qi/xian-shi-qi-can-shu/"/>
-    <id>https://jiang-gy.github.io/2024/05/19/shu-ma-xiang-guan/01-xian-shi-qi/xian-shi-qi-can-shu/</id>
-    <published>2024-05-19T02:41:40.651Z</published>
-    <updated>2024-05-19T11:14:26.365Z</updated>
+    <link href="https://jiang-gy.github.io/2024/09/04/shu-ma-xiang-guan/01-xian-shi-qi/xian-shi-qi-can-shu/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/shu-ma-xiang-guan/01-xian-shi-qi/xian-shi-qi-can-shu/</id>
+    <published>2024-09-04T02:13:38.339Z</published>
+    <updated>2024-05-31T11:11:52.560Z</updated>
     
     
       
@@ -130,14 +171,117 @@
   </entry>
   
   <entry>
-    <title></title>
-    <link href="https://jiang-gy.github.io/2024/05/17/sheng-huo/du-ni-xiang-huo-chu-zen-yang-de-ren-sheng-you-gan/"/>
-    <id>https://jiang-gy.github.io/2024/05/17/sheng-huo/du-ni-xiang-huo-chu-zen-yang-de-ren-sheng-you-gan/</id>
-    <published>2024-05-17T03:31:37.293Z</published>
-    <updated>2024-05-27T08:02:50.338Z</updated>
+    <title>Matery主题优化</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/bo-ke/matery-zhu-ti-you-hua/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/bo-ke/matery-zhu-ti-you-hua/</id>
+    <published>2024-09-04T02:13:38.291Z</published>
+    <updated>2024-07-03T11:54:37.002Z</updated>
     
     
-    <summary type="html">Here&#39;s something encrypted, password is required to continue reading.</summary>
+      
+      
+        
+        
+    <summary type="html">&lt;hr&gt;
+&lt;h2 id=&quot;1-基本页面功能&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-基本页面功能&quot;&gt;&lt;/a&gt; 1 基本页面功能&lt;/h2&gt;
+&lt;p&gt;此部分也可以参考原本的&lt;code&gt;read.me&lt;/code&gt;,功能实现基本相似&lt;/p&gt;
+&lt;h3</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Hexo博客" scheme="https://jiang-gy.github.io/tags/Hexo%E5%8D%9A%E5%AE%A2/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hexo+腾讯云域名</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/bo-ke/hexo-teng-xun-yun-yu-ming/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/bo-ke/hexo-teng-xun-yun-yu-ming/</id>
+    <published>2024-09-04T02:13:38.282Z</published>
+    <updated>2024-03-27T03:33:02.150Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h3 id=&quot;1-购买域名&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-购买域名&quot;&gt;&lt;/a&gt; 1 购买域名&lt;/h3&gt;
+&lt;p&gt;如果想要免费的域名，可以到下面网址购买：&lt;a</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Hexo博客" scheme="https://jiang-gy.github.io/tags/Hexo%E5%8D%9A%E5%AE%A2/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Hello World</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/bo-ke/hello-world/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/bo-ke/hello-world/</id>
+    <published>2024-09-04T02:13:38.282Z</published>
+    <updated>2024-03-30T01:59:16.545Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;Welcome to &lt;a href=&quot;https://hexo.io/&quot;&gt;Hexo&lt;/a&gt;! This is your very first post. Check &lt;a href=&quot;https://hexo.io/docs/&quot;&gt;documentation&lt;/a&gt;</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Hexo博客" scheme="https://jiang-gy.github.io/tags/Hexo%E5%8D%9A%E5%AE%A2/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>电脑查看硬件配置</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/dian-nao-cha-kan-ying-jian-pei-zhi/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/dian-nao-cha-kan-ying-jian-pei-zhi/</id>
+    <published>2024-09-04T02:13:38.274Z</published>
+    <updated>2024-05-06T03:14:33.841Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;两种方式，更推荐鲁大师&lt;/p&gt;
+&lt;h2 id=&quot;1-系统方式&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-系统方式&quot;&gt;&lt;/a&gt; 1</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Windows蓝牙消失不见</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-lan-ya-xiao-shi-bu-jian/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-lan-ya-xiao-shi-bu-jian/</id>
+    <published>2024-09-04T02:13:38.266Z</published>
+    <updated>2024-05-27T14:12:55.842Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;&lt;a href=&quot;https://blog.csdn.net/qq_40947610/article/details/116523860&quot;&gt;#</summary>
+        
+      
     
     
     
@@ -145,10 +289,154 @@
   </entry>
   
   <entry>
+    <title>Windows系统美化</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/</id>
+    <published>2024-09-04T02:13:38.266Z</published>
+    <updated>2024-05-06T02:19:55.107Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;1-调整鼠标颜色&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-调整鼠标颜色&quot;&gt;&lt;/a&gt; 1 调整鼠标颜色&lt;/h2&gt;
+&lt;p&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Windows账户管理</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</id>
+    <published>2024-09-04T02:13:38.266Z</published>
+    <updated>2024-05-06T02:49:34.535Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。&lt;/p&gt;
+&lt;h2 id=&quot;1-运行窗口方式&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-运行窗口方式&quot;&gt;&lt;/a&gt; 1</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Vscode查看git提交历史</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/vscode/vscode-cha-kan-git-ti-jiao-li-shi/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/vscode/vscode-cha-kan-git-ti-jiao-li-shi/</id>
+    <published>2024-09-04T02:13:38.262Z</published>
+    <updated>2024-06-13T01:34:36.261Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;我们可以到VS Code插件商店中搜索&lt;code&gt;Git Graph&lt;/code&gt;插件并安装：&lt;/p&gt;
+&lt;p&gt;&lt;a</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Vscode" scheme="https://jiang-gy.github.io/tags/Vscode/"/>
+    
+  </entry>
+  
+  <entry>
+    <title></title>
+    <link href="https://jiang-gy.github.io/2024/09/04/obsidian/zi-ti-she-zhi/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/obsidian/zi-ti-she-zhi/</id>
+    <published>2024-09-04T02:13:38.224Z</published>
+    <updated>2024-03-24T04:37:41.485Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;字体是博客的主题，字体漂不漂亮影响写作者的心情，此处收集常用的字体配置。&lt;br&gt;
+如何更换字体可参考&lt;a</summary>
+        
+      
+    
+    
+    
+    
+  </entry>
+  
+  <entry>
+    <title></title>
+    <link href="https://jiang-gy.github.io/2024/09/04/obsidian/obsidian-picgo-gitee-da-jian-mian-fei-tu-chuang/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/obsidian/obsidian-picgo-gitee-da-jian-mian-fei-tu-chuang/</id>
+    <published>2024-09-04T02:13:38.221Z</published>
+    <updated>2024-03-24T05:27:24.429Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;之前使用PicGo+Gitee配合Typora，后来因为换电脑+Typora管理笔记不方便，换到Obsidian笔记，此处记录重新搭建图床的坑与经验。&lt;br&gt;
+主要参考&lt;a href=&quot;https://zhuanlan.zhihu.com/p/427353062&quot;&gt;#</summary>
+        
+      
+    
+    
+    
+    
+  </entry>
+  
+  <entry>
+    <title>Obsidian操作方式</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/obsidian/obsidian-shou-ce/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/obsidian/obsidian-shou-ce/</id>
+    <published>2024-09-04T02:13:38.221Z</published>
+    <updated>2024-09-03T07:37:17.721Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;一-默认设置&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#一-默认设置&quot;&gt;&lt;/a&gt; 一 默认设置&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;修改字体为仿宋；修改字号为20&lt;/li&gt;
+&lt;li&gt;注意插件需要软件重启后生效&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Obsidian" scheme="https://jiang-gy.github.io/tags/Obsidian/"/>
+    
+  </entry>
+  
+  <entry>
     <title>如何在ppt中输入公式</title>
-    <link href="https://jiang-gy.github.io/2024/05/14/latexpptword/ru-he-zai-ppt-zhong-shu-ru-gong-shi/"/>
-    <id>https://jiang-gy.github.io/2024/05/14/latexpptword/ru-he-zai-ppt-zhong-shu-ru-gong-shi/</id>
-    <published>2024-05-14T02:40:22.118Z</published>
+    <link href="https://jiang-gy.github.io/2024/09/04/latexpptwordzotero/ru-he-zai-ppt-zhong-shu-ru-gong-shi/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/latexpptwordzotero/ru-he-zai-ppt-zhong-shu-ru-gong-shi/</id>
+    <published>2024-09-04T02:13:38.163Z</published>
     <updated>2024-05-15T01:42:25.632Z</updated>
     
     
@@ -171,324 +459,24 @@
   </entry>
   
   <entry>
-    <title>论文投递过程记录</title>
-    <link href="https://jiang-gy.github.io/2024/05/07/lun-wen/lun-wen-tou-di-guo-cheng-ji-lu/"/>
-    <id>https://jiang-gy.github.io/2024/05/07/lun-wen/lun-wen-tou-di-guo-cheng-ji-lu/</id>
-    <published>2024-05-07T02:46:51.862Z</published>
-    <updated>2024-05-07T02:56:20.621Z</updated>
+    <title></title>
+    <link href="https://jiang-gy.github.io/2024/09/04/latexpptwordzotero/zotero-xiang-guan-cao-zuo/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/latexpptwordzotero/zotero-xiang-guan-cao-zuo/</id>
+    <published>2024-09-04T02:13:38.159Z</published>
+    <updated>2024-07-01T07:21:24.550Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;p&gt;第一次投递论文，主要参考链接&lt;a href=&quot;https://www.zhihu.com/search?type=content&amp;amp;q=Tcom%E6%8A%95%E7%A8%BF%E6%B5%81%E7%A8%8B&quot;&gt;IEEE Transactions on</summary>
+    <summary type="html">&lt;h3 id=&quot;1-插件&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-插件&quot;&gt;&lt;/a&gt; 1 插件&lt;/h3&gt;
+&lt;h4 id=&quot;1-安装&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-安装&quot;&gt;&lt;/a&gt; 1</summary>
         
       
     
     
     
-    
-    <category term="科研" scheme="https://jiang-gy.github.io/tags/%E7%A7%91%E7%A0%94/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>电脑查看硬件配置</title>
-    <link href="https://jiang-gy.github.io/2024/05/06/windows-xi-tong-xiang-guan/dian-nao-cha-kan-ying-jian-pei-zhi/"/>
-    <id>https://jiang-gy.github.io/2024/05/06/windows-xi-tong-xiang-guan/dian-nao-cha-kan-ying-jian-pei-zhi/</id>
-    <published>2024-05-06T02:53:53.313Z</published>
-    <updated>2024-05-06T03:14:33.841Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;两种方式，更推荐鲁大师&lt;/p&gt;
-&lt;h2 id=&quot;1-系统方式&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-系统方式&quot;&gt;&lt;/a&gt; 1</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Windows账户管理</title>
-    <link href="https://jiang-gy.github.io/2024/05/06/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
-    <id>https://jiang-gy.github.io/2024/05/06/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</id>
-    <published>2024-05-06T02:19:57.504Z</published>
-    <updated>2024-05-06T02:49:34.535Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。&lt;/p&gt;
-&lt;h2 id=&quot;1-运行窗口方式&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-运行窗口方式&quot;&gt;&lt;/a&gt; 1</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>责任感</title>
-    <link href="https://jiang-gy.github.io/2024/04/20/sheng-huo/ze-ren-gan/"/>
-    <id>https://jiang-gy.github.io/2024/04/20/sheng-huo/ze-ren-gan/</id>
-    <published>2024-04-20T02:32:42.000Z</published>
-    <updated>2024-04-20T02:40:01.047Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;责任感是每个人必备的品质。它就像一根绳，制约着人们日常的行为；责任感也像是生活中的底线，给人们为人处事制定一个标准，当达到这个标准后，心情会比较舒畅；如果没有达到，内心仿佛存在一条鞭子，&quot;鞭打&quot;内心，督促人们向正确的发展方向前进。&lt;br&gt;
-责任感的来源有哪些？一般是自己和自</summary>
-        
-      
-    
-    
-    
-    
-    <category term="生活" scheme="https://jiang-gy.github.io/tags/%E7%94%9F%E6%B4%BB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>vscode 报错 未找到Git。请安装Git</title>
-    <link href="https://jiang-gy.github.io/2024/04/18/vscode/vscode-bao-cuo-wei-zhao-dao-git-qing-an-zhuang-git/"/>
-    <id>https://jiang-gy.github.io/2024/04/18/vscode/vscode-bao-cuo-wei-zhao-dao-git-qing-an-zhuang-git/</id>
-    <published>2024-04-18T08:49:54.000Z</published>
-    <updated>2024-04-18T09:03:13.417Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;1.打开左下角用户设置&lt;br&gt;
-2.按下图搜素用户配置&lt;br&gt;
-&lt;img src=&quot;https://gitee.com/jgyong/blogimg/raw/master/img/202404181703508.png&quot; alt=&quot;&quot;&gt;&lt;br&gt;
-注意不要使用</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Vscode" scheme="https://jiang-gy.github.io/tags/Vscode/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>到底什么才叫做“聪明人”</title>
-    <link href="https://jiang-gy.github.io/2024/04/16/sheng-huo/dao-di-shi-me-cai-jiao-zuo-cong-ming-ren/"/>
-    <id>https://jiang-gy.github.io/2024/04/16/sheng-huo/dao-di-shi-me-cai-jiao-zuo-cong-ming-ren/</id>
-    <published>2024-04-16T14:08:41.000Z</published>
-    <updated>2024-04-16T14:29:43.532Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;老师之前提到过“如果是个聪明人的话，早就XXXX了”，当时觉得老师说的有道理。今天根据网络上相关内容，结合自己感悟，写一下什么叫做聪明人。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;聪明人更关注自己的成长，而不会因为批评难堪而止步&lt;br&gt;
-乔布斯说:“我特别喜欢和聪明人交往，因为不用考虑他</summary>
-        
-      
-    
-    
-    
-    
-    <category term="碎碎念" scheme="https://jiang-gy.github.io/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/"/>
-    
-    <category term="生活" scheme="https://jiang-gy.github.io/tags/%E7%94%9F%E6%B4%BB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>积极主动的为人态度与处事方式</title>
-    <link href="https://jiang-gy.github.io/2024/04/16/sheng-huo/ji-ji-zhu-dong-de-wei-ren-tai-du-yu-chu-shi-fang-shi/"/>
-    <id>https://jiang-gy.github.io/2024/04/16/sheng-huo/ji-ji-zhu-dong-de-wei-ren-tai-du-yu-chu-shi-fang-shi/</id>
-    <published>2024-04-16T13:26:08.000Z</published>
-    <updated>2024-04-16T13:59:42.698Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;今天老师提到要积极主动地与人交流，这对于I人来说，存在着不小的挑战。I人可能比较讲究求根问底。之后结合知乎上与其他网站上相关资料，记录一下积极主动到底代表着什么。&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;积极主动，表明自己的态度&lt;br&gt;
-主动去沟通表明自己对主题一方面很感兴趣，另一方面体</summary>
-        
-      
-    
-    
-    
-    
-    <category term="生活" scheme="https://jiang-gy.github.io/tags/%E7%94%9F%E6%B4%BB/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Matery主题latex公式显示问题</title>
-    <link href="https://jiang-gy.github.io/2024/04/16/bo-ke/matery-zhu-ti-latex-gong-shi-xian-shi-wen-ti/"/>
-    <id>https://jiang-gy.github.io/2024/04/16/bo-ke/matery-zhu-ti-latex-gong-shi-xian-shi-wen-ti/</id>
-    <published>2024-04-16T13:17:19.000Z</published>
-    <updated>2024-04-16T13:20:22.618Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;原文链接：&lt;a</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Hexo博客" scheme="https://jiang-gy.github.io/tags/Hexo%E5%8D%9A%E5%AE%A2/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>NS3创建新模块</title>
-    <link href="https://jiang-gy.github.io/2024/04/15/ns3-fang-zhen/ns3-chuang-jian-xin-mo-kuai/"/>
-    <id>https://jiang-gy.github.io/2024/04/15/ns3-fang-zhen/ns3-chuang-jian-xin-mo-kuai/</id>
-    <published>2024-04-15T13:27:28.000Z</published>
-    <updated>2024-04-15T13:28:20.006Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;进入&lt;code&gt;ns3&lt;/code&gt;中&lt;code&gt;src&lt;/code&gt;模块,会看到&lt;code&gt;create-module.py&lt;/code&gt;文件&lt;br&gt;
-运行&lt;/p&gt;
-&lt;figure class=&quot;highlight bash&quot;&gt;&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td</summary>
-        
-      
-    
-    
-    
-    
-    <category term="网络仿真" scheme="https://jiang-gy.github.io/tags/%E7%BD%91%E7%BB%9C%E4%BB%BF%E7%9C%9F/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>跑步打卡计划</title>
-    <link href="https://jiang-gy.github.io/2024/04/15/sheng-huo/pao-bu-da-qia-ji-hua/"/>
-    <id>https://jiang-gy.github.io/2024/04/15/sheng-huo/pao-bu-da-qia-ji-hua/</id>
-    <published>2024-04-15T12:50:17.000Z</published>
-    <updated>2024-04-15T13:03:05.006Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;&lt;strong&gt;运动属性&lt;/strong&gt;：有氧运动&lt;br&gt;
-&lt;strong&gt;运动消耗&lt;/strong&gt;：&lt;br&gt;
-初学者：100-200千卡/次  改善后：200-300千卡/次 体能较佳：400千卡/次以上&lt;br&gt;
-热身：压腿 下蹲</summary>
-        
-      
-    
-    
-    
-    
-    <category term="运动" scheme="https://jiang-gy.github.io/tags/%E8%BF%90%E5%8A%A8/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>如何理解矩阵乘法</title>
-    <link href="https://jiang-gy.github.io/2024/04/11/shu-xue-xiang-guan/ru-he-li-jie-ju-zhen-cheng-fa/"/>
-    <id>https://jiang-gy.github.io/2024/04/11/shu-xue-xiang-guan/ru-he-li-jie-ju-zhen-cheng-fa/</id>
-    <published>2024-04-11T02:32:31.000Z</published>
-    <updated>2024-04-14T13:52:51.194Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h2 id=&quot;1-从计算的角度行列&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-从计算的角度行列&quot;&gt;&lt;/a&gt; 1</summary>
-        
-      
-    
-    
-    
-    
-    <category term="数学知识" scheme="https://jiang-gy.github.io/tags/%E6%95%B0%E5%AD%A6%E7%9F%A5%E8%AF%86/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>VScode SSH连接出现：Could not establish connection to 262&#92;273&#92;326&#92;252&#92;26513001325&#92;3421321&#92;371&#92;2651304&#92;326问题</title>
-    <link href="https://jiang-gy.github.io/2024/04/09/vscode/vscode-ssh-lian-jie-chu-xian-could-not-establish-connection-to-jia-yi-da-dui-shu-zi-de-wen-ti/"/>
-    <id>https://jiang-gy.github.io/2024/04/09/vscode/vscode-ssh-lian-jie-chu-xian-could-not-establish-connection-to-jia-yi-da-dui-shu-zi-de-wen-ti/</id>
-    <published>2024-04-09T09:40:57.000Z</published>
-    <updated>2024-04-10T13:36:46.954Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;今天打算利用ModelArts-HuaweiCloud镜像测试一些程序，使用Vscode远程连接，没想到出现以下错误。&lt;br&gt;
-&lt;img</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Vscode" scheme="https://jiang-gy.github.io/tags/Vscode/"/>
-    
-    <category term="ssh" scheme="https://jiang-gy.github.io/tags/ssh/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Mystery主题优化(二)--页面优化</title>
-    <link href="https://jiang-gy.github.io/2024/04/06/bo-ke/mystery-zhu-ti-you-hua-er-ye-mian-you-hua/"/>
-    <id>https://jiang-gy.github.io/2024/04/06/bo-ke/mystery-zhu-ti-you-hua-er-ye-mian-you-hua/</id>
-    <published>2024-04-06T07:11:12.000Z</published>
-    <updated>2024-04-06T07:28:07.995Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;针对mytery中有序列表、分割线以及特定标签美化。&lt;br&gt;
-主要内容来自于网站&lt;a</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Hexo博客" scheme="https://jiang-gy.github.io/tags/Hexo%E5%8D%9A%E5%AE%A2/"/>
     
   </entry>
   

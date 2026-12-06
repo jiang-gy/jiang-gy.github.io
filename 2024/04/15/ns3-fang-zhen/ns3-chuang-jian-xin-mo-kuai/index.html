@@ -511,7 +511,7 @@
                 
                 <div class="info-break-policy">
                     <i class="far fa-file-word fa-fw"></i>文章字数:&nbsp;&nbsp;
-                    482
+                    478
                 </div>
                 
 
@@ -528,9 +528,6 @@
         <hr class="clearfix">
 
         
-        <!-- 是否加载使用自带的 prismjs. -->
-        <link rel="stylesheet" href="/libs/prism/prism.css">
-        
 
         
 
@@ -538,17 +535,17 @@
             <div id="articleContent">
                 <p>进入<code>ns3</code>中<code>src</code>模块,会看到<code>create-module.py</code>文件<br>
 运行</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">./create-module.py  mymodel</span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">./create-module.py  mymodel</span><br></pre></td></tr></tbody></table></figure>
 <p>出现</p>
-<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">Creating module 'mymodel', run './waf configure' to include it in the build</span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">Creating module 'mymodel', run './waf configure' to include it in the build</span><br></pre></td></tr></tbody></table></figure>
 <p><code>src</code>目录下会生成<code>Mymodel</code>,目录结构为</p>
-<figure class="highlight bash"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">doc  examples  helper  model  <span class="built_in">test</span> </span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">doc  examples  helper  model  <span class="built_in">test</span> </span><br></pre></td></tr></tbody></table></figure>
 <p><code>wscript</code>表示了一个模块的依赖关系</p>
-<figure class="highlight c"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br></pre></td><td class="code"><pre><span class="line"># -*- Mode: python; py-indent-offset: <span class="number">4</span>; indent-tabs-mode: nil; coding: utf<span class="number">-8</span>; -*-</span><br><span class="line"><span class="meta"># def options(opt):</span></span><br><span class="line"><span class="meta"># &nbsp; &nbsp; pass</span></span><br><span class="line"><span class="meta"># def configure(conf):</span></span><br><span class="line"><span class="meta"># &nbsp; &nbsp; conf.check_nonfatal(header_name=<span class="string">'stdint.h'</span>, define_name=<span class="string">'HAVE_STDINT_H'</span>)</span></span><br><span class="line">def <span class="title function_">build</span><span class="params">(bld)</span>:</span><br><span class="line"></span><br><span class="line">&nbsp; &nbsp; module = bld.create_ns3_module(<span class="string">'mymodel'</span>, [<span class="string">'core'</span>])  <span class="comment">//编译过程中模块的名称</span></span><br><span class="line"></span><br><span class="line">&nbsp; &nbsp; module.source = [</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'model/mymodel.cc'</span>,  <span class="comment">//新建的cc文件添加在这里</span></span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'helper/mymodel-helper.cc'</span>,</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; ]</span><br><span class="line">&nbsp; &nbsp; module_test = bld.create_ns3_module_test_library(<span class="string">'mymodel'</span>)</span><br><span class="line">&nbsp; &nbsp; module_test.source = [</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'test/mymodel-test-suite.cc'</span>,</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; ]</span><br><span class="line"></span><br><span class="line">&nbsp; &nbsp; headers = bld(features=<span class="string">'ns3header'</span>)</span><br><span class="line">&nbsp; &nbsp; headers.module = <span class="string">'mymodel'</span></span><br><span class="line">&nbsp; &nbsp; headers.source = [</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'model/mymodel.h'</span>,  <span class="comment">//新建的h文件添加在这里</span></span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'helper/mymodel-helper.h'</span>,</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; ]</span><br><span class="line">&nbsp; &nbsp; <span class="keyword">if</span> bld.env.ENABLE_EXAMPLES:</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; bld.recurse(<span class="string">'examples'</span>)</span><br><span class="line">&nbsp; &nbsp; <span class="meta"># bld.ns3_python_bindings()</span></span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight c"><table><tbody><tr><td class="code"><pre><span class="line"># -*- Mode: python; py-indent-offset: <span class="number">4</span>; indent-tabs-mode: nil; coding: utf<span class="number">-8</span>; -*-</span><br><span class="line"><span class="meta"># def options(opt):</span></span><br><span class="line"><span class="meta"># &nbsp; &nbsp; pass</span></span><br><span class="line"><span class="meta"># def configure(conf):</span></span><br><span class="line"><span class="meta"># &nbsp; &nbsp; conf.check_nonfatal(header_name=<span class="string">'stdint.h'</span>, define_name=<span class="string">'HAVE_STDINT_H'</span>)</span></span><br><span class="line">def <span class="title function_">build</span><span class="params">(bld)</span>:</span><br><span class="line"></span><br><span class="line">&nbsp; &nbsp; module = bld.create_ns3_module(<span class="string">'mymodel'</span>, [<span class="string">'core'</span>])  <span class="comment">//编译过程中模块的名称</span></span><br><span class="line"></span><br><span class="line">&nbsp; &nbsp; module.source = [</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'model/mymodel.cc'</span>,  <span class="comment">//新建的cc文件添加在这里</span></span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'helper/mymodel-helper.cc'</span>,</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; ]</span><br><span class="line">&nbsp; &nbsp; module_test = bld.create_ns3_module_test_library(<span class="string">'mymodel'</span>)</span><br><span class="line">&nbsp; &nbsp; module_test.source = [</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'test/mymodel-test-suite.cc'</span>,</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; ]</span><br><span class="line"></span><br><span class="line">&nbsp; &nbsp; headers = bld(features=<span class="string">'ns3header'</span>)</span><br><span class="line">&nbsp; &nbsp; headers.module = <span class="string">'mymodel'</span></span><br><span class="line">&nbsp; &nbsp; headers.source = [</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'model/mymodel.h'</span>,  <span class="comment">//新建的h文件添加在这里</span></span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; <span class="string">'helper/mymodel-helper.h'</span>,</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; ]</span><br><span class="line">&nbsp; &nbsp; <span class="keyword">if</span> bld.env.ENABLE_EXAMPLES:</span><br><span class="line">&nbsp; &nbsp; &nbsp; &nbsp; bld.recurse(<span class="string">'examples'</span>)</span><br><span class="line">&nbsp; &nbsp; <span class="meta"># bld.ns3_python_bindings()</span></span><br></pre></td></tr></tbody></table></figure>
 <p>添加引用使用如下语句</p>
-<figure class="highlight cc"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">"ns3/mymodule.h"</span></span></span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight cc"><table><tbody><tr><td class="code"><pre><span class="line"><span class="meta">#<span class="keyword">include</span> <span class="string">"ns3/mymodule.h"</span></span></span><br></pre></td></tr></tbody></table></figure>
 <p>之后进入原根文件夹</p>
-<figure class="highlight plaintext"><table><tbody><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">./waf configure --enable-examples --enable-tests`</span><br><span class="line">./waf build</span><br></pre></td></tr></tbody></table></figure>
+<figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">./waf configure --enable-examples --enable-tests`</span><br><span class="line">./waf build</span><br></pre></td></tr></tbody></table></figure>
 <p>之后如果<code>model</code>文件夹内有<code>example</code>,如果程序没有任何问题，会在<code>build</code>文件夹中对应位置生成<code>.o</code>文件，如果没有生成，则说明<code>example</code>中对应文件存在错误。</p>
 <h2 id="开源模块代码"><a class="markdownIt-Anchor" href="#开源模块代码"></a> 开源模块代码</h2>
 <p>一些作者可能并不会将自己开发的代码放入<code>src</code>文件夹，而是放入<code>contrib</code>文件夹，根据官方<a target="_blank" rel="noopener" href="https://www.nsnam.org/docs/release/3.8/doxygen/group__contrib.html"># Contrib</a>说明，contrib文件夹内文件并非属于主体部分，因此并没有直接的方式运行其中模块example的方式。</p>
@@ -1352,7 +1349,7 @@ new Valine({
         <div class="col s12 m8 l8 copy-right">
             Copyright&nbsp;&copy;
             
-                <span id="year">2023-2024</span>
+                <span id="year">2023-2026</span>
             
             <span id="year">2023</span>
             <a href="/about" target="_blank">努力搬砖的眼镜狗</a>
@@ -1361,7 +1358,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">49.4k</span>&nbsp;字
+                class="white-color">50.6k</span>&nbsp;字
             <br>
             
             
