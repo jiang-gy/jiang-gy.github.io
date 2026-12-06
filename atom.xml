@@ -159,7 +159,12 @@
       
         
         
-    <summary type="html">&lt;h4 id=&quot;1-显示器的功能&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-显示器的功能&quot;&gt;&lt;/a&gt; 1.</summary>
+    <summary type="html">&lt;h4 id=&quot;1-显示器的功能&quot;&gt;1. 显示器的功能&lt;/h4&gt;
+&lt;ol&gt;
+&lt;li&gt;再好的电脑配置，最终还是由显示器呈现&lt;/li&gt;
+&lt;li&gt;贵点的显示器可以用更久&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h4 id=&quot;2-参数介绍&quot;&gt;2</summary>
         
       
     
@@ -183,9 +188,9 @@
         
         
     <summary type="html">&lt;hr&gt;
-&lt;h2 id=&quot;1-基本页面功能&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-基本页面功能&quot;&gt;&lt;/a&gt; 1 基本页面功能&lt;/h2&gt;
+&lt;h2 id=&quot;1-基本页面功能&quot;&gt;1 基本页面功能&lt;/h2&gt;
 &lt;p&gt;此部分也可以参考原本的&lt;code&gt;read.me&lt;/code&gt;,功能实现基本相似&lt;/p&gt;
-&lt;h3</summary>
+&lt;h3 id=&quot;1-1-增加页面&quot;&gt;1.1</summary>
         
       
     
@@ -208,7 +213,7 @@
       
         
         
-    <summary type="html">&lt;h3 id=&quot;1-购买域名&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-购买域名&quot;&gt;&lt;/a&gt; 1 购买域名&lt;/h3&gt;
+    <summary type="html">&lt;h3 id=&quot;1-购买域名&quot;&gt;1 购买域名&lt;/h3&gt;
 &lt;p&gt;如果想要免费的域名，可以到下面网址购买：&lt;a</summary>
         
       
@@ -256,7 +261,40 @@
         
         
     <summary type="html">&lt;p&gt;两种方式，更推荐鲁大师&lt;/p&gt;
-&lt;h2 id=&quot;1-系统方式&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-系统方式&quot;&gt;&lt;/a&gt; 1</summary>
+&lt;h2 id=&quot;1-系统方式&quot;&gt;1 系统方式&lt;/h2&gt;
+&lt;p&gt;可以使用系统默认的方式，两种方式均可&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;通过搜索“系统信息”查看&lt;/li&gt;
+&lt;li&gt;控制面板-硬件与声音-设备管理器&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>Windows系统美化</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/</id>
+    <published>2024-09-04T02:13:38.266Z</published>
+    <updated>2024-05-06T02:19:55.107Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;h2 id=&quot;1-调整鼠标颜色&quot;&gt;1 调整鼠标颜色&lt;/h2&gt;
+&lt;p&gt;&lt;a href=&quot;https://support.hp.com/cn-zh/document/c00217076&quot;&gt;原文链接&lt;/a&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;打开【开始菜单】-</summary>
         
       
     
@@ -289,30 +327,6 @@
   </entry>
   
   <entry>
-    <title>Windows系统美化</title>
-    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/"/>
-    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/</id>
-    <published>2024-09-04T02:13:38.266Z</published>
-    <updated>2024-05-06T02:19:55.107Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;h2 id=&quot;1-调整鼠标颜色&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-调整鼠标颜色&quot;&gt;&lt;/a&gt; 1 调整鼠标颜色&lt;/h2&gt;
-&lt;p&gt;&lt;a</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
-    
-  </entry>
-  
-  <entry>
     <title>Windows账户管理</title>
     <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
     <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</id>
@@ -325,7 +339,11 @@
         
         
     <summary type="html">&lt;p&gt;Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。&lt;/p&gt;
-&lt;h2 id=&quot;1-运行窗口方式&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-运行窗口方式&quot;&gt;&lt;/a&gt; 1</summary>
+&lt;h2 id=&quot;1-运行窗口方式&quot;&gt;1 运行窗口方式&lt;/h2&gt;
+&lt;p&gt;快捷方式：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Win + R打开运行窗口&lt;/li&gt;
+&lt;li&gt;输入control</summary>
         
       
     
@@ -416,12 +434,12 @@
       
         
         
-    <summary type="html">&lt;h2 id=&quot;一-默认设置&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#一-默认设置&quot;&gt;&lt;/a&gt; 一 默认设置&lt;/h2&gt;
+    <summary type="html">&lt;h2 id=&quot;一-默认设置&quot;&gt;一 默认设置&lt;/h2&gt;
 &lt;ol&gt;
 &lt;li&gt;修改字体为仿宋；修改字号为20&lt;/li&gt;
 &lt;li&gt;注意插件需要软件重启后生效&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h2</summary>
+&lt;h2 id=&quot;二-多库设置同步&quot;&gt;二</summary>
         
       
     
@@ -470,8 +488,9 @@
       
         
         
-    <summary type="html">&lt;h3 id=&quot;1-插件&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-插件&quot;&gt;&lt;/a&gt; 1 插件&lt;/h3&gt;
-&lt;h4 id=&quot;1-安装&quot;&gt;&lt;a class=&quot;markdownIt-Anchor&quot; href=&quot;#1-安装&quot;&gt;&lt;/a&gt; 1</summary>
+    <summary type="html">&lt;h3 id=&quot;1-插件&quot;&gt;1 插件&lt;/h3&gt;
+&lt;h4 id=&quot;1-安装&quot;&gt;1 安装&lt;/h4&gt;
+&lt;p&gt;依次点击&amp;nbsp;&lt;code&gt;Zotero</summary>
         
       
     

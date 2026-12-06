@@ -142,6 +142,17 @@
   
   <li class="hide-on-med-and-down nav-item">
     
+    <a href="/reading/" class="waves-effect waves-light">
+      
+      <i class="fas fa-book-open" style="zoom: 0.6;"></i>
+      
+      <span>阅读</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
     <a href="/about" class="waves-effect waves-light">
       
       <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
@@ -242,6 +253,17 @@
                 </li>
               
             </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/reading/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-book-open"></i>
+			
+			阅读
+		</a>
           
         </li>
         
@@ -537,10 +559,10 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h1 id="dqn"><a class="markdownIt-Anchor" href="#dqn"></a> DQN</h1>
+                <h1>DQN</h1>
 <p>DQN两个因素</p>
 <p>DQN 有一个记忆库用于学习之前的经历. 在之前的简介影片中提到过, Q learning 是一种 off-policy 离线学习法, 它能学习当前经历着的, 也能学习过去经历过的, 甚至是学习别人的经历. 所以每次 DQN 更新的时候, 我们都可以随机抽取一些之前的经历进行学习. 随机抽取这种做法打乱了经历之间的相关性, 也使得神经网络更新更有效率. Fixed Q-targets 也是一种打乱相关性的机理, 如果使用 fixed Q-targets, 我们就会在 DQN 中使用到两个结构相同但参数不同的神经网络, 预测 Q 估计 的神经网络具备最新的参数, 而预测 Q 现实 的神经网络使用的参数则是很久以前的. 有了这两种提升手段, DQN 才能在一些游戏中超越人类.</p>
-<h2 id="2-程序运行"><a class="markdownIt-Anchor" href="#2-程序运行"></a> 2. 程序运行</h2>
+<h2 id="2-程序运行">2. 程序运行</h2>
 <p>安装TensorFlow</p>
 <figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">pip3 install tensorflow==1.0.0</span><br></pre></td></tr></tbody></table></figure>
 <p>将脚本中<code>output_graph=True</code>设置后</p>
@@ -1358,7 +1380,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             

@@ -142,6 +142,17 @@
   
   <li class="hide-on-med-and-down nav-item">
     
+    <a href="/reading/" class="waves-effect waves-light">
+      
+      <i class="fas fa-book-open" style="zoom: 0.6;"></i>
+      
+      <span>阅读</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
     <a href="/about" class="waves-effect waves-light">
       
       <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
@@ -242,6 +253,17 @@
                 </li>
               
             </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/reading/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-book-open"></i>
+			
+			阅读
+		</a>
           
         </li>
         
@@ -533,12 +555,12 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h2 id="编译问题"><a class="markdownIt-Anchor" href="#编译问题"></a> 编译问题</h2>
-<h3 id="1-ns3编译错误"><a class="markdownIt-Anchor" href="#1-ns3编译错误"></a> 1 NS3编译错误</h3>
+                <h2 id="编译问题">编译问题</h2>
+<h3 id="1-NS3编译错误">1 NS3编译错误</h3>
 <figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">cc1plus: all warnings being treated as errors</span><br></pre></td></tr></tbody></table></figure>
 <p>解决方法</p>
 <figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">CXXFLAGS=<span class="string">"-Wno-error"</span> ./waf configure  <span class="comment">#注意等号前后没有空格，进行该配置之后再进行编译 即可忽略警告</span></span><br></pre></td></tr></tbody></table></figure>
-<h3 id="ns3问题-waf-configure时出现问题"><a class="markdownIt-Anchor" href="#ns3问题-waf-configure时出现问题"></a> NS3问题 <code>waf configure</code>时出现问题</h3>
+<h3 id="NS3问题-waf-configure时出现问题">NS3问题 <code>waf configure</code>时出现问题</h3>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">  File "/home/xd/jgy/ns-allinone-3.28.1/ns-3.28.1/.waf3-1.8.19-b1fc8f7baef51bd2db4c2971909a568d/waflib/Node.py", line 312, in ant_iter</span><br><span class="line">    raise StopIteration</span><br><span class="line">StopIteration</span><br><span class="line"></span><br><span class="line">The above exception was the direct cause of the following exception:</span><br><span class="line"></span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">  File "/home/xd/jgy/ns-allinone-3.28.1/ns-3.28.1/.waf3-1.8.19-b1fc8f7baef51bd2db4c2971909a568d/waflib/Scripting.py", line 110, in waf_entry_point</span><br></pre></td></tr></tbody></table></figure>
 <p>执行前加入 <code>sudo</code>问题解决</p>
 
@@ -1066,13 +1088,13 @@ new Valine({
             <div class="article-badge left-badge text-color">
                 <i class="fas fa-chevron-left"></i>&nbsp;上一篇</div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-zhong-wang-luo-fang-zhen/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3-xue-xi-zi-liao-hui-zong/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/10.jpg" class="responsive-img" alt="NS3中网络仿真">
+                        <img src="/medias/featureimages/11.jpg" class="responsive-img" alt="NS3学习资料汇总">
                         
-                        <span class="card-title">NS3中网络仿真</span>
+                        <span class="card-title">NS3学习资料汇总</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1111,13 +1133,13 @@ new Valine({
                 下一篇&nbsp;<i class="fas fa-chevron-right"></i>
             </div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-wen-jian-dui-xiang-mo-xing-jia-gou/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/25.jpg" class="responsive-img" alt="Ns3文件对象模型架构">
+                        <img src="/medias/featureimages/1.jpg" class="responsive-img" alt="Ns3Trace系统总结">
                         
-                        <span class="card-title">Ns3文件对象模型架构</span>
+                        <span class="card-title">Ns3Trace系统总结</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1345,7 +1367,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             

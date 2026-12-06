@@ -142,6 +142,17 @@
   
   <li class="hide-on-med-and-down nav-item">
     
+    <a href="/reading/" class="waves-effect waves-light">
+      
+      <i class="fas fa-book-open" style="zoom: 0.6;"></i>
+      
+      <span>阅读</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
     <a href="/about" class="waves-effect waves-light">
       
       <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
@@ -242,6 +253,17 @@
                 </li>
               
             </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/reading/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-book-open"></i>
+			
+			阅读
+		</a>
           
         </li>
         
@@ -534,9 +556,9 @@
         <div class="card-content article-card-content">
             <div id="articleContent">
                 <hr>
-<h2 id="1-基本页面功能"><a class="markdownIt-Anchor" href="#1-基本页面功能"></a> 1 基本页面功能</h2>
+<h2 id="1-基本页面功能">1 基本页面功能</h2>
 <p>此部分也可以参考原本的<code>read.me</code>,功能实现基本相似</p>
-<h3 id="11-增加页面"><a class="markdownIt-Anchor" href="#11-增加页面"></a> 1.1 增加页面</h3>
+<h3 id="1-1-增加页面">1.1 增加页面</h3>
 <blockquote>
 <p>增加页面的步骤都基本相同，创建<code>tags</code>标签页、<code>categories</code>分类页，<code>about</code>关于我页、&nbsp;<code>contact</code>留言板页、<code>friends</code>友情链接页、均可以使用这个步骤</p>
 </blockquote>
@@ -553,17 +575,17 @@
  <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">[{</span><br><span class="line">    "avatar": "http://image.luokangyuan.com/1_qq_27922023.jpg",</span><br><span class="line">    "name": "码酱",</span><br><span class="line">    "introduction": "我不是大佬，只是在追寻大佬的脚步",</span><br><span class="line">    "url": "http://luokangyuan.com/",</span><br><span class="line">    "title": "前去学习"</span><br><span class="line">}, {</span><br><span class="line">    "avatar": "http://image.luokangyuan.com/4027734.jpeg",</span><br><span class="line">    "name": "闪烁之狐",</span><br><span class="line">    "introduction": "编程界大佬，技术牛，人还特别好，不懂的都可以请教大佬",</span><br><span class="line">    "url": "https://blinkfox.github.io/",</span><br><span class="line">    "title": "前去学习"</span><br><span class="line">}, {</span><br><span class="line">    "avatar": "http://image.luokangyuan.com/avatar.jpg",</span><br><span class="line">    "name": "ja_rome",</span><br><span class="line">    "introduction": "平凡的脚步也可以走出伟大的行程",</span><br><span class="line">    "url": "https://me.csdn.net/jlh912008548",</span><br><span class="line">    "title": "前去学习"</span><br><span class="line">}]</span><br></pre></td></tr></tbody></table></figure>
 </li>
 </ol>
-<h3 id="12-菜单导航配置"><a class="markdownIt-Anchor" href="#12-菜单导航配置"></a> 1.2 菜单导航配置</h3>
+<h3 id="1-2-菜单导航配置">1.2 菜单导航配置</h3>
 <blockquote>
 <p>关于导航的配置都在主题配置文件中</p>
 </blockquote>
-<h4 id="121-配置基本菜单导航的名称-路径url和图标icon"><a class="markdownIt-Anchor" href="#121-配置基本菜单导航的名称-路径url和图标icon"></a> 1.2.1 配置基本菜单导航的名称、路径url和图标icon</h4>
+<h4 id="1-2-1-配置基本菜单导航的名称、路径url和图标icon">1.2.1 配置基本菜单导航的名称、路径url和图标icon</h4>
 <ul>
 <li>导航名称可以设置成中文/英文</li>
 <li>图标icon可以更换，具体属性值可以在<a target="_blank" rel="noopener" href="https://fontawesome.com/icons">fontawesome</a>中查找</li>
 </ul>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">menu:</span><br><span class="line">  Index:</span><br><span class="line">    url: /</span><br><span class="line">    icon: fas fa-home</span><br><span class="line">  Tags:</span><br><span class="line">    url: /tags</span><br><span class="line">    icon: fas fa-tags</span><br><span class="line">  Categories:</span><br><span class="line">    url: /categories</span><br><span class="line">    icon: fas fa-bookmark</span><br><span class="line">  Archives:</span><br><span class="line">    url: /archives</span><br><span class="line">    icon: fas fa-archive</span><br><span class="line">  About:</span><br><span class="line">    url: /about</span><br><span class="line">    icon: fas fa-user-circle</span><br><span class="line">  友人帐: #可以使用中文，也可以在对应的md中设置title:友人帐</span><br><span class="line">    url: /friends</span><br><span class="line">    icon: fas fa-address-book</span><br></pre></td></tr></tbody></table></figure>
-<h4 id="122-二级菜单配置方法"><a class="markdownIt-Anchor" href="#122-二级菜单配置方法"></a> 1.2.2 二级菜单配置方法</h4>
+<h4 id="1-2-2-二级菜单配置方法">1.2.2 二级菜单配置方法</h4>
 <ol>
 <li>在需要添加二级菜单的一级菜单下添加children关键字(如:爱好菜单下添加children)，一级菜单不需要增加url属性</li>
 <li>创建二级页面，步骤与创建页面步骤相同，编辑md时不需要<code>layout</code>属性 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">---</span><br><span class="line">title: 追番</span><br><span class="line">date: 2020-06-15 15:19:35</span><br><span class="line">type: "bangumis"</span><br><span class="line">---</span><br></pre></td></tr></tbody></table></figure>
@@ -573,7 +595,7 @@
 <li>二级菜单要缩进到一级菜单内</li>
 </ol>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">爱好:</span><br><span class="line">    icon: fas fa-bicycle</span><br><span class="line">    children:</span><br><span class="line">      - name: 追番</span><br><span class="line">        url: /bangumis</span><br><span class="line">        icon: fas fa-play-circle</span><br><span class="line">      - name: 音乐</span><br><span class="line">        url: /musics</span><br><span class="line">        icon: fas fa-music</span><br></pre></td></tr></tbody></table></figure>
-<h4 id="以网易云音乐为例"><a class="markdownIt-Anchor" href="#以网易云音乐为例"></a> 以网易云音乐为例</h4>
+<h4 id="以网易云音乐为例">以网易云音乐为例</h4>
 <blockquote>
 <p>这个就非常简单了，不需要安装任何插件，只需要创建新页面，配置二级导航即可</p>
 </blockquote>
@@ -604,7 +626,7 @@
 <blockquote>
 <p>注意：此处界面最多显示十条歌曲，因此还存在问题</p>
 </blockquote>
-<h3 id="13-增加emoji支持"><a class="markdownIt-Anchor" href="#13-增加emoji支持"></a> 1.3 增加emoji支持</h3>
+<h3 id="1-3-增加emoji支持">1.3 增加emoji支持</h3>
 <p>😄&nbsp;使你markdown博客里的emoji表情跳动起来</p>
 <ol>
 <li>
@@ -621,7 +643,7 @@
 <p>小坑：</p>
 <p>在配置支持前发布的文章中的表情并没有获得支持，并且连表情都不会显示，所以最好在配置之后再输入表情进行测试</p>
 </blockquote>
-<h3 id="14-新建文章自动打开本地markdown编辑器"><a class="markdownIt-Anchor" href="#14-新建文章自动打开本地markdown编辑器"></a> 1.4 新建文章自动打开本地Markdown编辑器</h3>
+<h3 id="1-4-新建文章自动打开本地Markdown编辑器">1.4 新建文章自动打开本地Markdown编辑器</h3>
 <blockquote>
 <p>写新文章时，需要控制台执行hexo new “文章名字”生成一篇新文章，但需要手动打开，挺麻烦，我们可以设置在生成之后自动打开<br>
 在站点根目录下新建scripts目录，然后在新建<code>auto_open.js</code>，在文件填入一下内容：</p>
@@ -630,7 +652,7 @@
 <blockquote>
 <p>其中”D:\Program Files\Typora\Typora.exe”是我本地编辑器的路径，只需要改为你本地编辑器的路径即可，然后在执行<code>hexo cl &amp;&amp; hexo g -d</code>，部署到GitHub即可，以后在发布文章就会自动打开编辑器。</p>
 </blockquote>
-<h3 id="15-代码高亮"><a class="markdownIt-Anchor" href="#15-代码高亮"></a> 1.5 代码高亮</h3>
+<h3 id="1-5-代码高亮">1.5 代码高亮</h3>
 <p>由于 Hexo 自带的代码高亮主题显示不好看，用一个插件来替换它</p>
 <ol>
 <li>安装插件 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">npm i -S hexo-prism-plugin</span><br></pre></td></tr></tbody></table></figure>
@@ -638,7 +660,7 @@
 <li>修改 Hexo 站点配置文件 _config.yml 中 highlight.enable 的值为 false，并新增 prism 插件相关的配置，主要配置如下： <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">prism_plugin:</span><br><span class="line">  mode: 'preprocess'    # realtime/preprocess</span><br><span class="line">  theme: 'tomorrow'</span><br><span class="line">  line_number: false    # default false</span><br><span class="line">  custom_css:</span><br></pre></td></tr></tbody></table></figure>
 </li>
 </ol>
-<h3 id="16-添加友链"><a class="markdownIt-Anchor" href="#16-添加友链"></a> 1.6 添加友链</h3>
+<h3 id="1-6-添加友链">1.6 添加友链</h3>
 <p>在<code>\source\_data\friends.json</code>添加json字符串<br>
 欢迎小伙伴分享友链呀~<br>
 <strong>Matery版：</strong><br>
@@ -647,7 +669,7 @@ json</p>
 <figure class="highlight json"><table><tbody><tr><td class="code"><pre><span class="line"><span class="punctuation">{</span></span><br><span class="line">    <span class="attr">"avatar"</span><span class="punctuation">:</span> <span class="string">"https://cdn.jsdelivr.net/gh/fenghen0918/fenghen0918.github.io/medias/logo.png"</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">"name"</span><span class="punctuation">:</span> <span class="string">"小苏の万事屋"</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">"introduction"</span><span class="punctuation">:</span> <span class="string">"一个不是只会写业务代码的后端攻城狮！"</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">"url"</span><span class="punctuation">:</span> <span class="string">"https://sulog.top/"</span><span class="punctuation">,</span></span><br><span class="line">    <span class="attr">"title"</span><span class="punctuation">:</span> <span class="string">"前去关照"</span></span><br><span class="line"><span class="punctuation">}</span></span><br></pre></td></tr></tbody></table></figure>
 <p>添加CSDN,此处参考<a target="_blank" rel="noopener" href="https://marmalade.vip/Materysettings1.html"># Hexo-Matery主题细致美化(上)</a></p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">{</span><br><span class="line">&nbsp; &nbsp; "avatar": "https://cdn.jsdelivr.net/gh/guixinchn/image/blog/csdn.png",</span><br><span class="line">&nbsp; &nbsp; "name": "Blog",</span><br><span class="line">&nbsp; &nbsp; "introduction": "CSDN社区",</span><br><span class="line">&nbsp; &nbsp; "url": "https://blog.csdn.net/m0_49448331?type=blog",</span><br><span class="line">&nbsp; &nbsp; "title": "CSDN"</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="17-搜索功能"><a class="markdownIt-Anchor" href="#17-搜索功能"></a> 1.7 搜索功能</h3>
+<h3 id="1-7-搜索功能">1.7 搜索功能</h3>
 <p>实现文章内容搜索</p>
 <ol>
 <li>安装插件 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">npm install hexo-generator-search --save</span><br></pre></td></tr></tbody></table></figure>
@@ -655,7 +677,7 @@ json</p>
 <li>在 Hexo 站点配置文件 _config.yml 中，新增以下的配置项： <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">search:</span><br><span class="line">  path: search.xml</span><br><span class="line">  field: post</span><br></pre></td></tr></tbody></table></figure>
 </li>
 </ol>
-<h3 id="18-中文链接转拼音"><a class="markdownIt-Anchor" href="#18-中文链接转拼音"></a> 1.8 中文链接转拼音</h3>
+<h3 id="1-8-中文链接转拼音">1.8 中文链接转拼音</h3>
 <p>如果你的文章名称是中文的，那么 Hexo 默认生成的文章链接也会有中文，这样不利于 SEO，且 gitment 评论对中文链接也不支持。我们可以用 hexo-permalink-pinyin Hexo 插件使在生成文章时生成中文拼音的永久链接。</p>
 <ol>
 <li>安装插件 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">npm i hexo-permalink-pinyin --save</span><br></pre></td></tr></tbody></table></figure>
@@ -663,7 +685,7 @@ json</p>
 <li>在 Hexo 站点配置文件 _config.yml 中，新增以下的配置项： <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">permalink_pinyin:</span><br><span class="line">  enable: true</span><br><span class="line">  separator: '-' # default: '-'</span><br></pre></td></tr></tbody></table></figure>
 </li>
 </ol>
-<h3 id="19-文章字数统计插件"><a class="markdownIt-Anchor" href="#19-文章字数统计插件"></a> 1.9 文章字数统计插件</h3>
+<h3 id="1-9-文章字数统计插件">1.9 文章字数统计插件</h3>
 <p>用于在文章中显示文章字数、阅读时长信息</p>
 <ol>
 <li>安装插件 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">npm i --save hexo-wordcount</span><br></pre></td></tr></tbody></table></figure>
@@ -671,7 +693,7 @@ json</p>
 <li>在<strong>主题</strong>配置文件_config.yml 文件中，<strong>激活</strong>以下配置项即可： <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">wordCount:</span><br><span class="line">  enable: false # 将这个值设置为 true 即可.</span><br><span class="line">  postWordCount: true</span><br><span class="line">  min2read: true</span><br><span class="line">  totalCount: true</span><br></pre></td></tr></tbody></table></figure>
 </li>
 </ol>
-<h3 id="110-配置音乐播放器"><a class="markdownIt-Anchor" href="#110-配置音乐播放器"></a> 1.10 配置音乐播放器</h3>
+<h3 id="1-10-配置音乐播放器">1.10 配置音乐播放器</h3>
 <p>想支持音乐播放，在<strong>主题</strong>的 _config.yml 配置文件中激活music配置即可：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line"># 是否在首页显示音乐.</span><br><span class="line">music:</span><br><span class="line">  enable: true</span><br><span class="line">  title: #非吸底模式有效</span><br><span class="line">    enable: true</span><br><span class="line">    show: 听听音乐</span><br><span class="line">  autoHide: false    # hide automaticaly</span><br><span class="line">  server: netease   #require    music platform: netease, tencent, kugou, xiami, baidu</span><br><span class="line">  type: playlist    #require song, playlist, album, search, artist</span><br><span class="line">  id: 411680085     #require    song id / playlist id / album id / search keyword</span><br><span class="line">  fixed: true       # 开启吸底模式</span><br><span class="line">  autoplay: false   # 是否自动播放</span><br><span class="line">  theme: '#42b983'</span><br><span class="line">  loop: 'all'       # 音频循环播放, 可选值: 'all', 'one', 'none'</span><br><span class="line">  order: 'random'   # 音频循环顺序, 可选值: 'list', 'random'</span><br><span class="line">  preload: 'auto'   # 预加载，可选值: 'none', 'metadata', 'auto'</span><br><span class="line">  volume: 0.7       # 默认音量，请注意播放器会记忆用户设置，用户手动设置音量后默认音量即失效</span><br><span class="line">  listFolded: false  # 列表默认折叠</span><br><span class="line">  hideLrc: true     # 隐藏歌词</span><br></pre></td></tr></tbody></table></figure>
 <blockquote>
@@ -683,7 +705,7 @@ json</p>
 <p>matery主题不支持pjax异步机制，在切换页面时音乐也会切换，不会继续一首歌播放</p>
 <p>所以这个功能比较鸡肋，在于自己取舍</p>
 </blockquote>
-<h3 id="111-关于我页面添加个人简历"><a class="markdownIt-Anchor" href="#111-关于我页面添加个人简历"></a> 1.11 关于我页面添加个人简历</h3>
+<h3 id="1-11-关于我页面添加个人简历">1.11 关于我页面添加个人简历</h3>
 <p>打开theme/matery/layout/about.ejs文件，大约在13行。有一个<code>card</code>标签，找出其对应结尾的标签，大约在61行左右，然后在下面新增如下代码</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;div class="card"&gt;</span><br><span class="line">     &lt;div class="card-content"&gt;</span><br><span class="line">         &lt;div class="card-content article-card-content"&gt;</span><br><span class="line">             &lt;div class="title center-align" data-aos="zoom-in-up"&gt;</span><br><span class="line">                 &lt;i class="fa fa-address-book"&gt;&lt;/i&gt;&amp;nbsp;&amp;nbsp;&lt;%- __('个人简历') %&gt;</span><br><span class="line">              &lt;/div&gt;</span><br><span class="line">                 &lt;div id="articleContent" data-aos="fade-up"&gt;</span><br><span class="line">                     &lt;%- page.content %&gt;</span><br><span class="line">                 &lt;/div&gt;</span><br><span class="line">           &lt;/div&gt;</span><br><span class="line">      &lt;/div&gt;</span><br><span class="line">&lt;/div&gt;</span><br></pre></td></tr></tbody></table></figure>
 <p>注意粘贴的位置和空格要正确，这里的位置随你自己设置，你也可以把简历作为第一个card，然后/source/about/index.md下面写上你的简历了（就像写博客一样）。</p>
@@ -691,20 +713,20 @@ json</p>
 <p>中文显示为？？？<br>
 这是因为<strong>站点配置文件</strong>没有使用<code>utf-8</code>编码造成的，所以在<strong>站点配置文件</strong><code>_config.yml</code>中写中文网站名，然后把<strong>站点配置文件</strong>保存为<code>utf-8格式</code>。包括md文件，出现该问题，也要用同样的方式解决。</p>
 </blockquote>
-<h3 id="112-配置404错误页面"><a class="markdownIt-Anchor" href="#112-配置404错误页面"></a> 1.12 配置404错误页面</h3>
+<h3 id="1-12-配置404错误页面">1.12 配置404错误页面</h3>
 <p>站点根目录下的source文件夹下新建404.md文件，里面内容如下：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">---</span><br><span class="line">title: 404</span><br><span class="line">date: 2020-6-18 16:41:10</span><br><span class="line">type: "404"</span><br><span class="line">layout: "404"</span><br><span class="line">description: "Oops～，我崩溃了！找不到你想要的页面了"</span><br><span class="line">---</span><br></pre></td></tr></tbody></table></figure>
 <p>在主题文件夹的layout目录下新建404.ejs文件，添加内容如下：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;style type="text/css"&gt;</span><br><span class="line">    /* don't remove. */</span><br><span class="line">    .about-cover {</span><br><span class="line">        height: 90.2vh;</span><br><span class="line">    }</span><br><span class="line">&lt;/style&gt;</span><br><span class="line">&lt;div class="bg-cover pd-header about-cover"&gt;</span><br><span class="line">    &lt;div class="container"&gt;</span><br><span class="line">        &lt;div class="row"&gt;</span><br><span class="line">            &lt;div class="col s10 offset-s1 m8 offset-m2 l8 offset-l2"&gt;</span><br><span class="line">                &lt;div class="brand"&gt;</span><br><span class="line">                    &lt;div class="title center-align"&gt;</span><br><span class="line">                        404</span><br><span class="line">                    &lt;/div&gt;</span><br><span class="line">                    &lt;div class="description center-align"&gt;</span><br><span class="line">                        &lt;%= page.description %&gt;</span><br><span class="line">                    &lt;/div&gt;</span><br><span class="line">                &lt;/div&gt;</span><br><span class="line">            &lt;/div&gt;</span><br><span class="line">        &lt;/div&gt;</span><br><span class="line">    &lt;/div&gt;</span><br><span class="line">&lt;/div&gt;</span><br><span class="line">&lt;script&gt;</span><br><span class="line">    // 每天切换 banner 图.  Switch banner image every day.</span><br><span class="line">    $('.bg-cover').css('background-image', 'url(https://cdn.jsdelivr.net/gh/Yafine/cdn@3.3.1/source/medias/banner/' + new Date().getDay() + '.jpg)');</span><br><span class="line">&lt;/script&gt;</span><br></pre></td></tr></tbody></table></figure>
 <p>然后部署，再看看效果即可<a target="_blank" rel="noopener" href="http://localhost:4000/404/">http://localhost:4000/404/</a><br>
 <img src="https://sulog.oss-cn-hangzhou.aliyuncs.com/matery2-6.png" alt="image-20200619203902808"></p>
-<h3 id="113-不蒜子统计"><a class="markdownIt-Anchor" href="#113-不蒜子统计"></a> 1.13 不蒜子统计</h3>
-<h4 id="1131-底部总浏览量和访问人数总是隐藏"><a class="markdownIt-Anchor" href="#1131-底部总浏览量和访问人数总是隐藏"></a> 1.13.1 底部总浏览量和访问人数总是隐藏</h4>
+<h3 id="1-13-不蒜子统计">1.13 不蒜子统计</h3>
+<h4 id="1-13-1-底部总浏览量和访问人数总是隐藏">1.13.1 底部总浏览量和访问人数总是隐藏</h4>
 <p><a target="_blank" rel="noopener" href="https://jingeg.gitee.io/2020/03/04/hexozhongmateryzhutidegexinghuadingzhi/#toc-heading-10">原链接网页</a><br>
 有时候请求busuanzi数据比较慢，然后浏览量和访问人数就会隐藏，可能是默认的，在matery.css中增加以下代码可以让它一直显示</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">   #busuanzi_container_site_pv,</span><br><span class="line">   #busuanzi_value_site_pv,</span><br><span class="line">   #busuanzi_container_site_uv{</span><br><span class="line">      display: inline !important;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 <p>最终找到了一位大佬的解决方案：<a target="_blank" rel="noopener" href="https://blog.17lai.site/posts/84b4059a/#%E4%B8%8D%E8%92%9C%E5%AD%90-busuanzi-%E6%96%87%E7%AB%A0%E8%AE%A1%E6%95%B0%E5%87%BA%E9%94%99%E9%97%AE%E9%A2%98">基于Hexo的matery主题搭建博客常见问题篇6 | 夜法之书 (17lai.site)</a></p>
-<h4 id="1132-不蒜子-busuanzi-文章计数出错问题"><a class="markdownIt-Anchor" href="#1132-不蒜子-busuanzi-文章计数出错问题"></a> 1.13.2 不蒜子 (busuanzi) 文章计数出错问题</h4>
+<h4 id="1-13-2-不蒜子-busuanzi-文章计数出错问题">1.13.2 不蒜子 (busuanzi) 文章计数出错问题</h4>
 <p>参考博客<a target="_blank" rel="noopener" href="https://www.cnblogs.com/ranxi169/p/16715360.html">原网页</a><br>
 还是不能显示数字。<br>
 最终找到了一位大佬的解决方案：<a target="_blank" rel="noopener" href="https://blog.17lai.site/posts/84b4059a/#%E4%B8%8D%E8%92%9C%E5%AD%90-busuanzi-%E6%96%87%E7%AB%A0%E8%AE%A1%E6%95%B0%E5%87%BA%E9%94%99%E9%97%AE%E9%A2%98">基于Hexo的matery主题搭建博客常见问题篇6 | 夜法之书 (17lai.site)</a>出现这个原因，和 Chrome 85 版本 Referrer Policy 更改有关。什么是 Referrer，简单理解，就是请求 Web 服务器时，可以在 HTTP Request 的请求头 (header) 中加上当前页面的 URL，例如我们在浏览某个博客页面，需要加载一些图片，从服务器请求这些图片时，referrer 就是当前的博客页面 URL。从这里也可以看出，referrer 可能会暴露请求来源的某些信息或者隐私，有一定的隐私或安全风险。之前版本的 Chrome 浏览器，如果网站没有指定自己的 Referrer Policy，那么 Chrome 默认 policy 是 no-referrer-when-downgrade，在 Chrome 85 版本中，为了保护用户的隐私，默认的 Referrer Policy 则变成了 strict-origin-when-cross-origin。</p>
@@ -716,23 +738,23 @@ json</p>
 在主题文件夹下/layout/_partial/head.ejs中添加</li>
 </ul>
 <figure class="highlight html"><table><tbody><tr><td class="code"><pre><span class="line"><span class="tag">&lt;<span class="name">meta</span> <span class="attr">name</span>=<span class="string">"referrer"</span> <span class="attr">content</span>=<span class="string">"no-referrer-when-downgrade"</span>&gt;</span></span><br></pre></td></tr></tbody></table></figure>
-<h4 id="1133-增加建站时间"><a class="markdownIt-Anchor" href="#1133-增加建站时间"></a> 1.13.3 增加建站时间</h4>
+<h4 id="1-13-3-增加建站时间">1.13.3 增加建站时间</h4>
 <p><a target="_blank" rel="noopener" href="https://blog.bluesky01st.eu.org/posts/d76019f8.html">源网页</a><br>
 在<code>themes/matery/_config.yml</code>找到以下内容(42行)：</p>
 <figure class="highlight yaml"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment"># Website start time.</span></span><br><span class="line"><span class="comment"># 站点运行开始时间.</span></span><br><span class="line"><span class="attr">time:</span></span><br><span class="line">  <span class="attr">enable:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">year:</span>  <span class="comment"># 年份</span></span><br><span class="line">  <span class="attr">month:</span>  <span class="comment"># 月份</span></span><br><span class="line">  <span class="attr">date:</span>  <span class="comment"># 日期</span></span><br><span class="line">  <span class="attr">hour:</span>  <span class="comment"># 小时</span></span><br><span class="line">  <span class="attr">minute:</span>  <span class="comment"># 分钟</span></span><br><span class="line">  <span class="attr">second:</span>  <span class="comment"># 秒</span></span><br></pre></td></tr></tbody></table></figure>
 <p>修改为你的建站时间即可</p>
-<h3 id="113-写作设置"><a class="markdownIt-Anchor" href="#113-写作设置"></a> 1.13 写作设置</h3>
+<h3 id="1-13-写作设置">1.13 写作设置</h3>
 <p>目录中不显示一级标题，查阅了大部分网页发现一般有如下建议：</p>
 <blockquote>
 <p>建议正文的标题从二级标题开始，支持从一级标题开始只是为了兼容，之所以这样建议，是因为文章 title 是一级标题，正文如果需要标题，就往下一级从二级开始，这样很合理，不要跳级。<br>
 注意：之后的markdown也要养成二级标题的习惯</p>
 </blockquote>
-<h2 id="2-视觉美化"><a class="markdownIt-Anchor" href="#2-视觉美化"></a> 2. 视觉美化</h2>
-<h3 id="21-修改主题颜色及导航透明效果"><a class="markdownIt-Anchor" href="#21-修改主题颜色及导航透明效果"></a> 2.1 修改主题颜色及导航透明效果</h3>
+<h2 id="2-视觉美化">2. 视觉美化</h2>
+<h3 id="2-1-修改主题颜色及导航透明效果">2.1 修改主题颜色及导航透明效果</h3>
 <p>在主题文件的 /source/css/matery.css 文件中，搜索 .bg-color 来修改背景颜色：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">/* 整体背景颜色，包括导航、移动端的导航、页尾、标签页等的背景颜色、透明效果. */</span><br><span class="line">.bg-color {</span><br><span class="line">    background-image: linear-gradient(to right, #4cbf30 0%, #0f9d58 100%);</span><br><span class="line">    opacity: 0.8;  //透明效果 值范围 0~1，看情况自己修改</span><br><span class="line">}</span><br><span class="line">/*如果想去掉banner图的颜色渐变效果，请将以下的css属性注释掉或者删除掉即可*/</span><br><span class="line">@-webkit-keyframes rainbow {</span><br><span class="line">   /* 动态切换背景颜色. */</span><br><span class="line">}</span><br><span class="line">@keyframes rainbow {</span><br><span class="line">    /* 动态切换背景颜色. */</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="22-修改主题页面"><a class="markdownIt-Anchor" href="#22-修改主题页面"></a> 2.2 修改主题页面</h3>
-<h4 id="221-修改-banner-图和文章特色图"><a class="markdownIt-Anchor" href="#221-修改-banner-图和文章特色图"></a> 2.2.1 修改 banner 图和文章特色图</h4>
+<h3 id="2-2-修改主题页面">2.2 修改主题页面</h3>
+<h4 id="2-2-1-修改-banner-图和文章特色图">2.2.1 修改 banner 图和文章特色图</h4>
 <p>你可以直接在 /source/medias/banner 文件夹中更换你喜欢的 banner 图片，主题代码中是每天动态切换一张，只需 7 张即可。<br>
 如果想改为每小时或者每分钟切换banner图的话，可以在 /layout/_partial/bg-cover-content.ejs 文件的&nbsp;<code>bannerUrl</code>&nbsp;代码中，将getDay()改为getHours()或者getMinutes()即可，当然需要再上述文件夹中有足够多的图片，如换成每小时就需要24张图。</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">var bannerUrl = "&lt;%- theme.jsDelivr.url %&gt;&lt;%- url_for('/medias/banner/') %&gt;" + new Date().getDay() + '.jpg';</span><br></pre></td></tr></tbody></table></figure>
@@ -743,12 +765,12 @@ json</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">themes\materyJgy\_config.yml</span><br><span class="line">featureImages:</span><br><span class="line">	XXXX.XXX</span><br></pre></td></tr></tbody></table></figure>
 <p><img src="https://gitee.com/jgyong/blogimg/raw/master/img/202403271252109.png" alt=""><br>
 如果图片不显示的话，一定要仔细检查图片名字是否和<code>_config.yml</code>保持一致，特别注意图片的后缀是<code>jpg</code>还是<code>png</code></p>
-<h4 id="222-整体背景修改"><a class="markdownIt-Anchor" href="#222-整体背景修改"></a> 2.2.2 整体背景修改</h4>
+<h4 id="2-2-2-整体背景修改">2.2.2 整体背景修改</h4>
 <p>在<code>themes\Matery\source\css\matery.css</code>，ctrl+F快捷键查找<code>body</code><br>
 修改样式如下：<br>
 css</p>
 <figure class="highlight css"><table><tbody><tr><td class="code"><pre><span class="line"><span class="selector-tag">body</span> {</span><br><span class="line">    <span class="comment">/* background-color: #eaeaea; */</span></span><br><span class="line">    <span class="attribute">background</span>: <span class="built_in">linear-gradient</span>(<span class="number">60deg</span>, <span class="built_in">rgba</span>(<span class="number">255</span>, <span class="number">165</span>, <span class="number">150</span>, <span class="number">0.5</span>) <span class="number">5%</span>, <span class="built_in">rgba</span>(<span class="number">0</span>, <span class="number">228</span>, <span class="number">255</span>, <span class="number">0.35</span>)) <span class="number">0%</span> <span class="number">0%</span> / cover, <span class="built_in">url</span>(<span class="string">"https://ae01.alicdn.com/kf/H18a4b998752a4ae68b8e85d432a5aef0l.png"</span>), <span class="built_in">url</span>(<span class="string">"https://ae01.alicdn.com/kf/H21b5f6b8496141a1979a33666e1074d9x.jpg"</span>) <span class="number">0px</span> <span class="number">0px</span>;</span><br><span class="line">    <span class="attribute">background-attachment</span>: fixed;</span><br><span class="line">    <span class="attribute">margin</span>: <span class="number">0</span>;</span><br><span class="line">     <span class="comment">/* 字体颜色*/</span></span><br><span class="line">    <span class="attribute">color</span>: <span class="number">#7F95D1</span>;  </span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h4 id="223-导航条颜色"><a class="markdownIt-Anchor" href="#223-导航条颜色"></a> 2.2.3 导航条颜色</h4>
+<h4 id="2-2-3-导航条颜色">2.2.3 导航条颜色</h4>
 <p>修改<code>themes\Matery\source\css\matery.css</code>样式<br>
 快捷键ctrl+F查找定位到<code>#4cbf30</code>（浅绿色）和<code>#0f9d58</code>（深绿色）还有首页字体颜色，<br>
 然后将其修改为你喜欢的颜色</p>
@@ -759,53 +781,53 @@ css</p>
 <p>css</p>
 <figure class="highlight css"><table><tbody><tr><td class="code"><pre><span class="line"><span class="selector-class">.bg-color</span> {</span><br><span class="line">    <span class="attribute">background-image</span>: <span class="built_in">linear-gradient</span>(to right, <span class="number">#6DD0F2</span> <span class="number">0%</span>, <span class="number">#F59ABE</span> <span class="number">100%</span>);</span><br><span class="line">    <span class="attribute">opacity</span>: <span class="number">0.8</span>;  <span class="comment">/*透明效果 值范围 0~1，看情况自己修改*/</span></span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
 </blockquote>
-<h4 id="224-滚动条美化"><a class="markdownIt-Anchor" href="#224-滚动条美化"></a> 2.2.4 滚动条美化</h4>
+<h4 id="2-2-4-滚动条美化">2.2.4 滚动条美化</h4>
 <p>此处为优化页面中所有的滚动条，包括代码横向的滚动条和页面纵向的滚动条<br>
 在<code>themes\Matery\source\css\matery.css</code><br>
 样式添加如下：<br>
 css</p>
 <figure class="highlight css"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/* 滚动条 */</span></span><br><span class="line">::-webkit-scrollbar-thumb {</span><br><span class="line">    <span class="attribute">background-color</span>: <span class="number">#FF2A68</span>;</span><br><span class="line">    <span class="attribute">background-image</span>: <span class="built_in">-webkit-linear-gradient</span>(<span class="number">45deg</span>,<span class="built_in">rgba</span>(<span class="number">255</span>,<span class="number">255</span>,<span class="number">255</span>,.<span class="number">4</span>) <span class="number">25%</span>,transparent <span class="number">25%</span>,transparent <span class="number">50%</span>,<span class="built_in">rgba</span>(<span class="number">255</span>,<span class="number">255</span>,<span class="number">255</span>,.<span class="number">4</span>) <span class="number">50%</span>,<span class="built_in">rgba</span>(<span class="number">255</span>,<span class="number">255</span>,<span class="number">255</span>,.<span class="number">4</span>) <span class="number">75%</span>,transparent <span class="number">75%</span>,transparent);</span><br><span class="line">    <span class="attribute">border-radius</span>: <span class="number">3em</span>;</span><br><span class="line">}</span><br><span class="line">::-webkit-scrollbar-track {</span><br><span class="line">    <span class="attribute">background-color</span>: <span class="number">#ffcacaff</span>;</span><br><span class="line">    <span class="attribute">border-radius</span>: <span class="number">3em</span>;</span><br><span class="line">}</span><br><span class="line">::-webkit-scrollbar {</span><br><span class="line">    <span class="attribute">width</span>: <span class="number">8px</span>;</span><br><span class="line">    <span class="attribute">height</span>: <span class="number">15px</span>;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h4 id="225-目录透明化"><a class="markdownIt-Anchor" href="#225-目录透明化"></a> 2.2.5 目录透明化</h4>
+<h4 id="2-2-5-目录透明化">2.2.5 目录透明化</h4>
 <p>增加样式在<code>themes\Matery\layout\_partial\post-detail-toc.ejs</code><br>
 <strong>修改</strong>内容如下：<br>
 ejs</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">.toc-widget {</span><br><span class="line">width: 345px;</span><br><span class="line">padding-left: 20px;</span><br><span class="line">background-color: rgb(255, 255, 255,0.7);</span><br><span class="line">border-radius: 10px;</span><br><span class="line">box-shadow: 0 10px 35px 2px rgba(0, 0, 0, .15), 0 5px 15px rgba(0, 0, 0, .07), 0 2px 5px -5px rgba(0, 0, 0, .1) !important;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="23-修改页脚-跳动红心"><a class="markdownIt-Anchor" href="#23-修改页脚-跳动红心"></a> 2.3 修改页脚、跳动红心</h3>
-<h4 id="231-跳动红心"><a class="markdownIt-Anchor" href="#231-跳动红心"></a> 2.3.1 跳动红心</h4>
+<h3 id="2-3-修改页脚、跳动红心">2.3 修改页脚、跳动红心</h3>
+<h4 id="2-3-1-跳动红心">2.3.1 跳动红心</h4>
 <ol>
 <li>在文件的最下面加上以下代码 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;head&gt;&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/HCLonely/images@master/others/heartbeat.min.css"&gt;&lt;/head&gt;</span><br></pre></td></tr></tbody></table></figure>
 </li>
 <li>将需要加跳动红心的地方加上以下代码 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;i id="heartbeat" class="fa fas fa-heartbeat"&gt;&lt;/i&gt;</span><br></pre></td></tr></tbody></table></figure>
 </li>
 </ol>
-<h4 id="232-修改页脚"><a class="markdownIt-Anchor" href="#232-修改页脚"></a> 2.3.2 修改页脚</h4>
+<h4 id="2-3-2-修改页脚">2.3.2 修改页脚</h4>
 <p>修改的地方<code>themes\matery\layout\_partial/footer.ejs</code>文件中，包括站点、使用的主题、访问量等。<br>
 <img src="https://sulog.oss-cn-hangzhou.aliyuncs.com/matery2-14.png" alt="image-20200619215304130"><br>
 我的配置：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;div class="col s12 m8 l8 copy-right"&gt;</span><br><span class="line">    &amp;copy;&lt;span id="year"&gt;&lt;%- theme.time.year %&gt;&lt;/span&gt;-&lt;span id="year"&gt;&lt;%- theme.time.year +1 %&gt;&lt;/span&gt;&amp;nbsp;&lt;i id="heartbeat" class="fa fas fa-heartbeat"&gt;&lt;/i&gt;&amp;nbsp;</span><br><span class="line">    &lt;a href="&lt;%- url_for('/about') %&gt;" target="_blank"&gt;&lt;%- config.author %&gt;&lt;/a&gt;</span><br><span class="line">    &lt;br&gt;快乐每一天！</span><br><span class="line">    &lt;br&gt;</span><br><span class="line">&lt;% if (theme.postInfo.totalCount) { %&gt;</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="24-修改打赏二维码"><a class="markdownIt-Anchor" href="#24-修改打赏二维码"></a> 2.4 修改打赏二维码</h3>
+<h3 id="2-4-修改打赏二维码">2.4 修改打赏二维码</h3>
 <p>在主题文件的 source/medias/reward 文件中，你可以替换成你的的微信和支付宝的打赏二维码图片。</p>
-<h3 id="25-修改社交链接"><a class="markdownIt-Anchor" href="#25-修改社交链接"></a> 2.5 修改社交链接</h3>
+<h3 id="2-5-修改社交链接">2.5 修改社交链接</h3>
 <p>在主题配置文件_config.yml中，搜索<code>socialLink</code>，不配置值代表不启用，这是我的配置：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line"># 首页 banner 中的第二行个人信息配置，留空即不启用</span><br><span class="line">socialLink:</span><br><span class="line">  github:  https://github.com/fenghen0918</span><br><span class="line">  email: 443175565@qq.com</span><br><span class="line">  facebook: # https://www.facebook.com/xxx</span><br><span class="line">  twitter: # https://twitter.com/xxx</span><br><span class="line">  qq: 443175565</span><br><span class="line">  weibo: # https://weibo.com/xxx</span><br><span class="line">  zhihu: # https://www.zhihu.com/xxx</span><br><span class="line">  rss:  # true、false</span><br><span class="line">  weixin: https://cdn.jsdelivr.net/gh/fenghen0918/fenghen0918.github.io/medias/imgs/wechat.png</span><br></pre></td></tr></tbody></table></figure>
 <p>其中的weixin我是用的图片链接，会跳转到一个新的标签页，之后还需要修改ejs文件，文件在主题目录下的layout文件夹下的_partial文件夹，修改social-link.ejs，添加相关的配置，我个人添加的配置如下：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;% if (theme.socialLink.weixin) { %&gt;</span><br><span class="line">    &lt;a href="&lt;%= theme.socialLink.weixin %&gt;" class="tooltipped" target="_blank" data-tooltip="微信联系我: " data-position="top" data-delay="50"&gt;</span><br><span class="line">        &lt;i class="fab fa-weixin"&gt;&lt;/i&gt;</span><br><span class="line">    &lt;/a&gt;</span><br><span class="line">&lt;% } %&gt;</span><br><span class="line">&lt;%&nbsp;if&nbsp;(theme.socialLink.github)&nbsp;{&nbsp;%&gt;</span><br><span class="line">	&lt;a&nbsp;href="&lt;%=&nbsp;theme.socialLink.github %&gt;"&nbsp;class="tooltipped"&nbsp;target="_blank"&nbsp;data-tooltip="访问我的GitHub"&nbsp;data-position="top"&nbsp;data-delay="50"&gt;&nbsp;</span><br><span class="line">	&lt;i&nbsp;class="fab fa-github"&gt;&lt;/i&gt;&nbsp;</span><br><span class="line">	&lt;/a&gt;</span><br><span class="line"> &lt;%&nbsp;}&nbsp;%&gt;</span><br><span class="line">&lt;% if (theme.socialLink.csdn) { %&gt;</span><br><span class="line">&nbsp; &nbsp; &lt;a href="&lt;%= theme.socialLink.csdn %&gt;" class="tooltipped" target="_blank" data-tooltip="关注我的CSDN: &lt;%= theme.socialLink.csdn %&gt;" data-position="top" data-delay="50"&gt;</span><br><span class="line">&nbsp; &nbsp; &lt;i class="fab fa-csdn"&gt;C&lt;/i&gt;</span><br><span class="line">&nbsp; &nbsp; &lt;/a&gt;</span><br><span class="line">&lt;% } %&gt;</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="26-标题"><a class="markdownIt-Anchor" href="#26-标题"></a> 2.6 标题</h3>
-<h4 id="261-动态标题"><a class="markdownIt-Anchor" href="#261-动态标题"></a> 2.6.1 动态标题</h4>
+<h3 id="2-6-标题">2.6 标题</h3>
+<h4 id="2-6-1-动态标题">2.6.1 动态标题</h4>
 <p><img src="https://sulog.oss-cn-hangzhou.aliyuncs.com/matery2-15.png" alt="image-20200619221831563"><br>
 <img src="https://sulog.oss-cn-hangzhou.aliyuncs.com/matery2-16.png" alt="image-20200619222009100"><br>
 在主题文件下的<code>themes\matery\source\js</code>下新建<code>FunnyTitle.js</code>，增加以下代码</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">var OriginTitle = document.title;</span><br><span class="line">var titleTime;</span><br><span class="line">document.addEventListener('visibilitychange', function () {</span><br><span class="line">    if (document.hidden) {</span><br><span class="line">        $('[rel="icon"]').attr('href', "https://cdn.jsdelivr.net/gh/Yafine/cdn@2.2/source/favicon.png");</span><br><span class="line">        document.title = 'ヽ(●-`Д´-)ノ你要玩捉迷藏嘛';</span><br><span class="line">        clearTimeout(titleTime);</span><br><span class="line">    }</span><br><span class="line">    else {</span><br><span class="line">        $('[rel="icon"]').attr('href', "https://cdn.jsdelivr.net/gh/Yafine/cdn@2.2/source/favicon.png");</span><br><span class="line">        document.title = 'ヾ(Ő∀Ő3)ノ好哦！' + OriginTitle;</span><br><span class="line">        titleTime = setTimeout(function () {</span><br><span class="line">            document.title = OriginTitle;</span><br><span class="line">        }, 2000);</span><br><span class="line">    }</span><br><span class="line">});</span><br></pre></td></tr></tbody></table></figure>
 <p>在<code>themes/matery/layout/layout.ejs</code>文件中添加如下代码：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;script type="text/javascript"&gt;</span><br><span class="line">      var OriginTitile=document.title,st;</span><br><span class="line">      document.addEventListener("visibilitychange",function(){</span><br><span class="line">          document.hidden?(document.title="ヽ(●-`Д´-)ノ你要玩捉迷藏嘛",clearTimeout(st)):(document.title="(Ő∀Ő3)ノ好哦！",st=setTimeout(function(){document.title=OriginTitile},3e3))</span><br><span class="line">      })</span><br><span class="line">  &lt;/script&gt;</span><br></pre></td></tr></tbody></table></figure>
-<h4 id="262-标题溢出"><a class="markdownIt-Anchor" href="#262-标题溢出"></a> 2.6.2 标题溢出</h4>
+<h4 id="2-6-2-标题溢出">2.6.2 标题溢出</h4>
 <p><a target="_blank" rel="noopener" href="https://jingeg.gitee.io/2020/03/04/hexozhongmateryzhutidegexinghuadingzhi/#toc-heading-10">原网页</a><br>
 用手机浏览网站时网站名称稍微长点就会从导航栏掉下来，让人看着很不舒服。我选择用手机浏览时不显示logo图片只显示文字<br>
 <img src="https://jingeg.gitee.io/images/matery5.png" alt="网站名称"><br>
 解决办法：在matery.css中添加以下代码。不懂css的注意放置的位置(第六行后面)</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">header .brand-logo .logo-img{</span><br><span class="line">     display: none;</span><br><span class="line"> }</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="27-修改全局字体"><a class="markdownIt-Anchor" href="#27-修改全局字体"></a> 2.7 修改全局字体</h3>
-<h4 id="271-修改全局字体样式"><a class="markdownIt-Anchor" href="#271-修改全局字体样式"></a> 2.7.1 修改全局字体样式</h4>
+<h3 id="2-7-修改全局字体">2.7 修改全局字体</h3>
+<h4 id="2-7-1-修改全局字体样式">2.7.1 修改全局字体样式</h4>
 <ol>
 <li>在根目录下的&nbsp;<code>source</code>&nbsp;文件夹内创建一个名为&nbsp;<code>font</code>&nbsp;的文件夹，即文件夹路径为&nbsp;<code>/source/font/</code>&nbsp;，用来统一存放你要用到的字体。</li>
 <li>将你要用到的字体放入上述创建的文件夹内，字体名称最好为英文，如 /source/font/myFont.ttf
@@ -824,26 +846,26 @@ ejs</p>
 当一个字体虽然安装但不显示，可以尝试搜索其他的字体文件，可能该文件只适合于软件显示而不适合浏览器网页<br>
 所以更好的方式是通过这种在线配置的方法<a target="_blank" rel="noopener" href="https://blog.csdn.net/rsj1994/article/details/53037881#:~:text=%E5%9C%A8%E7%BD%91%E9%A1%B5%E4%B8%AD%EF%BC%8C%E6%88%91%E4%BB%AC%E5%8F%AF%E4%BB%A5%E7%94%A8CSS%E7%9A%84font-family%E5%B1%9E%E6%80%A7%E6%9D%A5%E5%AE%9A%E4%B9%89%E5%AD%97%E4%BD%93%EF%BC%8C%E7%84%B6%E8%80%8C%E5%AE%9A%E4%B9%89%E7%9A%84%E5%AD%97%E4%BD%93%E5%9C%A8%E7%94%A8%E6%88%B7%E7%9A%84%E7%94%B5%E8%84%91%E4%B8%8A%E8%83%BD%E5%90%A6%E6%AD%A3%E7%A1%AE%E5%91%88%E7%8E%B0%E5%88%99%E8%A6%81%E7%9C%8B%E7%94%A8%E6%88%B7%E7%9A%84%E7%94%B5%E8%84%91%E6%98%AF%E5%90%A6%E5%AE%89%E8%A3%85%E4%BA%86%E8%AF%A5%E5%AD%97%E4%BD%93%E3%80%82,%E6%88%91%E4%BB%AC%E7%BB%8F%E5%B8%B8%E8%83%BD%E7%9C%8B%E5%88%B0%E5%9B%BD%E5%A4%96%E7%9A%84%E4%B8%80%E4%BA%9B%E4%B8%AA%E4%BA%BA%E7%BD%91%E7%AB%99%E4%BD%BF%E7%94%A8%E4%BA%86%E9%9D%9E%E5%B8%B8%E6%BC%82%E4%BA%AE%E7%9A%84%E5%AD%97%E4%BD%93%EF%BC%8C%E8%80%8C%E8%BF%99%E4%BA%9B%E5%AD%97%E4%BD%93%E9%80%9A%E5%B8%B8%E5%9C%A8%E7%94%A8%E6%88%B7%E7%9A%84%E7%94%B5%E8%84%91%E4%B8%AD%E6%98%AF%E6%B2%A1%E6%9C%89%E5%AE%89%E8%A3%85%E7%9A%84%EF%BC%8C%E6%89%80%E4%BB%A5%E7%94%A8font-family%E5%B1%9E%E6%80%A7%E5%B0%B1%E6%97%A0%E6%B3%95%E5%AE%9E%E7%8E%B0%E4%BA%86%E3%80%82"># 通过css的@font-face属性，在网页上显示用户电脑没有的字体。</a>，<a target="_blank" rel="noopener" href="https://github.com/lxgw/LxgwWenKai/issues/24"># 如需网页上嵌入，请看这里</a>由于时间关系，没有深入研究。</p>
 </blockquote>
-<h4 id="272-修改全局字体大小"><a class="markdownIt-Anchor" href="#272-修改全局字体大小"></a> 2.7.2 修改全局字体大小</h4>
+<h4 id="2-7-2-修改全局字体大小">2.7.2 修改全局字体大小</h4>
 <p>在<code>matery.css</code>中修改<code>font-size</code>的值</p>
 <figure class="highlight css"><table><tbody><tr><td class="code"><pre><span class="line"><span class="selector-id">#articleContent</span> <span class="selector-tag">p</span> {</span><br><span class="line">&nbsp; &nbsp; <span class="attribute">margin</span>: <span class="number">2px</span> <span class="number">2px</span> <span class="number">10px</span>;</span><br><span class="line">&nbsp; &nbsp; <span class="attribute">font-size</span>: <span class="number">1.2rem</span>;</span><br><span class="line">&nbsp; &nbsp; <span class="attribute">line-height</span>: <span class="number">1.85rem</span>;</span><br><span class="line">}</span><br><span class="line"><span class="comment">/*无序列表*/</span></span><br><span class="line"><span class="selector-id">#articleContent</span> <span class="selector-tag">ol</span> <span class="selector-tag">li</span> {</span><br><span class="line">&nbsp; &nbsp; <span class="attribute">display</span>: list-item;</span><br><span class="line">&nbsp; &nbsp; <span class="attribute">line-height</span>: <span class="number">1.8rem</span>;</span><br><span class="line">&nbsp; &nbsp; <span class="attribute">font-size</span>: <span class="number">1.2rem</span>;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="28-自定义鼠标样式"><a class="markdownIt-Anchor" href="#28-自定义鼠标样式"></a> 2.8 自定义鼠标样式</h3>
+<h3 id="2-8-自定义鼠标样式">2.8 自定义鼠标样式</h3>
 <p>首先将鼠标样式下载到本地，推荐大家一个网站：<a target="_blank" rel="noopener" href="https://zhutix.com/ico/ori-cursors/">https://zhutix.com/ico/ori-cursors/</a><br>
 以我的为例，我将鼠标指针样式放在了主题文件夹下的medias目录下，然后打开<code>themes\matery\source\css</code>下的<strong>my.css</strong>文件，添加内容如下：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">*{</span><br><span class="line">    cursor: url("/medias/imgs/zhengchang.ico"),auto!important;</span><br><span class="line">}</span><br><span class="line">:active{</span><br><span class="line">    cursor: url("/medias/imgs/dianji.ico"),auto!important;</span><br><span class="line">}</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="29-页面特效效果增加"><a class="markdownIt-Anchor" href="#29-页面特效效果增加"></a> 2.9 页面特效效果增加</h3>
+<h3 id="2-9-页面特效效果增加">2.9 页面特效效果增加</h3>
 <p>个人认为效果还是动态彩带效果最好</p>
-<h4 id="291-添加背景动态彩带效果"><a class="markdownIt-Anchor" href="#291-添加背景动态彩带效果"></a> 2.9.1 添加背景动态彩带效果</h4>
+<h4 id="2-9-1-添加背景动态彩带效果">2.9.1 添加背景动态彩带效果</h4>
 <p>参考链接<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/69211731"># Hexo 博客美化合集（不断更新）</a>和<a target="_blank" rel="noopener" href="https://kaizynx.github.io/2020/03/19/Sakura_setting/"># Hexo-Sakura主题配置</a>，链接1提供的代码有误，与链接2提供的内容结合才可以实现该功能。<br>
 <img src="https://gitee.com/jgyong/blogimg/raw/master/img/202403241328890.png" alt="彩带效果"><br>
 实现方法：在 \themes\material-x\layout\layout.ejs 文件的body前面添加如下代码：</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;script src="https://cdn.jsdelivr.net/gh/wallleap/cdn@latest/js/piao.js" type="text/javascript"&gt;&lt;/script&gt;</span><br></pre></td></tr></tbody></table></figure>
 <p>还可以参考<a target="_blank" rel="noopener" href="https://iymark.com/articles/649.html"># js代码为你得网站加入动态彩色飘带</a>，将彩带文件更改为本地文件，此处未做尝试</p>
-<h4 id="292-樱花飘落"><a class="markdownIt-Anchor" href="#292-樱花飘落"></a> 2.9.2 樱花飘落</h4>
+<h4 id="2-9-2-樱花飘落">2.9.2 樱花飘落</h4>
 <p>此处作者博客中没有写相关代码，而且个人认为添加樱花效果反而显得页面很乱，这里没有记录</p>
-<h4 id="293-背景动态科技线条"><a class="markdownIt-Anchor" href="#293-背景动态科技线条"></a> 2.9.3 背景动态科技线条</h4>
+<h4 id="2-9-3-背景动态科技线条">2.9.3 背景动态科技线条</h4>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;!--动态线条背景--&gt;</span><br><span class="line">&lt;script type="text/javascript"</span><br><span class="line">color="122 103 238" opacity='0.7' zIndex="-2" count="200" src="//cdn.bootcss.com/canvas-nest.js/1.0.0/canvas-nest.min.js"&gt;</span><br><span class="line">&lt;/script&gt;</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="210-页面加载动画添加"><a class="markdownIt-Anchor" href="#210-页面加载动画添加"></a> 2.10 页面加载动画添加</h3>
+<h3 id="2-10-页面加载动画添加">2.10 页面加载动画添加</h3>
 <p>主要按照博客<a target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_43662760/article/details/122311217"># Matery主题自定义(六)页面加载动画</a>进行，建议访问原博客</p>
 <ol>
 <li>在 <code>themes&gt;hexo-theme-matery&gt;layout&gt;_widget</code> 下创建一个 loading.ejs 文件，将下面的代码 cv 进去 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;% if (theme.preloader.enable) { %&gt;</span><br><span class="line">  &lt;div id="loading-box"&gt;</span><br><span class="line">    &lt;div class="loading-left-bg"&gt;&lt;/div&gt;</span><br><span class="line">    &lt;div class="loading-right-bg"&gt;&lt;/div&gt;</span><br><span class="line">    &lt;div class="spinner-box"&gt;</span><br><span class="line">      &lt;div class="configure-border-1"&gt;</span><br><span class="line">        &lt;div class="configure-core"&gt;&lt;/div&gt;</span><br><span class="line">      &lt;/div&gt;</span><br><span class="line">      &lt;div class="configure-border-2"&gt;</span><br><span class="line">        &lt;div class="configure-core"&gt;&lt;/div&gt;</span><br><span class="line">      &lt;/div&gt;</span><br><span class="line">      &lt;div class="loading-word"&gt;加载中...&lt;/div&gt;</span><br><span class="line">    &lt;/div&gt;</span><br><span class="line">  &lt;/div&gt;</span><br><span class="line">  &lt;!-- 页面加载动画 --&gt;</span><br><span class="line">  &lt;script&gt;</span><br><span class="line">    $(document).ready(function () {</span><br><span class="line">      document.body.style.overflow = 'auto';</span><br><span class="line">      document.getElementById('loading-box').classList.add("loaded")</span><br><span class="line">    })</span><br><span class="line">  &lt;/script&gt;</span><br><span class="line">&lt;% } %&gt;</span><br></pre></td></tr></tbody></table></figure>
@@ -862,7 +884,7 @@ ejs</p>
 最后在主题配置文件中进行配置 _config.yml，true 是开启；false 是关闭</li>
 </ol>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line"># 是否开启页面加载动画</span><br><span class="line">preloader:</span><br><span class="line">  enable: true</span><br></pre></td></tr></tbody></table></figure>
-<h3 id="211-图片冒泡功能"><a class="markdownIt-Anchor" href="#211-图片冒泡功能"></a> 2.11 图片冒泡功能</h3>
+<h3 id="2-11-图片冒泡功能">2.11 图片冒泡功能</h3>
 <p>同样是参考同一作者的博客<a target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_43662760/article/details/122311008">图片冒泡功能</a></p>
 <ol>
 <li>创建 buble.js<br>
@@ -877,16 +899,16 @@ ejs</p>
 </ol>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">&lt;!-- 冒泡 --&gt;</span><br><span class="line">&lt;% if (theme.buble.enable) { %&gt;</span><br><span class="line">    &lt;script type="text/javascript"&gt;</span><br><span class="line">        // 只在桌面版网页启用特效</span><br><span class="line">        var windowWidth = $(window).width();</span><br><span class="line">        document.write(</span><br><span class="line">            '&lt;script type="text/javascript" src="&lt;%- theme.jsDelivr.url %&gt;&lt;%- url_for(theme.libs.js.buble) %&gt;"&gt;&lt;\/script&gt;'</span><br><span class="line">        );</span><br><span class="line">    &lt;/script&gt;</span><br><span class="line">&lt;% } %&gt;</span><br></pre></td></tr></tbody></table></figure>
 <p>banner 冒泡的效果就完成了</p>
-<h3 id="待优化功能"><a class="markdownIt-Anchor" href="#待优化功能"></a> 待优化功能</h3>
+<h3 id="待优化功能">待优化功能</h3>
 <ol>
 <li>夜间模式</li>
 <li>点击图片翻转</li>
 <li>通过在线配置字体的方式，使得未安装该字体的浏览器也能正常显示</li>
 </ol>
-<h2 id="3-博客优化"><a class="markdownIt-Anchor" href="#3-博客优化"></a> 3 博客优化</h2>
+<h2 id="3-博客优化">3 博客优化</h2>
 <p>此处并未进行修改，工作放在以后</p>
-<h3 id="31-gulp代码压缩"><a class="markdownIt-Anchor" href="#31-gulp代码压缩"></a> 3.1 gulp代码压缩</h3>
-<h4 id="hexo-neat"><a class="markdownIt-Anchor" href="#hexo-neat"></a> hexo-neat</h4>
+<h3 id="3-1-gulp代码压缩">3.1 gulp代码压缩</h3>
+<h4 id="hexo-neat">hexo-neat</h4>
 <p><a target="_blank" rel="noopener" href="https://adaning.github.io/posts/42790.html">源网站</a><br>
 使用<a target="_blank" rel="noopener" href="https://github.com/rozbo/hexo-neat">hexo-neat</a>更为简单, 美中不足的是这个插件有俩小bug:</p>
 <ul>
@@ -899,12 +921,12 @@ bash</li>
 <figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">cnpm install hexo-neat --save</span><br></pre></td></tr></tbody></table></figure>
 <p>然后在Hexo配置文件末尾加入(已针对matery的bug优化):</p>
 <figure class="highlight yaml"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">#hexo-neat 优化提速插件（去掉HTML、css、js的blank字符）</span></span><br><span class="line"><span class="attr">neat_enable:</span> <span class="literal">true</span></span><br><span class="line"><span class="attr">neat_html:</span></span><br><span class="line">  <span class="attr">enable:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">exclude:</span></span><br><span class="line">    <span class="bullet">-</span> <span class="string">'**/*.md'</span></span><br><span class="line"><span class="attr">neat_css:</span></span><br><span class="line">  <span class="attr">enable:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">exclude:</span></span><br><span class="line">    <span class="bullet">-</span> <span class="string">'**/*.min.css'</span></span><br><span class="line"><span class="attr">neat_js:</span></span><br><span class="line">  <span class="attr">enable:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">mangle:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">output:</span></span><br><span class="line">  <span class="attr">compress:</span></span><br><span class="line">  <span class="attr">exclude:</span></span><br><span class="line">    <span class="bullet">-</span> <span class="string">'**/*.min.js'</span></span><br><span class="line">    <span class="bullet">-</span> <span class="string">'**/**/instantpage.js'</span></span><br><span class="line">    <span class="bullet">-</span> <span class="string">'**/matery.js'</span></span><br></pre></td></tr></tbody></table></figure>
-<h3 id="32-cdn加速"><a class="markdownIt-Anchor" href="#32-cdn加速"></a> 3.2 CDN加速</h3>
-<h2 id="总结"><a class="markdownIt-Anchor" href="#总结"></a> 总结</h2>
+<h3 id="3-2-CDN加速">3.2 CDN加速</h3>
+<h2 id="总结">总结</h2>
 <p>此次主要依靠各位大佬的记录，优化博客界面，对于主题<code>matery</code>修改了一些样式，增加了一些功能。但对于前端页面的知识还是了解特别少，博客优化方面还有很多需要学习的地方，下面记录一下各位大佬的博客链接，方便以后优化页面，了解相关知识。再次感谢各位大佬的知识分享。<br>
 <a target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_43662760/category_11551976.html"># matery主题优化专栏</a><br>
 <a target="_blank" rel="noopener" href="https://blog.csdn.net/weixin_42429718/article/details/105723193?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522171118467516800227433663%2522%252C%2522scm%2522%253A%252220140713.130102334.pc%255Fblog.%2522%257D&amp;request_id=171118467516800227433663&amp;biz_id=0&amp;utm_medium=distribute.pc_search_result.none-task-blog-2~blog~first_rank_ecpm_v1~rank_v31_ecpm-1-105723193-null-null.nonecase&amp;utm_term=matery&amp;spm=1018.2226.3001.4450"># 【源码开放】Hexo+Github+Coding 博客butterfly 和 matery 主题 搭建完全教程【整理】</a></p>
-<h2 id="参考链接"><a class="markdownIt-Anchor" href="#参考链接"></a> 参考链接</h2>
+<h2 id="参考链接">参考链接</h2>
 <p><a target="_blank" rel="noopener" href="https://fenghen0918.github.io/2020/10/22/hexo/hexo-bo-ke-you-hua-pian-matery-yi/#toc-heading-1">魔改记录</a><br>
 <a target="_blank" rel="noopener" href="https://yafine66.gitee.io/posts/20200317173728-8c84.html">大佬原始文件</a><br>
 <a target="_blank" rel="noopener" href="https://blog.17lai.site/posts/84b4059a/#%E4%B8%8D%E8%92%9C%E5%AD%90-busuanzi-%E6%96%87%E7%AB%A0%E8%AE%A1%E6%95%B0%E5%87%BA%E9%94%99%E9%97%AE%E9%A2%98">基于Hexo的matery主题搭建博客常见问题篇6 | 夜法之书 (17lai.site)</a><br>
@@ -1714,7 +1736,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             

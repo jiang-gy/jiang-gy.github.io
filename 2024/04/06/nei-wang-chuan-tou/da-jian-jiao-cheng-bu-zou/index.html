@@ -142,6 +142,17 @@
   
   <li class="hide-on-med-and-down nav-item">
     
+    <a href="/reading/" class="waves-effect waves-light">
+      
+      <i class="fas fa-book-open" style="zoom: 0.6;"></i>
+      
+      <span>阅读</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
     <a href="/about" class="waves-effect waves-light">
       
       <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
@@ -242,6 +253,17 @@
                 </li>
               
             </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/reading/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-book-open"></i>
+			
+			阅读
+		</a>
           
         </li>
         
@@ -533,29 +555,29 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h2 id="一-什么是内网穿透"><a class="markdownIt-Anchor" href="#一-什么是内网穿透"></a> 一 什么是内网穿透</h2>
+                <h2 id="一-什么是内网穿透">一 什么是内网穿透</h2>
 <p>1内网穿透是我们在进行网络连接时的一种术语，也叫做NAT穿透，即在计算机是局域网内的时候，外网与内网的计算机的节点进行连接时所需要的连接通信，有时候就会出现内网穿透不支的情况。内网穿透的功能就是，当我们在端口映射时设置时，内网穿透起到了地址转换的功能，也就是把公网的地址进行翻译，转成为一种私有的地址，然后再采用路由的方式ADSL的宽带路由器，具有一个动态或者是固定的公网IP，最后ADSL直接在 交换机 上，这样所有的电脑都可以共享上网。内网穿透除了可以实现内网之间机器的网络通信功通之外，还可以解决UDP中出现的数据传输不稳定问题。</p>
 <p>简单说，就是A客户端要访问B客户端，通过一台服务器进行桥接，桥接有两种方式，一种是相互转发，另一个是告诉对方的地址，自己就当一个介绍人的角色。</p>
-<h2 id="二-使用场景有哪些"><a class="markdownIt-Anchor" href="#二-使用场景有哪些"></a> 二 使用场景有哪些</h2>
+<h2 id="二-使用场景有哪些">二 使用场景有哪些</h2>
 <p>首先我们参考一下本人自己画的图</p>
 <p><img src="https://gitee.com/jgyong/blogimg/raw/master/img/202403211044654.png" alt="Pasted image 20240319094327"><br>
 1.小明的电脑和张三家里的电脑分别处在两个不同的局域网内，如果小明想访问张三家电脑的资源，这时就需要运用到内网穿透。借助frp端口映射技术进行内网穿透<br>
 2.张三在家办公想用家里的电脑，访问公司的电脑资源，这时也可以借助frp工具进行内网穿透进行实现</p>
 <p>总结：在一个可以访问互联网的设备上，访问一个内网中的资源。</p>
-<h2 id="三-frp简介"><a class="markdownIt-Anchor" href="#三-frp简介"></a> 三 frp简介</h2>
+<h2 id="三-frp简介">三 frp简介</h2>
 <p>frp 是一个开源、简洁易用、高性能的内网穿透和反向代理软件，支持 tcp, udp, http, https等协议。<br>
 frp 是一个可用于内网穿透的高性能的反向代理应用，分为服务端frps和客户端frpc，支持 tcp, udp, http, https 协议。详情可浏览该项目的Github主页: <a target="_blank" rel="noopener" href="https://github.com/fatedier/frp/">https://github.com/fatedier/frp/</a></p>
-<h3 id="1-frp的作用"><a class="markdownIt-Anchor" href="#1-frp的作用"></a> 1 frp的作用</h3>
+<h3 id="1-frp的作用">1 frp的作用</h3>
 <p>利用处于内网或防火墙后的机器，对外网环境提供 http 或 https 服务。<br>
 对于 http, https 服务支持基于域名的虚拟主机，支持自定义域名绑定，使多个域名可以共用一个80端口。<br>
 利用处于内网或防火墙后的机器，对外网环境提供 tcp 和 udp 服务，例如在家里通过 ssh 访问处于公司内网环境内的主机。</p>
-<h3 id="2-frp工作原理"><a class="markdownIt-Anchor" href="#2-frp工作原理"></a> 2 frp工作原理</h3>
+<h3 id="2-frp工作原理">2 frp工作原理</h3>
 <p>1.服务端运行，监听一个主端口，等待客户端的连接；<br>
 2.客户端连接到服务端的主端口，同时告诉服务端要监听的端口和转发类型；<br>
 3.服务端fork新的进程监听客户端指定的端口；<br>
 4.外网用户连接到客户端指定的端口，服务端通过和客户端的连接将数据转发到客户端；<br>
 5.客户端进程再将数据转发到本地服务，从而实现内网对外暴露服务的能力。</p>
-<h3 id="3-实验环境的准备"><a class="markdownIt-Anchor" href="#3-实验环境的准备"></a> 3 实验环境的准备</h3>
+<h3 id="3-实验环境的准备">3 实验环境的准备</h3>
 <p>frp实验准备<br>
 1台vps：vps拥有公网地址(这里我用的阿里云vps)<br>
 2台linux/windows虚拟机<br>
@@ -568,7 +590,7 @@ Win7  192.168.0.213		(clint[内网机器])<br>
 vps   your-vps-ip			(server[公网机器])</p>
 <p>这里做实验做了两个内网机器供大家学习。两种方法。<br>
 如果需要访问内网的网页服务，可以购买的域名。</p>
-<h3 id="vps"><a class="markdownIt-Anchor" href="#vps"></a> vps</h3>
+<h3 id="vps">vps</h3>
 <p>如果是第一次买，推荐需要的朋友选择这两款其中一款(笔者买的是第二款相对多了1核)<br>
 这是新人专区的特惠(如果直接从阿里云产品里购买里比较贵)</p>
 <p><a target="_blank" rel="noopener" href="https://www.aliyun.com/activity/1111/index?spm=5176.21103406.J_6174043250.1.53321719sUISzv&amp;scm=20140722.M_1294.P_3426.MO_466-ID_5976783-CID_21937-ST_3606-V_1">https://www.aliyun.com/activity/1111/index?spm=5176.21103406.J_6174043250.1.53321719sUISzv&amp;scm=20140722.M_1294.P_3426.MO_466-ID_5976783-CID_21937-ST_3606-V_1</a></p>
@@ -708,7 +730,7 @@ frpc.exe</p>
 1<br>
 1.通过自定义域名访问部署于内网的 web 服务<br>
 修改 frps.ini 文件，设置 http 访问端口为 8060：</p>
-<h1 id="frpsini"><a class="markdownIt-Anchor" href="#frpsini"></a> frps.ini</h1>
+<h1>frps.ini</h1>
 <p>[common]<br>
 bind_port = 7000<br>
 dashboard_port = 7500<br>
@@ -720,7 +742,7 @@ vhost_https_port = 8090</p>
 <p>2.启动 frps；<br>
 ./frps -c ./frps.ini</p>
 <p>3.修改 frpc.ini 文件，假设 frps 所在的服务器的 IP 为 x.x.x.x，local_port 为本地机器上 web 服务对应的端口, 绑定自定义域名 <a target="_blank" rel="noopener" href="http://www.yourdomain.com">www.yourdomain.com</a>:</p>
-<h1 id="frpcini"><a class="markdownIt-Anchor" href="#frpcini"></a> frpc.ini</h1>
+<h1>frpc.ini</h1>
 <p>[common]<br>
 server_addr = your-vps-ip<br>
 server_port = 7000<br>
@@ -1540,7 +1562,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             

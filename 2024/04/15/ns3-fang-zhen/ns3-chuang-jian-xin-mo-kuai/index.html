@@ -142,6 +142,17 @@
   
   <li class="hide-on-med-and-down nav-item">
     
+    <a href="/reading/" class="waves-effect waves-light">
+      
+      <i class="fas fa-book-open" style="zoom: 0.6;"></i>
+      
+      <span>阅读</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
     <a href="/about" class="waves-effect waves-light">
       
       <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
@@ -242,6 +253,17 @@
                 </li>
               
             </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/reading/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-book-open"></i>
+			
+			阅读
+		</a>
           
         </li>
         
@@ -547,9 +569,9 @@
 <p>之后进入原根文件夹</p>
 <figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">./waf configure --enable-examples --enable-tests`</span><br><span class="line">./waf build</span><br></pre></td></tr></tbody></table></figure>
 <p>之后如果<code>model</code>文件夹内有<code>example</code>,如果程序没有任何问题，会在<code>build</code>文件夹中对应位置生成<code>.o</code>文件，如果没有生成，则说明<code>example</code>中对应文件存在错误。</p>
-<h2 id="开源模块代码"><a class="markdownIt-Anchor" href="#开源模块代码"></a> 开源模块代码</h2>
+<h2 id="开源模块代码">开源模块代码</h2>
 <p>一些作者可能并不会将自己开发的代码放入<code>src</code>文件夹，而是放入<code>contrib</code>文件夹，根据官方<a target="_blank" rel="noopener" href="https://www.nsnam.org/docs/release/3.8/doxygen/group__contrib.html"># Contrib</a>说明，contrib文件夹内文件并非属于主体部分，因此并没有直接的方式运行其中模块example的方式。</p>
-<h2 id="注意"><a class="markdownIt-Anchor" href="#注意"></a> 注意</h2>
+<h2 id="注意">注意</h2>
 <ol>
 <li><code>scratch</code>文件夹下每个文件夹均作为子项目，所以不能有空文件夹，即必须有 <code>main</code> 函数，每个文件夹下也不能有多个文件包含 <code>main</code> 函数。</li>
 </ol>
@@ -1358,7 +1380,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             

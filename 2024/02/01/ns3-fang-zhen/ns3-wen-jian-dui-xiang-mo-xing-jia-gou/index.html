@@ -142,6 +142,17 @@
   
   <li class="hide-on-med-and-down nav-item">
     
+    <a href="/reading/" class="waves-effect waves-light">
+      
+      <i class="fas fa-book-open" style="zoom: 0.6;"></i>
+      
+      <span>阅读</span>
+    </a>
+    
+  </li>
+  
+  <li class="hide-on-med-and-down nav-item">
+    
     <a href="/about" class="waves-effect waves-light">
       
       <i class="fas fa-user-circle" style="zoom: 0.6;"></i>
@@ -242,6 +253,17 @@
                 </li>
               
             </ul>
+          
+        </li>
+        
+        <li class="m-nav-item">
+	  
+		<a href="/reading/" class="waves-effect waves-light">
+			
+			    <i class="fa-fw fas fa-book-open"></i>
+			
+			阅读
+		</a>
           
         </li>
         
@@ -533,12 +555,12 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h1 id="ns3对象之间的关联"><a class="markdownIt-Anchor" href="#ns3对象之间的关联"></a> Ns3对象之间的关联</h1>
+                <h1>Ns3对象之间的关联</h1>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line">m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ()-&gt;<span class="built_in">GetId</span> ()</span><br></pre></td></tr></tbody></table></figure>
-<h2 id="网络层对象"><a class="markdownIt-Anchor" href="#网络层对象"></a> 网络层对象</h2>
+<h2 id="网络层对象">网络层对象</h2>
 <p>具体代码存在于<code>src/internet/model/ipv4-l3-protocol.h</code>中</p>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \brief Get an interface.</span></span><br><span class="line"><span class="comment"> * \param i interface index</span></span><br><span class="line"><span class="comment"> * \return IPv4 interface pointer</span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function">Ptr&lt;Ipv4Interface&gt; <span class="title">GetInterface</span> <span class="params">(<span class="type">uint32_t</span> i)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">uint32_t</span> <span class="title">GetNInterfaces</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span></span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForAddress</span> <span class="params">(Ipv4Address addr)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForPrefix</span> <span class="params">(Ipv4Address addr, Ipv4Mask mask)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForDevice</span> <span class="params">(Ptr&lt;<span class="type">const</span> NetDevice&gt; device)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">bool</span> <span class="title">IsDestinationAddress</span> <span class="params">(Ipv4Address address, <span class="type">uint32_t</span> iif)</span> <span class="type">const</span></span>;</span><br></pre></td></tr></tbody></table></figure>
-<h2 id="链路层对象"><a class="markdownIt-Anchor" href="#链路层对象"></a> 链路层对象</h2>
+<h2 id="链路层对象">链路层对象</h2>
 <p>主要文件位于<code>src/network/model/net-device.h</code></p>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \param index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">void</span> <span class="title">SetIfIndex</span> <span class="params">(<span class="type">const</span> <span class="type">uint32_t</span> index)</span> </span>= <span class="number">0</span>;</span><br><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \return index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">uint32_t</span> <span class="title">GetIfIndex</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span> </span>= <span class="number">0</span>;</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
 
@@ -1066,13 +1088,13 @@ new Valine({
             <div class="article-badge left-badge text-color">
                 <i class="fas fa-chevron-left"></i>&nbsp;上一篇</div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-chang-jian-wen-ti-chu-li/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3-dui-lie-mo-xing-jie-shao/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/7.jpg" class="responsive-img" alt="NS3常见问题处理">
+                        <img src="/medias/featureimages/4.jpg" class="responsive-img" alt="NS3队列模型介绍">
                         
-                        <span class="card-title">NS3常见问题处理</span>
+                        <span class="card-title">NS3队列模型介绍</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1111,19 +1133,19 @@ new Valine({
                 下一篇&nbsp;<i class="fas fa-chevron-right"></i>
             </div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-fang-zhen/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3-wang-luo-lu-you-mo-kuai/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/0.jpg" class="responsive-img" alt="NS3仿真">
+                        <img src="/medias/featureimages/7.jpg" class="responsive-img" alt="Ns3网络路由模块">
                         
-                        <span class="card-title">NS3仿真</span>
+                        <span class="card-title">Ns3网络路由模块</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
                     <div class="summary block-with-text">
                         
-                            Here's something encrypted, password is required to continue reading.
+                            
                         
                     </div>
                     <div class="publish-info">
@@ -1345,7 +1367,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             
