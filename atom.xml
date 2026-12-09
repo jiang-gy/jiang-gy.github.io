@@ -279,6 +279,34 @@
   </entry>
   
   <entry>
+    <title>Windows账户管理</title>
+    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
+    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</id>
+    <published>2024-09-04T02:13:38.266Z</published>
+    <updated>2024-05-06T02:49:34.535Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。&lt;/p&gt;
+&lt;h2 id=&quot;1-运行窗口方式&quot;&gt;1 运行窗口方式&lt;/h2&gt;
+&lt;p&gt;快捷方式：&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Win + R打开运行窗口&lt;/li&gt;
+&lt;li&gt;输入control</summary>
+        
+      
+    
+    
+    
+    
+    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
+    
+  </entry>
+  
+  <entry>
     <title>Windows蓝牙消失不见</title>
     <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-lan-ya-xiao-shi-bu-jian/"/>
     <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-lan-ya-xiao-shi-bu-jian/</id>
@@ -316,34 +344,6 @@
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;打开【开始菜单】-</summary>
-        
-      
-    
-    
-    
-    
-    <category term="Windows" scheme="https://jiang-gy.github.io/tags/Windows/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Windows账户管理</title>
-    <link href="https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
-    <id>https://jiang-gy.github.io/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</id>
-    <published>2024-09-04T02:13:38.266Z</published>
-    <updated>2024-05-06T02:49:34.535Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。&lt;/p&gt;
-&lt;h2 id=&quot;1-运行窗口方式&quot;&gt;1 运行窗口方式&lt;/h2&gt;
-&lt;p&gt;快捷方式：&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Win + R打开运行窗口&lt;/li&gt;
-&lt;li&gt;输入control</summary>
         
       
     

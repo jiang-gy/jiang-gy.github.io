@@ -203,6 +203,25 @@
     
     
     <entry>
+      <title>Windows账户管理</title>
+      <link href="/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
+      <url>/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</url>
+      
+        <content type="html"><![CDATA[<p>Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。</p><h2 id="1-运行窗口方式">1 运行窗口方式</h2><p>快捷方式：</p><ol><li>Win + R打开运行窗口</li><li>输入control userpasswords2</li><li>进入账户组相关配置，可以进行用户删除与权限修改<br><img src="/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/Windows%E8%B4%A6%E6%88%B7%E7%AE%A1%E7%90%86.png" alt="|450"></li></ol>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> Windows </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>Windows蓝牙消失不见</title>
       <link href="/2024/09/04/windows-xi-tong-xiang-guan/windows-lan-ya-xiao-shi-bu-jian/"/>
       <url>/2024/09/04/windows-xi-tong-xiang-guan/windows-lan-ya-xiao-shi-bu-jian/</url>
@@ -221,25 +240,6 @@
       <url>/2024/09/04/windows-xi-tong-xiang-guan/windows-mei-hua/</url>
       
         <content type="html"><![CDATA[<h2 id="1-调整鼠标颜色">1 调整鼠标颜色</h2><p><a href="https://support.hp.com/cn-zh/document/c00217076">原文链接</a></p><ol><li><p>打开【开始菜单】- 点击【设置】</p><p><img src="https://support.hp.com/wcc-assets/document/images/642/c06449920.png" alt=""></p></li><li><p>打开【轻松使用】标签</p><p><img src="https://support.hp.com/wcc-assets/document/images/515/c06449921.png" alt=""></p></li><li><p>选择【光标与指针】- 可以通过拖动滚动条来更改鼠标指针大小</p><p><img src="https://support.hp.com/wcc-assets/document/images/388/c06449922.png" alt=""></p></li><li><p>可以直接选择鼠标指针颜色，或者自定义颜色</p><p><img src="https://support.hp.com/wcc-assets/document/images/261/c06449923.png" alt=""></p></li><li><p>还可以更改输入框中光标的粗细，拖动滚动条即可</p><p><img src="https://support.hp.com/wcc-assets/document/images/134/c06449924.png" alt=""></p></li></ol>]]></content>
-      
-      
-      
-        <tags>
-            
-            <tag> Windows </tag>
-            
-        </tags>
-      
-    </entry>
-    
-    
-    
-    <entry>
-      <title>Windows账户管理</title>
-      <link href="/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/"/>
-      <url>/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/</url>
-      
-        <content type="html"><![CDATA[<p>Windows账户管理没有linux方便，为更好管理账户，百度了很多资料，此处做一下记录。</p><h2 id="1-运行窗口方式">1 运行窗口方式</h2><p>快捷方式：</p><ol><li>Win + R打开运行窗口</li><li>输入control userpasswords2</li><li>进入账户组相关配置，可以进行用户删除与权限修改<br><img src="/2024/09/04/windows-xi-tong-xiang-guan/windows-zhang-hu-guan-li/Windows%E8%B4%A6%E6%88%B7%E7%AE%A1%E7%90%86.png" alt="|450"></li></ol>]]></content>
       
       
       
@@ -432,9 +432,9 @@
       
         <tags>
             
-            <tag> 碎碎念 </tag>
-            
             <tag> 生活 </tag>
+            
+            <tag> 碎碎念 </tag>
             
         </tags>
       
@@ -630,9 +630,9 @@
       
         <tags>
             
-            <tag> 碎碎念 </tag>
-            
             <tag> 生活 </tag>
+            
+            <tag> 碎碎念 </tag>
             
         </tags>
       
@@ -719,49 +719,30 @@
     
     
     <entry>
-      <title>NS3中元信息</title>
-      <link href="/2024/02/01/ns3-fang-zhen/ns3-zhong-yuan-xin-xi/"/>
-      <url>/2024/02/01/ns3-fang-zhen/ns3-zhong-yuan-xin-xi/</url>
-      
-        <content type="html"><![CDATA[<p>元信息是关于Ns3中ObjectBase与其各种子类的辅助信息。每一个类有且仅有唯一一组元信息。元信息是实现对象聚合、属性与Trace变量配置的基础。例如对象聚合数据利用元信息的类名与父类TypeId查找对象。</p><p>元信息管理接口：TypeId类</p><p>TypeId是一个C++类，本文将其视为元信息管理接口</p>]]></content>
-      
-      
-      
-        <tags>
-            
-            <tag> 网络仿真 </tag>
-            
-        </tags>
-      
-    </entry>
-    
-    
-    
-    <entry>
-      <title>NS3中网络仿真</title>
-      <link href="/2024/02/01/ns3-fang-zhen/ns3-zhong-wang-luo-fang-zhen/"/>
-      <url>/2024/02/01/ns3-fang-zhen/ns3-zhong-wang-luo-fang-zhen/</url>
-      
-        <content type="html"><![CDATA[<h2 id="1-无线仿真">1 无线仿真</h2><p>以<code>wifi-ap.cc</code>为例</p><h3 id="1-前提知识">1. 前提知识</h3><ol><li>Packet::EnablePrinting ();</li></ol><pre><code> 在ns-3中，Packet::EnablePrinting()是一个用于启用或禁用数据包（Packet）的打印输出的方法。ns-3是一个用于网络仿真的开源工具，Packet::EnablePrinting()方法是其Packet类的成员函数之一。 当你启用打印时，数据包对象在调用适当的打印函数时会打印其内容。这对于调试和了解仿真中的数据流非常有用。 但需要注意的是，启用打印输出会产生额外的开销，因为在每个打印语句中都需要处理数据包的内容。因此，在生产环境中，应该谨慎使用打印功能，以避免影响仿真的性能。</code></pre><h2 id="2-有线仿真">2 有线仿真</h2>]]></content>
-      
-      
-      
-        <tags>
-            
-            <tag> 网络仿真 </tag>
-            
-        </tags>
-      
-    </entry>
-    
-    
-    
-    <entry>
       <title>NS3使用新的模块</title>
       <link href="/2024/02/01/ns3-fang-zhen/ns3-shi-yong-xin-de-mo-kuai/"/>
       <url>/2024/02/01/ns3-fang-zhen/ns3-shi-yong-xin-de-mo-kuai/</url>
       
         <content type="html"><![CDATA[<p><a href="https://blog.csdn.net/fwhdzh/article/details/106361397">NS3使用新的模块方法</a></p>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> 网络仿真 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>NS3中元信息</title>
+      <link href="/2024/02/01/ns3-fang-zhen/ns3-zhong-yuan-xin-xi/"/>
+      <url>/2024/02/01/ns3-fang-zhen/ns3-zhong-yuan-xin-xi/</url>
+      
+        <content type="html"><![CDATA[<p>元信息是关于Ns3中ObjectBase与其各种子类的辅助信息。每一个类有且仅有唯一一组元信息。元信息是实现对象聚合、属性与Trace变量配置的基础。例如对象聚合数据利用元信息的类名与父类TypeId查找对象。</p><p>元信息管理接口：TypeId类</p><p>TypeId是一个C++类，本文将其视为元信息管理接口</p>]]></content>
       
       
       
@@ -795,6 +776,25 @@
     
     
     <entry>
+      <title>NS3中网络仿真</title>
+      <link href="/2024/02/01/ns3-fang-zhen/ns3-zhong-wang-luo-fang-zhen/"/>
+      <url>/2024/02/01/ns3-fang-zhen/ns3-zhong-wang-luo-fang-zhen/</url>
+      
+        <content type="html"><![CDATA[<h2 id="1-无线仿真">1 无线仿真</h2><p>以<code>wifi-ap.cc</code>为例</p><h3 id="1-前提知识">1. 前提知识</h3><ol><li>Packet::EnablePrinting ();</li></ol><pre><code> 在ns-3中，Packet::EnablePrinting()是一个用于启用或禁用数据包（Packet）的打印输出的方法。ns-3是一个用于网络仿真的开源工具，Packet::EnablePrinting()方法是其Packet类的成员函数之一。 当你启用打印时，数据包对象在调用适当的打印函数时会打印其内容。这对于调试和了解仿真中的数据流非常有用。 但需要注意的是，启用打印输出会产生额外的开销，因为在每个打印语句中都需要处理数据包的内容。因此，在生产环境中，应该谨慎使用打印功能，以避免影响仿真的性能。</code></pre><h2 id="2-有线仿真">2 有线仿真</h2>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> 网络仿真 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>NS3学习资料汇总</title>
       <link href="/2024/02/01/ns3-fang-zhen/ns3-xue-xi-zi-liao-hui-zong/"/>
       <url>/2024/02/01/ns3-fang-zhen/ns3-xue-xi-zi-liao-hui-zong/</url>
@@ -814,30 +814,11 @@
     
     
     <entry>
-      <title>NS3常见问题处理</title>
-      <link href="/2024/02/01/ns3-fang-zhen/ns3-chang-jian-wen-ti-chu-li/"/>
-      <url>/2024/02/01/ns3-fang-zhen/ns3-chang-jian-wen-ti-chu-li/</url>
+      <title>Ns3Trace系统总结</title>
+      <link href="/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/"/>
+      <url>/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/</url>
       
-        <content type="html"><![CDATA[<h2 id="编译问题">编译问题</h2><h3 id="1-NS3编译错误">1 NS3编译错误</h3><figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">cc1plus: all warnings being treated as errors</span><br></pre></td></tr></tbody></table></figure><p>解决方法</p><figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">CXXFLAGS=<span class="string">"-Wno-error"</span> ./waf configure  <span class="comment">#注意等号前后没有空格，进行该配置之后再进行编译 即可忽略警告</span></span><br></pre></td></tr></tbody></table></figure><h3 id="NS3问题-waf-configure时出现问题">NS3问题 <code>waf configure</code>时出现问题</h3><figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">  File "/home/xd/jgy/ns-allinone-3.28.1/ns-3.28.1/.waf3-1.8.19-b1fc8f7baef51bd2db4c2971909a568d/waflib/Node.py", line 312, in ant_iter</span><br><span class="line">    raise StopIteration</span><br><span class="line">StopIteration</span><br><span class="line"></span><br><span class="line">The above exception was the direct cause of the following exception:</span><br><span class="line"></span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">  File "/home/xd/jgy/ns-allinone-3.28.1/ns-3.28.1/.waf3-1.8.19-b1fc8f7baef51bd2db4c2971909a568d/waflib/Scripting.py", line 110, in waf_entry_point</span><br></pre></td></tr></tbody></table></figure><p>执行前加入 <code>sudo</code>问题解决</p>]]></content>
-      
-      
-      
-        <tags>
-            
-            <tag> 网络仿真 </tag>
-            
-        </tags>
-      
-    </entry>
-    
-    
-    
-    <entry>
-      <title>Ns3文件对象模型架构</title>
-      <link href="/2024/02/01/ns3-fang-zhen/ns3-wen-jian-dui-xiang-mo-xing-jia-gou/"/>
-      <url>/2024/02/01/ns3-fang-zhen/ns3-wen-jian-dui-xiang-mo-xing-jia-gou/</url>
-      
-        <content type="html"><![CDATA[<h1>Ns3对象之间的关联</h1><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line">m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ()-&gt;<span class="built_in">GetId</span> ()</span><br></pre></td></tr></tbody></table></figure><h2 id="网络层对象">网络层对象</h2><p>具体代码存在于<code>src/internet/model/ipv4-l3-protocol.h</code>中</p><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \brief Get an interface.</span></span><br><span class="line"><span class="comment"> * \param i interface index</span></span><br><span class="line"><span class="comment"> * \return IPv4 interface pointer</span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function">Ptr&lt;Ipv4Interface&gt; <span class="title">GetInterface</span> <span class="params">(<span class="type">uint32_t</span> i)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">uint32_t</span> <span class="title">GetNInterfaces</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span></span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForAddress</span> <span class="params">(Ipv4Address addr)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForPrefix</span> <span class="params">(Ipv4Address addr, Ipv4Mask mask)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForDevice</span> <span class="params">(Ptr&lt;<span class="type">const</span> NetDevice&gt; device)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">bool</span> <span class="title">IsDestinationAddress</span> <span class="params">(Ipv4Address address, <span class="type">uint32_t</span> iif)</span> <span class="type">const</span></span>;</span><br></pre></td></tr></tbody></table></figure><h2 id="链路层对象">链路层对象</h2><p>主要文件位于<code>src/network/model/net-device.h</code></p><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \param index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">void</span> <span class="title">SetIfIndex</span> <span class="params">(<span class="type">const</span> <span class="type">uint32_t</span> index)</span> </span>= <span class="number">0</span>;</span><br><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \return index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">uint32_t</span> <span class="title">GetIfIndex</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span> </span>= <span class="number">0</span>;</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>]]></content>
+        <content type="html"><![CDATA[<h1>Ns3 Trace系统</h1><h2 id="Trace变量配置">Trace变量配置</h2><p>​由于Ns3初始化并没有提供Trace变量的初始值，创建变量时无法根据配置好的函数指针初始化Trace变量，因此只能在已存在的C++对象上配置Trace变量。</p><p>​在对象未创建、未分配内存时，Trace变量是无法配置的，即使配置相关属性，也不能成功使用。因此，Trace变量的配置操作必须放在网络拓扑用户应用建立完成之后，但必须放在<code>Simulation::Run()</code>之前。为保证每次成功配置并成功运行，十分建议养成在<strong>程序末尾配置Trace + 开启仿真运行的习惯</strong>。</p><h3 id="1-ipv4-l3-protocol发送数据包">1. ipv4-l3-protocol发送数据包</h3><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">//src/internet/model/ipv4-l3-protocol.cc</span></span><br><span class="line"><span class="function">TypeId </span></span><br><span class="line"><span class="function"><span class="title">Ipv4L3Protocol::GetTypeId</span> <span class="params">(<span class="type">void</span>)</span></span></span><br><span class="line"><span class="function"></span>{</span><br><span class="line">    ...</span><br><span class="line">.<span class="built_in">AddTraceSource</span> (<span class="string">"TxTrace"</span>,</span><br><span class="line">                     <span class="string">"Send ipv4 packet to outgoing interface."</span>,</span><br><span class="line">                     <span class="built_in">MakeTraceSourceAccessor</span> (&amp;Ipv4L3Protocol::m_adTrace),</span><br><span class="line">                     <span class="string">"ns3::Ipv4L3Protocol::AdressCallback"</span>)</span><br><span class="line">    ...</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span></span></span><br><span class="line"><span class="function"><span class="title">Ipv4L3Protocol::CallTxTrace</span> <span class="params">(<span class="type">const</span> Ipv4Header &amp; ipHeader, Ptr&lt;Packet&gt; packet,</span></span></span><br><span class="line"><span class="params"><span class="function">                                    Ptr&lt;Ipv4&gt; ipv4, <span class="type">uint32_t</span> interface)</span></span></span><br><span class="line"><span class="function"></span>{</span><br><span class="line">  Ptr&lt;Packet&gt; packetCopy = packet-&gt;<span class="built_in">Copy</span> ();</span><br><span class="line">  packetCopy-&gt;<span class="built_in">AddHeader</span> (ipHeader);</span><br><span class="line">  <span class="built_in">m_txTrace</span> (packetCopy, ipv4, interface);</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="comment">//src/internet/model/ipv4-l3-protocol.h</span></span><br><span class="line">...</span><br><span class="line">  <span class="comment">// The following two traces pass a packet with an IP header</span></span><br><span class="line">  <span class="comment">/// Trace of transmitted packets</span></span><br><span class="line">  <span class="comment">/// \deprecated The non-const \c Ptr&lt;Ipv4&gt; argument is deprecated</span></span><br><span class="line">  <span class="comment">/// and will be changed to \c Ptr&lt;const Ipv4&gt; in a future release.</span></span><br><span class="line">  TracedCallback&lt;Ptr&lt;<span class="type">const</span> Packet&gt;, Ptr&lt;Ipv4&gt;,  <span class="type">uint32_t</span>&gt; m_txTrace;</span><br><span class="line">...</span><br></pre></td></tr></tbody></table></figure>]]></content>
       
       
       
@@ -871,11 +852,11 @@
     
     
     <entry>
-      <title>Ns3网络路由模块</title>
-      <link href="/2024/02/01/ns3-fang-zhen/ns3-wang-luo-lu-you-mo-kuai/"/>
-      <url>/2024/02/01/ns3-fang-zhen/ns3-wang-luo-lu-you-mo-kuai/</url>
+      <title>Ns3文件对象模型架构</title>
+      <link href="/2024/02/01/ns3-fang-zhen/ns3-wen-jian-dui-xiang-mo-xing-jia-gou/"/>
+      <url>/2024/02/01/ns3-fang-zhen/ns3-wen-jian-dui-xiang-mo-xing-jia-gou/</url>
       
-        <content type="html"><![CDATA[<figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line">Ptr&lt;Node&gt; node = m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ();  <span class="comment">//获取相应的结点模型</span></span><br><span class="line">Ptr&lt;TrafficControlLayer&gt; tc = node-&gt;<span class="built_in">GetObject</span>&lt;TrafficControlLayer&gt; ();  <span class="comment">//通过结点，获取相应的TC层</span></span><br><span class="line">Ipv4RoutingTableEntry* route = allRoutes.<span class="built_in">at</span> (i);   </span><br><span class="line"><span class="type">uint32_t</span> interfaceIdx = route-&gt;<span class="built_in">GetInterface</span> ();  <span class="comment">//获取队列端口号</span></span><br><span class="line"><span class="comment">// cout&lt;&lt;"ID "&lt;&lt;m_ipv4-&gt;GetObject&lt;Node&gt; ()-&gt;GetId ()&lt;&lt;"  interfaces "&lt;&lt;interfaceIdx&lt;&lt;endl;</span></span><br><span class="line">Ptr&lt;NetDevice&gt; device = m_ipv4-&gt;<span class="built_in">GetNetDevice</span>(interfaceIdx);  <span class="comment">//获得对应的网络设备</span></span><br><span class="line">Ptr&lt;QueueDisc&gt; root = tc -&gt; <span class="built_in">GetRootQueueDiscOnDevice</span>(device);  <span class="comment">//获得相应网络设备对应的队列</span></span><br><span class="line"><span class="type">uint32_t</span> rootBytes = root-&gt;<span class="built_in">GetNBytes</span>();  <span class="comment">//获得队列中包含的字节量信息</span></span><br><span class="line">cout&lt;&lt;<span class="string">"ID "</span>&lt;&lt;m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ()-&gt;<span class="built_in">GetId</span> ()&lt;&lt;<span class="string">"  interfaces "</span>&lt;&lt;interfaceIdx&lt;&lt;<span class="string">" Bytes "</span>&lt;&lt;rootBytes&lt;&lt;endl;</span><br></pre></td></tr></tbody></table></figure>]]></content>
+        <content type="html"><![CDATA[<h1>Ns3对象之间的关联</h1><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line">m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ()-&gt;<span class="built_in">GetId</span> ()</span><br></pre></td></tr></tbody></table></figure><h2 id="网络层对象">网络层对象</h2><p>具体代码存在于<code>src/internet/model/ipv4-l3-protocol.h</code>中</p><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \brief Get an interface.</span></span><br><span class="line"><span class="comment"> * \param i interface index</span></span><br><span class="line"><span class="comment"> * \return IPv4 interface pointer</span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function">Ptr&lt;Ipv4Interface&gt; <span class="title">GetInterface</span> <span class="params">(<span class="type">uint32_t</span> i)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">uint32_t</span> <span class="title">GetNInterfaces</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span></span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForAddress</span> <span class="params">(Ipv4Address addr)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForPrefix</span> <span class="params">(Ipv4Address addr, Ipv4Mask mask)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForDevice</span> <span class="params">(Ptr&lt;<span class="type">const</span> NetDevice&gt; device)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">bool</span> <span class="title">IsDestinationAddress</span> <span class="params">(Ipv4Address address, <span class="type">uint32_t</span> iif)</span> <span class="type">const</span></span>;</span><br></pre></td></tr></tbody></table></figure><h2 id="链路层对象">链路层对象</h2><p>主要文件位于<code>src/network/model/net-device.h</code></p><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \param index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">void</span> <span class="title">SetIfIndex</span> <span class="params">(<span class="type">const</span> <span class="type">uint32_t</span> index)</span> </span>= <span class="number">0</span>;</span><br><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \return index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">uint32_t</span> <span class="title">GetIfIndex</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span> </span>= <span class="number">0</span>;</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>]]></content>
       
       
       
@@ -890,11 +871,30 @@
     
     
     <entry>
-      <title>Ns3Trace系统总结</title>
-      <link href="/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/"/>
-      <url>/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/</url>
+      <title>NS3常见问题处理</title>
+      <link href="/2024/02/01/ns3-fang-zhen/ns3-chang-jian-wen-ti-chu-li/"/>
+      <url>/2024/02/01/ns3-fang-zhen/ns3-chang-jian-wen-ti-chu-li/</url>
       
-        <content type="html"><![CDATA[<h1>Ns3 Trace系统</h1><h2 id="Trace变量配置">Trace变量配置</h2><p>​由于Ns3初始化并没有提供Trace变量的初始值，创建变量时无法根据配置好的函数指针初始化Trace变量，因此只能在已存在的C++对象上配置Trace变量。</p><p>​在对象未创建、未分配内存时，Trace变量是无法配置的，即使配置相关属性，也不能成功使用。因此，Trace变量的配置操作必须放在网络拓扑用户应用建立完成之后，但必须放在<code>Simulation::Run()</code>之前。为保证每次成功配置并成功运行，十分建议养成在<strong>程序末尾配置Trace + 开启仿真运行的习惯</strong>。</p><h3 id="1-ipv4-l3-protocol发送数据包">1. ipv4-l3-protocol发送数据包</h3><figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">//src/internet/model/ipv4-l3-protocol.cc</span></span><br><span class="line"><span class="function">TypeId </span></span><br><span class="line"><span class="function"><span class="title">Ipv4L3Protocol::GetTypeId</span> <span class="params">(<span class="type">void</span>)</span></span></span><br><span class="line"><span class="function"></span>{</span><br><span class="line">    ...</span><br><span class="line">.<span class="built_in">AddTraceSource</span> (<span class="string">"TxTrace"</span>,</span><br><span class="line">                     <span class="string">"Send ipv4 packet to outgoing interface."</span>,</span><br><span class="line">                     <span class="built_in">MakeTraceSourceAccessor</span> (&amp;Ipv4L3Protocol::m_adTrace),</span><br><span class="line">                     <span class="string">"ns3::Ipv4L3Protocol::AdressCallback"</span>)</span><br><span class="line">    ...</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span></span></span><br><span class="line"><span class="function"><span class="title">Ipv4L3Protocol::CallTxTrace</span> <span class="params">(<span class="type">const</span> Ipv4Header &amp; ipHeader, Ptr&lt;Packet&gt; packet,</span></span></span><br><span class="line"><span class="params"><span class="function">                                    Ptr&lt;Ipv4&gt; ipv4, <span class="type">uint32_t</span> interface)</span></span></span><br><span class="line"><span class="function"></span>{</span><br><span class="line">  Ptr&lt;Packet&gt; packetCopy = packet-&gt;<span class="built_in">Copy</span> ();</span><br><span class="line">  packetCopy-&gt;<span class="built_in">AddHeader</span> (ipHeader);</span><br><span class="line">  <span class="built_in">m_txTrace</span> (packetCopy, ipv4, interface);</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="comment">//src/internet/model/ipv4-l3-protocol.h</span></span><br><span class="line">...</span><br><span class="line">  <span class="comment">// The following two traces pass a packet with an IP header</span></span><br><span class="line">  <span class="comment">/// Trace of transmitted packets</span></span><br><span class="line">  <span class="comment">/// \deprecated The non-const \c Ptr&lt;Ipv4&gt; argument is deprecated</span></span><br><span class="line">  <span class="comment">/// and will be changed to \c Ptr&lt;const Ipv4&gt; in a future release.</span></span><br><span class="line">  TracedCallback&lt;Ptr&lt;<span class="type">const</span> Packet&gt;, Ptr&lt;Ipv4&gt;,  <span class="type">uint32_t</span>&gt; m_txTrace;</span><br><span class="line">...</span><br></pre></td></tr></tbody></table></figure>]]></content>
+        <content type="html"><![CDATA[<h2 id="编译问题">编译问题</h2><h3 id="1-NS3编译错误">1 NS3编译错误</h3><figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">cc1plus: all warnings being treated as errors</span><br></pre></td></tr></tbody></table></figure><p>解决方法</p><figure class="highlight bash"><table><tbody><tr><td class="code"><pre><span class="line">CXXFLAGS=<span class="string">"-Wno-error"</span> ./waf configure  <span class="comment">#注意等号前后没有空格，进行该配置之后再进行编译 即可忽略警告</span></span><br></pre></td></tr></tbody></table></figure><h3 id="NS3问题-waf-configure时出现问题">NS3问题 <code>waf configure</code>时出现问题</h3><figure class="highlight plaintext"><table><tbody><tr><td class="code"><pre><span class="line">  File "/home/xd/jgy/ns-allinone-3.28.1/ns-3.28.1/.waf3-1.8.19-b1fc8f7baef51bd2db4c2971909a568d/waflib/Node.py", line 312, in ant_iter</span><br><span class="line">    raise StopIteration</span><br><span class="line">StopIteration</span><br><span class="line"></span><br><span class="line">The above exception was the direct cause of the following exception:</span><br><span class="line"></span><br><span class="line">Traceback (most recent call last):</span><br><span class="line">  File "/home/xd/jgy/ns-allinone-3.28.1/ns-3.28.1/.waf3-1.8.19-b1fc8f7baef51bd2db4c2971909a568d/waflib/Scripting.py", line 110, in waf_entry_point</span><br></pre></td></tr></tbody></table></figure><p>执行前加入 <code>sudo</code>问题解决</p>]]></content>
+      
+      
+      
+        <tags>
+            
+            <tag> 网络仿真 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>Ns3网络路由模块</title>
+      <link href="/2024/02/01/ns3-fang-zhen/ns3-wang-luo-lu-you-mo-kuai/"/>
+      <url>/2024/02/01/ns3-fang-zhen/ns3-wang-luo-lu-you-mo-kuai/</url>
+      
+        <content type="html"><![CDATA[<figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line">Ptr&lt;Node&gt; node = m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ();  <span class="comment">//获取相应的结点模型</span></span><br><span class="line">Ptr&lt;TrafficControlLayer&gt; tc = node-&gt;<span class="built_in">GetObject</span>&lt;TrafficControlLayer&gt; ();  <span class="comment">//通过结点，获取相应的TC层</span></span><br><span class="line">Ipv4RoutingTableEntry* route = allRoutes.<span class="built_in">at</span> (i);   </span><br><span class="line"><span class="type">uint32_t</span> interfaceIdx = route-&gt;<span class="built_in">GetInterface</span> ();  <span class="comment">//获取队列端口号</span></span><br><span class="line"><span class="comment">// cout&lt;&lt;"ID "&lt;&lt;m_ipv4-&gt;GetObject&lt;Node&gt; ()-&gt;GetId ()&lt;&lt;"  interfaces "&lt;&lt;interfaceIdx&lt;&lt;endl;</span></span><br><span class="line">Ptr&lt;NetDevice&gt; device = m_ipv4-&gt;<span class="built_in">GetNetDevice</span>(interfaceIdx);  <span class="comment">//获得对应的网络设备</span></span><br><span class="line">Ptr&lt;QueueDisc&gt; root = tc -&gt; <span class="built_in">GetRootQueueDiscOnDevice</span>(device);  <span class="comment">//获得相应网络设备对应的队列</span></span><br><span class="line"><span class="type">uint32_t</span> rootBytes = root-&gt;<span class="built_in">GetNBytes</span>();  <span class="comment">//获得队列中包含的字节量信息</span></span><br><span class="line">cout&lt;&lt;<span class="string">"ID "</span>&lt;&lt;m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ()-&gt;<span class="built_in">GetId</span> ()&lt;&lt;<span class="string">"  interfaces "</span>&lt;&lt;interfaceIdx&lt;&lt;<span class="string">" Bytes "</span>&lt;&lt;rootBytes&lt;&lt;endl;</span><br></pre></td></tr></tbody></table></figure>]]></content>
       
       
       
