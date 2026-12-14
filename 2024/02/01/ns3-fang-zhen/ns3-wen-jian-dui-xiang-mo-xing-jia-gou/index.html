@@ -37,9 +37,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
-<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1"><link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
-
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1">
 <style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
+<link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
 </head>
 
 
@@ -555,12 +555,12 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h1 id="ns3对象之间的关联"><a class="markdownIt-Anchor" href="#ns3对象之间的关联"></a> Ns3对象之间的关联</h1>
+                <h1>Ns3对象之间的关联</h1>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line">m_ipv4-&gt;<span class="built_in">GetObject</span>&lt;Node&gt; ()-&gt;<span class="built_in">GetId</span> ()</span><br></pre></td></tr></tbody></table></figure>
-<h2 id="网络层对象"><a class="markdownIt-Anchor" href="#网络层对象"></a> 网络层对象</h2>
+<h2 id="网络层对象">网络层对象</h2>
 <p>具体代码存在于<code>src/internet/model/ipv4-l3-protocol.h</code>中</p>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \brief Get an interface.</span></span><br><span class="line"><span class="comment"> * \param i interface index</span></span><br><span class="line"><span class="comment"> * \return IPv4 interface pointer</span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function">Ptr&lt;Ipv4Interface&gt; <span class="title">GetInterface</span> <span class="params">(<span class="type">uint32_t</span> i)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">uint32_t</span> <span class="title">GetNInterfaces</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span></span>;</span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForAddress</span> <span class="params">(Ipv4Address addr)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForPrefix</span> <span class="params">(Ipv4Address addr, Ipv4Mask mask)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">int32_t</span> <span class="title">GetInterfaceForDevice</span> <span class="params">(Ptr&lt;<span class="type">const</span> NetDevice&gt; device)</span> <span class="type">const</span></span>;</span><br><span class="line"><span class="function"><span class="type">bool</span> <span class="title">IsDestinationAddress</span> <span class="params">(Ipv4Address address, <span class="type">uint32_t</span> iif)</span> <span class="type">const</span></span>;</span><br></pre></td></tr></tbody></table></figure>
-<h2 id="链路层对象"><a class="markdownIt-Anchor" href="#链路层对象"></a> 链路层对象</h2>
+<h2 id="链路层对象">链路层对象</h2>
 <p>主要文件位于<code>src/network/model/net-device.h</code></p>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \param index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">void</span> <span class="title">SetIfIndex</span> <span class="params">(<span class="type">const</span> <span class="type">uint32_t</span> index)</span> </span>= <span class="number">0</span>;</span><br><span class="line"><span class="comment">/**</span></span><br><span class="line"><span class="comment"> * \return index ifIndex of the device </span></span><br><span class="line"><span class="comment"> */</span></span><br><span class="line"><span class="function"><span class="keyword">virtual</span> <span class="type">uint32_t</span> <span class="title">GetIfIndex</span> <span class="params">(<span class="type">void</span>)</span> <span class="type">const</span> </span>= <span class="number">0</span>;</span><br><span class="line"></span><br></pre></td></tr></tbody></table></figure>
 
@@ -1088,13 +1088,13 @@ new Valine({
             <div class="article-badge left-badge text-color">
                 <i class="fas fa-chevron-left"></i>&nbsp;上一篇</div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3-dui-lie-mo-xing-jie-shao/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/1.jpg" class="responsive-img" alt="Ns3Trace系统总结">
+                        <img src="/medias/featureimages/4.jpg" class="responsive-img" alt="NS3队列模型介绍">
                         
-                        <span class="card-title">Ns3Trace系统总结</span>
+                        <span class="card-title">NS3队列模型介绍</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1133,13 +1133,13 @@ new Valine({
                 下一篇&nbsp;<i class="fas fa-chevron-right"></i>
             </div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-chang-jian-wen-ti-chu-li/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3trace-xi-tong-zong-jie/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/7.jpg" class="responsive-img" alt="NS3常见问题处理">
+                        <img src="/medias/featureimages/1.jpg" class="responsive-img" alt="Ns3Trace系统总结">
                         
-                        <span class="card-title">NS3常见问题处理</span>
+                        <span class="card-title">Ns3Trace系统总结</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1367,7 +1367,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             

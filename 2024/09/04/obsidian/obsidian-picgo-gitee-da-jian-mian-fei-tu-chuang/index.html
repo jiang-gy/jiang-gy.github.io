@@ -37,9 +37,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
-<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1"><link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
-
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1">
 <style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
+<link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
 </head>
 
 
@@ -553,7 +553,7 @@
             <div id="articleContent">
                 <p>之前使用PicGo+Gitee配合Typora，后来因为换电脑+Typora管理笔记不方便，换到Obsidian笔记，此处记录重新搭建图床的坑与经验。<br>
 主要参考<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/427353062"># picGo+gitee搭建Obsidian图床，实现高效写作！</a></p>
-<h2 id="1-下载安装picgo"><a class="markdownIt-Anchor" href="#1-下载安装picgo"></a> 1 下载安装PicGo</h2>
+<h2 id="1-下载安装PicGo">1 下载安装PicGo</h2>
 <p>下载链接<a href="https://link.zhihu.com/?target=https%3A//molunerfinn.com/PicGo/">https://molunerfinn.com/PicGo/</a></p>
 <ol>
 <li>gitee设置<br>
@@ -562,7 +562,7 @@
 <img src="https://gitee.com/jgyong/blogimg/raw/master/img/20240321093719.png" alt="image.png"><br>
 安装插件时，电脑如果没有安装Node.js会安装不上，因此需要安装Node.js</li>
 </ol>
-<h2 id="2-nodejs-下载与安装"><a class="markdownIt-Anchor" href="#2-nodejs-下载与安装"></a> 2 Node.js 下载与安装</h2>
+<h2 id="2-Node-js-下载与安装">2 Node.js 下载与安装</h2>
 <p>此处详细步骤可以参考<a target="_blank" rel="noopener" href="https://blog.csdn.net/zimeng303/article/details/112167688">Node.js 下载与安装</a></p>
 <ol>
 <li>
@@ -583,9 +583,9 @@
 配置环境的作用如下：若不进行环境变量配置，那么在使用命令安装 node.js全局模块 （如：npm install -g vue）时，会默认安装到C盘的路径 (C:\Users\hua\AppData\Roaming\npm) 中，此处为方便，没有配置环境，详细配置环境的步骤可以参考上文链接。</p>
 </li>
 </ol>
-<h2 id="3-配置插件"><a class="markdownIt-Anchor" href="#3-配置插件"></a> 3 配置插件</h2>
+<h2 id="3-配置插件">3 配置插件</h2>
 <p>然后到<a href="https://link.zhihu.com/?target=https%3A//gitee.com/">gitee</a>新建一个仓库用来做我们的图床</p>
-<p><img src="https://pic1.zhimg.com/80/v2-75f73b3c61eccc848c09c509ef51c6b8_720w.webp" alt=""></p>
+<p><img src="https://pic1.zhimg.com/80/v2-75f73b3c61eccc848c09c509ef51c6b8_720w.webp" alt></p>
 <p>新建仓库的要点如下：</p>
 <ol>
 <li><strong>输入一个仓库名称</strong></li>
@@ -593,64 +593,64 @@
 <li><strong>勾选使用Readme文件初始化这个仓库****起一个仓库的名字，按照下面的流程来创建，记得要公开</strong></li>
 </ol>
 <p>**</p>
-<p><img src="https://pic4.zhimg.com/80/v2-79d759f28a769709c478f2fc7ca4b59f_720w.webp" alt=""></p>
+<p><img src="https://pic4.zhimg.com/80/v2-79d759f28a769709c478f2fc7ca4b59f_720w.webp" alt></p>
 <p>创建私人令牌</p>
 <p>点击头像进入设置然后点击私人令牌然后点击生成新令牌</p>
-<p><img src="https://pic4.zhimg.com/80/v2-d4991c62c5e5733ed8d71ac0e214c687_720w.webp" alt=""></p>
-<p><img src="https://pic4.zhimg.com/80/v2-72dc3cbb5136d7c49b691ace8d94444b_720w.webp" alt=""></p>
-<p><img src="https://pic3.zhimg.com/80/v2-18f2eecd4f6c9c4091f5634dc041ca16_720w.webp" alt=""></p>
+<p><img src="https://pic4.zhimg.com/80/v2-d4991c62c5e5733ed8d71ac0e214c687_720w.webp" alt></p>
+<p><img src="https://pic4.zhimg.com/80/v2-72dc3cbb5136d7c49b691ace8d94444b_720w.webp" alt></p>
+<p><img src="https://pic3.zhimg.com/80/v2-18f2eecd4f6c9c4091f5634dc041ca16_720w.webp" alt></p>
 <p>输入你的gitee登录密码</p>
-<p><img src="https://pic4.zhimg.com/80/v2-0a99d1f96cf97761ec0049ffb3d767a3_720w.webp" alt=""></p>
-<p><img src="https://pic3.zhimg.com/80/v2-cd0242aaf5099ecd6371decfa6cc687a_720w.webp" alt=""></p>
+<p><img src="https://pic4.zhimg.com/80/v2-0a99d1f96cf97761ec0049ffb3d767a3_720w.webp" alt></p>
+<p><img src="https://pic3.zhimg.com/80/v2-cd0242aaf5099ecd6371decfa6cc687a_720w.webp" alt></p>
 <p>进入picgo后点击图床设置点击gitee，然后在repo中填入之前我们创建的用户名/仓库名，这里的用户名要与你的个人空间地址一致，例如我的个人空间地址是jgyong，所以我这里就填写jgyong，path处可以填img</p>
-<p><img src="https://pic4.zhimg.com/80/v2-d43f961421502cd473ea24dbfef8452b_720w.webp" alt=""></p>
+<p><img src="https://pic4.zhimg.com/80/v2-d43f961421502cd473ea24dbfef8452b_720w.webp" alt></p>
 <p>branch一般默认是master，token就写我们的私人令牌，path可以不写只要repo和token写了就行了</p>
 <p><img src="https://gitee.com/jgyong/blogimg/raw/master/img/20240321094830.png" alt="image.png"></p>
 <p>点击设置server并设置监听端口为36677，不然Obsidian会上传失败，此处为默认设置，一般自动会设置好。</p>
-<p><img src="https://pic1.zhimg.com/80/v2-eb954f27e00cf3beba9e41b66335118c_720w.webp" alt=""></p>
-<p><img src="https://pic2.zhimg.com/80/v2-3888a858dfe83c0c28a032d23927f0d9_720w.webp" alt=""></p>
+<p><img src="https://pic1.zhimg.com/80/v2-eb954f27e00cf3beba9e41b66335118c_720w.webp" alt></p>
+<p><img src="https://pic2.zhimg.com/80/v2-3888a858dfe83c0c28a032d23927f0d9_720w.webp" alt></p>
 <p>将时间戳重命名打开，否则同一张照片上传两次就会报错</p>
-<p><img src="https://pic2.zhimg.com/80/v2-007d65923b95fb281fb997f54f2883b1_720w.webp" alt=""></p>
-<h2 id="4-obsidian插件设置"><a class="markdownIt-Anchor" href="#4-obsidian插件设置"></a> 4  <strong>Obsidian插件设置</strong></h2>
+<p><img src="https://pic2.zhimg.com/80/v2-007d65923b95fb281fb997f54f2883b1_720w.webp" alt></p>
+<h2 id="4-Obsidian插件设置">4  <strong>Obsidian插件设置</strong></h2>
 <ol>
 <li>安装插件<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/403001135"># 如何安装插件</a><br>
 . 打开设置</li>
 </ol>
-<p><img src="https://pic3.zhimg.com/80/v2-5a7586ff60561263124f9de604c2b566_720w.webp" alt=""></p>
+<p><img src="https://pic3.zhimg.com/80/v2-5a7586ff60561263124f9de604c2b566_720w.webp" alt></p>
 <ol start="2">
 <li>选择<strong>第三方插件</strong>（Third-party plugin），并关闭<strong>安全模式</strong>（Safe Mode）</li>
 </ol>
-<p><img src="https://pic3.zhimg.com/80/v2-e156c75a180c8ac43a0644aaec7efd86_720w.webp" alt=""></p>
+<p><img src="https://pic3.zhimg.com/80/v2-e156c75a180c8ac43a0644aaec7efd86_720w.webp" alt></p>
 <ol>
 <li>选择<strong>社区插件</strong>（Community plugins）</li>
 </ol>
-<p><img src="https://pic3.zhimg.com/80/v2-e2874c85d2ce74f6ab4957f02fd9e25e_720w.webp" alt=""></p>
+<p><img src="https://pic3.zhimg.com/80/v2-e2874c85d2ce74f6ab4957f02fd9e25e_720w.webp" alt></p>
 <ol start="2">
 <li>这个时候，就会出现各种<strong>插件</strong>了(plugins)</li>
 </ol>
-<p><img src="https://pic3.zhimg.com/80/v2-2c1e484ad76d1eba09feac89646ad236_720w.webp" alt=""></p>
+<p><img src="https://pic3.zhimg.com/80/v2-2c1e484ad76d1eba09feac89646ad236_720w.webp" alt></p>
 <ol start="3">
 <li>选择一个插件，点击<strong>安装</strong>（install）</li>
 </ol>
-<p><img src="https://pic2.zhimg.com/80/v2-eaef5cb49ec3fc8d46a8891b1bd6b4ed_720w.webp" alt=""></p>
+<p><img src="https://pic2.zhimg.com/80/v2-eaef5cb49ec3fc8d46a8891b1bd6b4ed_720w.webp" alt></p>
 <ol start="4">
 <li>安装的时候，右上角会弹出显示：</li>
 </ol>
-<p><img src="https://pic4.zhimg.com/80/v2-ed783f39ab3f6d6254d6b43609dadb57_720w.webp" alt=""></p>
+<p><img src="https://pic4.zhimg.com/80/v2-ed783f39ab3f6d6254d6b43609dadb57_720w.webp" alt></p>
 <ol start="5">
 <li>安装成功了还不算完成，还需要<strong>启用你的插件</strong></li>
 </ol>
-<p><img src="https://pic2.zhimg.com/80/v2-9791ed7497ee841ecb908101728d1371_720w.webp" alt=""></p>
+<p><img src="https://pic2.zhimg.com/80/v2-9791ed7497ee841ecb908101728d1371_720w.webp" alt></p>
 <p>当你的<strong>启用</strong>变为<strong>禁用</strong>之后，说明你的插件开始运作了</p>
-<p><img src="https://pic4.zhimg.com/80/v2-f1f7c61ec444edb09c558b6a50719503_720w.webp" alt=""></p>
+<p><img src="https://pic4.zhimg.com/80/v2-f1f7c61ec444edb09c558b6a50719503_720w.webp" alt></p>
 <ol start="2">
 <li>配置插件<br>
 安装<strong>Image auto Upload</strong>插件，我们开始配置插件。<br>
 目前插件设置非常简单只需要输入picGo服务端。</li>
 </ol>
-<p><img src="https://pic2.zhimg.com/80/v2-956854942eb89fc08e36c0aa13adbe21_720w.webp" alt=""><br>
+<p><img src="https://pic2.zhimg.com/80/v2-956854942eb89fc08e36c0aa13adbe21_720w.webp" alt><br>
 此处一般插件也默认配置好，因此基本不需要改动，直接就能使用插件。</p>
-<h3 id="其余问题"><a class="markdownIt-Anchor" href="#其余问题"></a> 其余问题</h3>
+<h3 id="其余问题">其余问题</h3>
 <ol>
 <li>已有笔记中图片上传问题<br>
 可以以文章为单位，在 Obsidian 中，按下命令行快捷键 Ctrl / Command + P，并选择 “upload all images”。即可将当前笔记中所有的图片上传至图床，并替换相关的链接。参考<a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/565218725#:~:text=%E4%BD%A0%E5%8F%AF%E4%BB%A5%E4%BB%A5%E6%96%87%E7%AB%A0%E4%B8%BA%E5%8D%95%E4%BD%8D%EF%BC%8C%E5%9C%A8%20Obsidian%20%E4%B8%AD%EF%BC%8C%E6%8C%89%E4%B8%8B%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%BF%AB%E6%8D%B7%E9%94%AE%20Ctrl%20%2F%20Command,%2B%20P%EF%BC%8C%E5%B9%B6%E9%80%89%E6%8B%A9%20%22upload%20all%20images%22%E3%80%82%20%E5%8D%B3%E5%8F%AF%E5%B0%86%E5%BD%93%E5%89%8D%E7%AC%94%E8%AE%B0%E4%B8%AD%E6%89%80%E6%9C%89%E7%9A%84%E5%9B%BE%E7%89%87%E4%B8%8A%E4%BC%A0%E8%87%B3%E5%9B%BE%E5%BA%8A%EF%BC%8C%E5%B9%B6%E6%9B%BF%E6%8D%A2%E7%9B%B8%E5%85%B3%E7%9A%84%E9%93%BE%E6%8E%A5%EF%BC%8C%E9%9D%9E%E5%B8%B8%E6%96%B9%E4%BE%BF%E3%80%82">上传图片教程</a><br>
@@ -1460,7 +1460,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.6k</span>&nbsp;字
+                class="white-color">50.5k</span>&nbsp;字
             <br>
             
             
