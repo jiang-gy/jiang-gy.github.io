@@ -37,9 +37,9 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
-<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1">
+<!-- hexo injector head_end end --><meta name="generator" content="Hexo 7.1.1"><link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
+
 <style>.github-emoji { position: relative; display: inline-block; width: 1.2em; min-height: 1.2em; overflow: hidden; vertical-align: top; color: transparent; }  .github-emoji > span { position: relative; z-index: 10; }  .github-emoji img, .github-emoji .fancybox { margin: 0 !important; padding: 0 !important; border: none !important; outline: none !important; text-decoration: none !important; user-select: none !important; cursor: auto !important; }  .github-emoji img { height: 1.2em !important; width: 1.2em !important; position: absolute !important; left: 50% !important; top: 50% !important; transform: translate(-50%, -50%) !important; user-select: none !important; cursor: auto !important; } .github-emoji-fallback { color: inherit; } .github-emoji-fallback img { opacity: 0 !important; }</style>
-<link rel="alternate" href="/atom.xml" title="努力搬砖的眼镜狗" type="application/atom+xml">
 </head>
 
 
@@ -555,11 +555,11 @@
 
         <div class="card-content article-card-content">
             <div id="articleContent">
-                <h1>Ns3 Trace系统</h1>
-<h2 id="Trace变量配置">Trace变量配置</h2>
+                <h1 id="ns3-trace系统"><a class="markdownIt-Anchor" href="#ns3-trace系统"></a> Ns3 Trace系统</h1>
+<h2 id="trace变量配置"><a class="markdownIt-Anchor" href="#trace变量配置"></a> Trace变量配置</h2>
 <p>​	由于Ns3初始化并没有提供Trace变量的初始值，创建变量时无法根据配置好的函数指针初始化Trace变量，因此只能在已存在的C++对象上配置Trace变量。</p>
 <p>​	在对象未创建、未分配内存时，Trace变量是无法配置的，即使配置相关属性，也不能成功使用。因此，Trace变量的配置操作必须放在网络拓扑用户应用建立完成之后，但必须放在<code>Simulation::Run()</code>之前。为保证每次成功配置并成功运行，十分建议养成在<strong>程序末尾配置Trace + 开启仿真运行的习惯</strong>。</p>
-<h3 id="1-ipv4-l3-protocol发送数据包">1. ipv4-l3-protocol发送数据包</h3>
+<h3 id="1-ipv4-l3-protocol发送数据包"><a class="markdownIt-Anchor" href="#1-ipv4-l3-protocol发送数据包"></a> 1. ipv4-l3-protocol发送数据包</h3>
 <figure class="highlight cpp"><table><tbody><tr><td class="code"><pre><span class="line"><span class="comment">//src/internet/model/ipv4-l3-protocol.cc</span></span><br><span class="line"><span class="function">TypeId </span></span><br><span class="line"><span class="function"><span class="title">Ipv4L3Protocol::GetTypeId</span> <span class="params">(<span class="type">void</span>)</span></span></span><br><span class="line"><span class="function"></span>{</span><br><span class="line">    ...</span><br><span class="line">	.<span class="built_in">AddTraceSource</span> (<span class="string">"TxTrace"</span>,</span><br><span class="line">                     <span class="string">"Send ipv4 packet to outgoing interface."</span>,</span><br><span class="line">                     <span class="built_in">MakeTraceSourceAccessor</span> (&amp;Ipv4L3Protocol::m_adTrace),</span><br><span class="line">                     <span class="string">"ns3::Ipv4L3Protocol::AdressCallback"</span>)</span><br><span class="line">    ...</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"></span><br><span class="line"><span class="function"><span class="type">void</span></span></span><br><span class="line"><span class="function"><span class="title">Ipv4L3Protocol::CallTxTrace</span> <span class="params">(<span class="type">const</span> Ipv4Header &amp; ipHeader, Ptr&lt;Packet&gt; packet,</span></span></span><br><span class="line"><span class="params"><span class="function">                                    Ptr&lt;Ipv4&gt; ipv4, <span class="type">uint32_t</span> interface)</span></span></span><br><span class="line"><span class="function"></span>{</span><br><span class="line">  Ptr&lt;Packet&gt; packetCopy = packet-&gt;<span class="built_in">Copy</span> ();</span><br><span class="line">  packetCopy-&gt;<span class="built_in">AddHeader</span> (ipHeader);</span><br><span class="line">  <span class="built_in">m_txTrace</span> (packetCopy, ipv4, interface);</span><br><span class="line">}</span><br><span class="line"></span><br><span class="line"><span class="comment">//src/internet/model/ipv4-l3-protocol.h</span></span><br><span class="line">...</span><br><span class="line">  <span class="comment">// The following two traces pass a packet with an IP header</span></span><br><span class="line">  <span class="comment">/// Trace of transmitted packets</span></span><br><span class="line">  <span class="comment">/// \deprecated The non-const \c Ptr&lt;Ipv4&gt; argument is deprecated</span></span><br><span class="line">  <span class="comment">/// and will be changed to \c Ptr&lt;const Ipv4&gt; in a future release.</span></span><br><span class="line">  TracedCallback&lt;Ptr&lt;<span class="type">const</span> Packet&gt;, Ptr&lt;Ipv4&gt;,  <span class="type">uint32_t</span>&gt; m_txTrace;</span><br><span class="line">...</span><br></pre></td></tr></tbody></table></figure>
 
                 
@@ -1086,13 +1086,13 @@ new Valine({
             <div class="article-badge left-badge text-color">
                 <i class="fas fa-chevron-left"></i>&nbsp;上一篇</div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-xue-xi-zi-liao-hui-zong/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3-dui-lie-mo-xing-jie-shao/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/11.jpg" class="responsive-img" alt="NS3学习资料汇总">
+                        <img src="/medias/featureimages/4.jpg" class="responsive-img" alt="NS3队列模型介绍">
                         
-                        <span class="card-title">NS3学习资料汇总</span>
+                        <span class="card-title">NS3队列模型介绍</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1131,13 +1131,13 @@ new Valine({
                 下一篇&nbsp;<i class="fas fa-chevron-right"></i>
             </div>
             <div class="card">
-                <a href="/2024/02/01/ns3-fang-zhen/ns3-dui-lie-mo-xing-jie-shao/">
+                <a href="/2024/02/01/ns3-fang-zhen/ns3-wen-jian-dui-xiang-mo-xing-jia-gou/">
                     <div class="card-image">
                         
                         
-                        <img src="/medias/featureimages/4.jpg" class="responsive-img" alt="NS3队列模型介绍">
+                        <img src="/medias/featureimages/25.jpg" class="responsive-img" alt="Ns3文件对象模型架构">
                         
-                        <span class="card-title">NS3队列模型介绍</span>
+                        <span class="card-title">Ns3文件对象模型架构</span>
                     </div>
                 </a>
                 <div class="card-content article-content">
@@ -1365,7 +1365,7 @@ new Valine({
             <br>
             
             &nbsp;<i class="fas fa-chart-area"></i>&nbsp;站点总字数<i id="heartbeat" class="fa fas fa-heartbeat"></i>:&nbsp;<span
-                class="white-color">50.5k</span>&nbsp;字
+                class="white-color">50.6k</span>&nbsp;字
             <br>
             
             
